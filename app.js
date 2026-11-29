@@ -82,11 +82,11 @@ const changerTheme = () => appliquerTheme(MODES[(MODES.indexOf(document.document
 
 async function init() {
   try { appliquerTheme(localStorage.getItem("coffre-theme") || "auto"); } catch { appliquerTheme("auto"); }
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator && !window.DEMO_PUBLIQUE) navigator.serviceWorker.register("sw.js").catch(() => {});
   addEventListener("hashchange", route);
   try { profil = JSON.parse(localStorage.getItem(PROFIL) || sessionStorage.getItem(PROFIL)); } catch { profil = null; }
   $("#formulaire").addEventListener("submit", ouvrir);
-  if (profil) afficherProfil(); else $("#entree").hidden = false;
+  if (!window.DEMO_PUBLIQUE) profil ? afficherProfil() : ($("#entree").hidden = false); // /demo : pas de clé, éditions d'exemple
   document.addEventListener("click", clic);
   document.addEventListener("input", saisie);
   try {
@@ -111,7 +111,7 @@ function accueil() {
       : "La première édition arrive demain matin et apparaîtra ici automatiquement, avec sa fiche Focus."}</p>
     <h2>Une fiche par jour, un thème par jour</h2>${programme()}`;
   const e = entrees[0], premier = entrees[entrees.length - 1];
-  return `<h1>Bonjour ${echap(profil?.nom || "")}</h1><p class="lead">Dernière édition : ${jourLong(e)}</p>
+  return `<h1>${window.DEMO_PUBLIQUE ? "Le Coffre, en démonstration" : `Bonjour ${echap(profil?.nom || "")}`}</h1><p class="lead">Dernière édition : ${jourLong(e)}</p>
     <section class="hero">
       <div class="hero-main"><span class="meta">Édito</span><h2>${titreEdito(e)}</h2>
         <div><a class="btn primary" href="#/n/${e.date}"><i class="ph ph-book-open"></i>Lire l'édition</a></div></div>

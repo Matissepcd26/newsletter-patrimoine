@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Coffre, démonstration</title>
+<meta name="description" content="Démonstration publique du Coffre : éditions d'exemple de la newsletter patrimoniale quotidienne, fiches Focus et sources.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Le Coffre, démonstration : chaque matin, l'essentiel du patrimoine">
+<meta property="og:description" content="Une newsletter patrimoniale quotidienne, rédigée et vérifiée chaque matin par une routine Claude, avec ses archives et ses fiches de révision consultables.">
+<meta property="og:image" content="https://le-coffre-patrimoine.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Affiche du Coffre : « Chaque matin, l'essentiel du patrimoine », à côté du cadran doré du logo.">
+<meta name="twitter:card" content="summary_large_image">
+<script>try { const t = localStorage.getItem("coffre-theme"); if (t && t !== "auto") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<div class="gate" id="entree" hidden>
+  <div class="gate-art">
+    <img src="../logo.svg" alt="Le Coffre" width="52" height="52">
+    <div><h1>Ouvre ton coffre.</h1><p>Chaque édition de la newsletter, ses fiches Focus et les sources de chaque chiffre, rangées au même endroit.</p></div>
+    <p class="meta" style="color:inherit;opacity:.7">Archives réservées au lecteur de la newsletter.</p>
+  </div>
+  <div class="gate-form">
+    <form id="formulaire" novalidate>
+      <div class="field"><label for="nom">Prénom</label><input id="nom" autocomplete="given-name" required></div>
+      <div class="field"><label for="email">Adresse email</label><input id="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="cle">Clé d'accès</label><input id="cle" type="password" autocomplete="current-password" required></div>
+      <label class="check"><input id="souvenir" type="checkbox" checked>Se souvenir de moi sur cet ordinateur</label>
+      <p class="err" id="erreur" role="alert"></p>
+      <button class="btn primary" type="submit"><i class="ph ph-key"></i>Ouvrir le coffre</button>
+      <p class="meta">Ton prénom et ton email restent dans ce navigateur. Rien n'est envoyé.</p>
+    </form>
+  </div>
+</div>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#/"><img src="../logo.svg" alt="" width="40" height="40"><strong class="lbl">Le Coffre</strong></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#/" data-vue="accueil"><i class="ph ph-house"></i><span class="lbl">Accueil</span></a>
+      <a href="#/fiches" data-vue="fiches"><i class="ph ph-cards"></i><span class="lbl">Fiches Focus</span></a>
+      <a href="#/historique" data-vue="historique"><i class="ph ph-calendar-blank"></i><span class="lbl">Historique</span></a>
+      <a href="#/modele" data-vue="modele"><i class="ph ph-envelope-simple"></i><span class="lbl">Modèle du mail</span></a>
+      <a href="#/a-propos" data-vue="a-propos"><i class="ph ph-info"></i><span class="lbl">À propos</span></a>
+    </nav>
+    <div class="side-themes" id="themes-lateraux"></div>
+    <button class="theme" id="theme" type="button"><i class="ph ph-circle-half"></i><span class="lbl">Thème automatique</span></button>
+    <div class="profil" id="profil"></div>
+  </aside>
+  <main id="contenu" tabindex="-1"><div class="skeleton" aria-label="Chargement"></div></main>
+</div>
+<script>window.DEMO_PUBLIQUE = true;</script>
+<style>
+.bandeau-demo { position: fixed; z-index: 5; right: 16px; bottom: 16px; padding: 8px 14px; border-radius: 999px; background: var(--primary); color: var(--on-primary); font: 600 13px var(--sans); }
+.nav a[data-vue="modele"], #signaler, #profil, .reader-bar a[target="_blank"] { display: none !important; }
+</style>
+<p class="bandeau-demo">Exemple, éditions de démonstration</p>
+<script src="../modele.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

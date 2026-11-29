@@ -1,0 +1,29 @@
+[
+ {
+  "affirmation": "Duration de l'obligation de l'exemple",
+  "valeur": "2,86 ans",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-11-19"
+ },
+ {
+  "affirmation": "Sensibilité de l'obligation de l'exemple",
+  "valeur": "2,72",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-11-19"
+ },
+ {
+  "affirmation": "Perte pour +0,5 point, duration 6 ans",
+  "valeur": "-2,88 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-11-19"
+ }
+]

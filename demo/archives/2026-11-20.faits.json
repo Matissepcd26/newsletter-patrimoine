@@ -1,0 +1,29 @@
+[
+ {
+  "affirmation": "Usufruit entre 61 et 70 ans",
+  "valeur": "40 %",
+  "extrait": "",
+  "media": "Légifrance",
+  "titre": "Code général des impôts, article 669",
+  "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "Abattement entre parent et enfant",
+  "valeur": "100 000 €",
+  "extrait": "",
+  "media": "Légifrance",
+  "titre": "Code général des impôts, article 779",
+  "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "Valeur taxée dans la question",
+  "valeur": "180 000 €",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-11-20"
+ }
+]
