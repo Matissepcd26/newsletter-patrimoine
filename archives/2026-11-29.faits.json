@@ -1,0 +1,1136 @@
+[
+ {
+  "affirmation": "CAC 40 clôture vendredi",
+  "valeur": "8 156,09",
+  "extrait": "CAC 40 ; 8 156,09 pts ; +2,88 % sur la semaine ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "CAC 40 semaine",
+  "valeur": "+2,88 %",
+  "extrait": "le CAC 40 termine en hausse ce vendredi et reprend près de 3% sur la semaine ; +0,58 % sur la séance et +2,88 % sur la semaine",
+  "media": "BFM Bourse (Tradingsat)",
+  "titre": "Cac 40 : En attendant la décision de S&P sur la note de crédit de la France, le CAC 40 termine en hausse ce vendredi et reprend près de 3% sur la semaine",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 297,49",
+  "extrait": "The S&P 500 rose 114.71 points, or 1.6%, to 7,297.49. S&P 500 ; 7 297,49 pts ; +5,60 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "How major US stock indexes fared Friday 11/27/2026",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "S&P 500 semaine",
+  "valeur": "+5,60 %",
+  "extrait": "S&P 500 ; 7 297,49 pts ; +5,60 % sur la semaine ; The benchmark index notched a 5.6% gain for the week, its biggest since April of 2025",
+  "media": "Yahoo Finance",
+  "titre": "How major US stock indexes fared Friday 11/27/2026",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "S&P 500 meilleure semaine depuis avril 2025",
+  "valeur": "2025",
+  "extrait": "its biggest since April of 2025",
+  "media": "Yahoo Finance",
+  "titre": "How major US stock indexes fared Friday 11/27/2026",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 129,50",
+  "extrait": "Nasdaq Composite ; 24 129,50 pts ; +6,68 % sur la semaine ; The Nasdaq composite rose 543.70 points, or 2.3%, to 24,129.50",
+  "media": "Yahoo Finance",
+  "titre": "How major US stock indexes fared Friday 11/27/2026",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Nasdaq semaine",
+  "valeur": "+6,68 %",
+  "extrait": "Nasdaq Composite ; 24 129,50 pts ; +6,68 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Euro Stoxx 50",
+  "valeur": "6 089,20",
+  "extrait": "Euro Stoxx 50 ; 6 089,20 pts ; +2,48 % sur la semaine ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 semaine",
+  "valeur": "+2,48 %",
+  "extrait": "Euro Stoxx 50 ; 6 089,20 pts ; +2,48 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0957",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0957 ; -0,30 % sur la semaine ; taux du 27/11/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "EUR/USD semaine",
+  "valeur": "-0,30 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0957 ; -0,30 % sur la semaine",
+  "media": "BCE",
+  "titre": "Taux de change de référence",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 27/11",
+  "valeur": "4,705",
+  "extrait": "27/11/2026 4,705 4,761 -0.65%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "OAT 10 ans arrondi",
+  "valeur": "4,71",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 4,705 à deux décimales : 4,71",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "OAT clôture 20/11",
+  "valeur": "4,872",
+  "extrait": "20/11/2026 4,872 4,912 -1.55%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "OAT variation semaine",
+  "valeur": "-17",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(4,705 - 4,872) x 100 = -16,7 pb, arrondi -17 pb",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Bund 10 ans 27/11",
+  "valeur": "3,2683",
+  "extrait": "27/11/2026 3,2683 3,2872 +0.33%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,27",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 3,2683 : 3,27",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Bund 20/11",
+  "valeur": "3,3026",
+  "extrait": "20/11/2026 3,3026 3,3583 -3.15%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "-3",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(3,2683 - 3,3026) x 100 = -3,4 pb, arrondi -3 pb",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 27/11",
+  "valeur": "144",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(4,705 - 3,2683) x 100 = 143,7 pb, environ 144",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 20/11",
+  "valeur": "157",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(4,872 - 3,3026) x 100 = 156,9 pb, environ 157",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 679,90",
+  "extrait": "Or (contrat févr. 2027) ; 3 679,90 $/once ; +3,86 % sur la semaine ; cours du 27/11/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Or semaine",
+  "valeur": "+3,86 %",
+  "extrait": "3 679,90 $/once ; +3,86 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Or contrat février 2027",
+  "valeur": "2027",
+  "extrait": "Or (contrat févr. 2027)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent",
+  "valeur": "94,03",
+  "extrait": "Brent (contrat janv. 2027) ; 94,03 $/baril ; +1,72 % sur la semaine ; cours du 27/11/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent semaine",
+  "valeur": "+1,72 %",
+  "extrait": "94,03 $/baril ; +1,72 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent heures règlement",
+  "valeur": "14 h 30",
+  "extrait": "cours du 27/11/2026 à 14 h 30 heure de New York (règlement) ; or : 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent 23-24 novembre",
+  "valeur": "88,60",
+  "extrait": "Lundi 23 novembre : clôture à 89,37 dollars, en recul de 3,46 % ; Mardi 24 novembre : recul de 0,8 %, à 88,60 dollars ; passé sous les 89 dollars",
+  "media": "Idéal Investisseur",
+  "titre": "Pétrole : le risque d'excédent mondial s'invite à la réunion de l'OPEP+",
+  "url": "https://www.ideal-investisseur.fr/eco-politique/petrole-le-risque-dexcedent-mondial-sinvite-a-la-reunion-de-lopep-34067.html",
+  "date": "2026-11-24"
+ },
+ {
+  "affirmation": "Brent sous 89 dollars",
+  "valeur": "89",
+  "extrait": "Le Brent est passé sous les 89 dollars mardi, à son plus bas niveau depuis trois mois",
+  "media": "Idéal Investisseur",
+  "titre": "Pétrole : le risque d'excédent mondial s'invite à la réunion de l'OPEP+",
+  "url": "https://www.ideal-investisseur.fr/eco-politique/petrole-le-risque-dexcedent-mondial-sinvite-a-la-reunion-de-lopep-34067.html",
+  "date": "2026-11-24"
+ },
+ {
+  "affirmation": "OPEP+ aucune réduction annoncée",
+  "valeur": "29 novembre",
+  "extrait": "À ce stade, aucune nouvelle réduction collective de production n'a été annoncée pour la réunion du 29 novembre.",
+  "media": "Idéal Investisseur",
+  "titre": "Pétrole : le risque d'excédent mondial s'invite à la réunion de l'OPEP+",
+  "url": "https://www.ideal-investisseur.fr/eco-politique/petrole-le-risque-dexcedent-mondial-sinvite-a-la-reunion-de-lopep-34067.html",
+  "date": "2026-11-24"
+ },
+ {
+  "affirmation": "Bitcoin clôture 28/11",
+  "valeur": "59 315,98",
+  "extrait": "Bitcoin ; 59 315,98 $ ; -1,28 % sur la semaine ; clôture du 28/11/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Bitcoin semaine",
+  "valeur": "-1,28 %",
+  "extrait": "59 315,98 $ ; -1,28 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Bitcoin samedi ETF sorties",
+  "valeur": "5.78 billion",
+  "extrait": "Bitcoin was trading near $59,500 on Saturday, Nov 28 ; recorded $389.03 million in net outflows on Friday ; eight consecutive trading sessions ; a record $5.78 billion through Friday, according to Farside Investors",
+  "media": "Investing.com",
+  "titre": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Bitcoin sorties vendredi",
+  "valeur": "389",
+  "extrait": "recorded $389.03 million in net outflows on Friday",
+  "media": "Investing.com",
+  "titre": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Bitcoin huit séances",
+  "valeur": "eight",
+  "extrait": "The article says the outflow streak reached eight consecutive trading sessions",
+  "media": "Investing.com",
+  "titre": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Black Friday record",
+  "valeur": "13,1 milliards",
+  "extrait": "Les dépenses en ligne aux États-Unis ont augmenté de 11 % pour atteindre 13,1 milliards de dollars lors du Black Friday",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday » ont augmenté de 11 % pour atteindre un nouveau record de 13,1 milliards de dollars",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Black Friday hausse",
+  "valeur": "11 %",
+  "extrait": "ont augmenté de 11 % pour atteindre 13,1 milliards de dollars",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Black Friday prévision Adobe",
+  "valeur": "12,9 milliards",
+  "extrait": "Le montant total des dépenses a dépassé les prévisions d'Adobe, qui s'élevaient à environ 12,9 milliards de dollars",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Fréquentation magasins",
+  "valeur": "2,2 %",
+  "extrait": "La fréquentation des magasins américains a baissé de 2,2 % par rapport à l'année précédente",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Inflation 3,8 % citée",
+  "valeur": "3,8 %",
+  "extrait": "Ces données interviennent alors que l'inflation , qui s'élève à 3,8 %, continue de peser sur le budget des ménages.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Cyber Monday prévision",
+  "valeur": "15,1 milliards",
+  "extrait": "Adobe prévoit que les dépenses en ligne aux États-Unis lors du Cyber Monday bondiront de 6,2 % ; Adobe table sur 15,1 milliards de dollars",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Cyber Monday hausse",
+  "valeur": "6,2 %",
+  "extrait": "lors du Cyber Monday bondiront de 6,2 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne vote horaires",
+  "valeur": "09h00",
+  "extrait": "Le vote est prévu entre 09h00 (08h00 GMT) et 20h00 (19h00 GMT)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne fermeture 20 h",
+  "valeur": "20h00",
+  "extrait": "entre 09h00 (08h00 GMT) et 20h00 (19h00 GMT)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne majorité",
+  "valeur": "176 sièges sur les 350",
+  "extrait": "Le parti vainqueur doit obtenir 176 sièges sur les 350 que compte le Parlement pour obtenir la majorité.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne 350 sièges",
+  "valeur": "350",
+  "extrait": "176 sièges sur les 350 que compte le Parlement",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne sondages, Sanchez, Feijoo",
+  "valeur": "régression",
+  "extrait": "la plupart des sondages annonce une victoire du Parti populaire (PP) de centre-droit ; Sanchez qualifie de « régression » « la perspective d'une coalition entre PP et Vox » ; Alberto Nunez Feijoo se présente comme un technocrate attentif aux détails ; le PSOE rattrape le PP",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Espagne deux mois",
+  "valeur": "deux mois",
+  "extrait": "si aucun candidat n'obtient la confiance du Parlement dans les deux mois, de nouvelles élections sont automatiquement déclenchées",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Espagne se rend aux urnes, l'extrême droite en passe d'accéder au pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-espagne-se-rend-aux-urnes-l-extreme-droite-en-passe-d-acceder-au-pouvoir-9de2b4e89159fd1b46e22d52a9c32d96",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Manifestations vie chère",
+  "valeur": "44.500",
+  "extrait": "Sur tout le territoire, 44.500 personnes se sont mobilisées dans les cortèges contre la vie chère et contre les violences faites aux femmes, dont 12.500 à Paris, selon le ministère de l'Intérieur",
+  "media": "Boursorama (Reuters)",
+  "titre": "Manifestations pour les femmes et contre la vie chère à Paris",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/manifestations-pour-les-femmes-et-contre-la-vie-chere-a-paris-20bf5bb2859e279a567e67c0f91282c1",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Manifestations Paris",
+  "valeur": "12.500",
+  "extrait": "dont 12.500 à Paris, selon le ministère de l'Intérieur",
+  "media": "Boursorama (Reuters)",
+  "titre": "Manifestations pour les femmes et contre la vie chère à Paris",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/manifestations-pour-les-femmes-et-contre-la-vie-chere-a-paris-20bf5bb2859e279a567e67c0f91282c1",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Sénat dimanche 15 h première partie",
+  "valeur": "15 h",
+  "extrait": "Dimanche 29 novembre, 15 h : suite du projet de loi de finances (PLF) pour 2027 ; « Examen des articles de la première partie (suite et fin) », puis les explications de vote et un scrutin public",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Sénat vote ensemble 9 décembre",
+  "valeur": "16 h 30",
+  "extrait": "Mercredi 9 décembre : questions d'actualité au Gouvernement à 15 h, explications de vote sur l'ensemble du PLF à 16 h 30, suivies d'un scrutin public",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Sénat 9 décembre",
+  "valeur": "9 décembre",
+  "extrait": "Mercredi 9 décembre : explications de vote sur l'ensemble du PLF à 16 h 30, suivies d'un scrutin public",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Sénat suspension",
+  "valeur": "21 décembre",
+  "extrait": "Les travaux en séance plénière sont suspendus du 21 décembre 2026 au 3 janvier 2027",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "PLF rejet AN et transmission",
+  "valeur": "4 novembre",
+  "extrait": "Texte n° 362 considéré comme rejeté par l'Assemblée nationale le 4 novembre 2026 ; Texte n° 155 (2026-2027) transmis au Sénat le 19 novembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027 - Dossier législatif",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "PLF transmission Sénat",
+  "valeur": "19 novembre",
+  "extrait": "Texte n° 155 (2026-2027) transmis au Sénat le 19 novembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027 - Dossier législatif",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Amendement 990 I rappel",
+  "valeur": "152 500 €",
+  "extrait": "le montant : « 152 500 € » est remplacé par le montant : « 100 000 € » ; primes versées à compter du 1er janvier 2027 ; Adopté",
+  "media": "Sénat",
+  "titre": "Amendement n° I-538 rect.",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-538.html",
+  "date": "2026-11-25"
+ },
+ {
+  "affirmation": "Amendement 100 000 €",
+  "valeur": "100 000 €",
+  "extrait": "remplacé par le montant : « 100 000 € »",
+  "media": "Sénat",
+  "titre": "Amendement n° I-538 rect.",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-538.html",
+  "date": "2026-11-25"
+ },
+ {
+  "affirmation": "Crédit immo hausse CA IDF",
+  "valeur": "0,20 point",
+  "extrait": "Crédit Agricole Île-de-France : hausse de 0,20 point sur tous ses barèmes et toutes les durées depuis le 24 novembre ; Caisse d'Épargne Île-de-France : hausse prévue de 0,20 point au 1er décembre (selon Pretto)",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre, voici les nouvelles conditions des banques",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Crédit immo 24 novembre",
+  "valeur": "24 novembre",
+  "extrait": "depuis le 24 novembre",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Taux Pretto décembre",
+  "valeur": "3,80 %",
+  "extrait": "Taux moyens de décembre 2026 (Pretto) 15 ans : 3,59 % 20 ans : 3,80 % 25 ans : 3,91 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Taux Pretto 15 ans",
+  "valeur": "3,59 %",
+  "extrait": "15 ans : 3,59 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Taux Pretto 25 ans",
+  "valeur": "3,91 %",
+  "extrait": "25 ans : 3,91 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Revenu requis 240 000",
+  "valeur": "3 590 euros",
+  "extrait": "pour emprunter 240 000 euros sur 25 ans, il faut désormais gagner 3 590 euros net par mois, contre 3 400 euros en janvier",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Revenu requis janvier",
+  "valeur": "3 400 euros",
+  "extrait": "contre 3 400 euros en janvier",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Montant emprunté",
+  "valeur": "240 000 euros",
+  "extrait": "pour emprunter 240 000 euros sur 25 ans",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Chapon 4 % 2027",
+  "valeur": "4 %",
+  "extrait": "Pierre Chapon prévoit que le taux moyen sur 20 ans dépassera 4 % dès le premier trimestre 2027",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Allonier 4% 20 ans",
+  "valeur": "4%",
+  "extrait": "Sandrine Allonier, porte-parole de Vousfinancer : « Certaines banques prêtent désormais à plus de 4% sur 20 ans »",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : les taux montent encore en décembre...",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "BCE réunion 16-17 décembre",
+  "valeur": "17/12/2026",
+  "extrait": "16/12/2026: Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 1) ; 17/12/2026: Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council and the General Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BCE taux actuels",
+  "valeur": "2,50 %",
+  "extrait": "will remain unchanged at 2.50%, 2.65% and 2.90% respectively. These rates have applied since 16 September 2026",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+  "date": "2026-10-29"
+ },
+ {
+  "affirmation": "BCE sondage Reuters 2,75 %",
+  "valeur": "2,75%",
+  "extrait": "Les 71 économistes interrogés entre le 10 et le 12 novembre s'attendaient tous à ce que la BCE relève son taux de dépôt à 2,75% en décembre",
+  "media": "Boursorama",
+  "titre": "BCE : une dernière hausse des taux prévue en décembre, mais les risques pour l'avenir s'accumulent",
+  "url": "https://www.boursorama.com/bourse/actualites/bce-une-derniere-hausse-des-taux-prevue-en-decembre-mais-les-risques-pour-l-avenir-s-accumulent-541b965ac5d62afee8162b64ce5552f4",
+  "date": "2026-11-12"
+ },
+ {
+  "affirmation": "BCE 71 économistes",
+  "valeur": "71",
+  "extrait": "Les 71 économistes interrogés entre le 10 et le 12 novembre",
+  "media": "Boursorama",
+  "titre": "BCE : une dernière hausse des taux prévue en décembre...",
+  "url": "https://www.boursorama.com/bourse/actualites/bce-une-derniere-hausse-des-taux-prevue-en-decembre-mais-les-risques-pour-l-avenir-s-accumulent-541b965ac5d62afee8162b64ce5552f4",
+  "date": "2026-11-12"
+ },
+ {
+  "affirmation": "Fed fourchette octobre",
+  "valeur": "3-3/4 to 4 percent",
+  "extrait": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "Fed fourchette chiffres",
+  "valeur": "3,75",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3-3/4 = 3,75 ; fourchette 3,75 %-4 %",
+  "url": "calcul",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "Fed réunion décembre",
+  "valeur": "8-9",
+  "extrait": "December 8-9* Meeting associated with a Summary of Economic Projections",
+  "media": "Federal Reserve",
+  "titre": "Meeting calendars and information",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-11-18"
+ },
+ {
+  "affirmation": "Fed hausse 25 pb quasi certaine",
+  "valeur": "25",
+  "extrait": "hausse de 25 points de base en décembre, que les marchés jugent \"quasi certaine\" ; L'indice des prix PCE a progressé de 3,8% sur un an en octobre",
+  "media": "Investing.com",
+  "titre": "Dow Jones : séance en V et clôture au-dessus des 50 000 points avant Thanksgiving",
+  "url": "https://fr.investing.com/news/stock-market-news/dow-jones--seance-en-v-et-cloture-audessus-des-50-000-points-avant-thanksgiving-3713640",
+  "date": "2026-11-26"
+ },
+ {
+  "affirmation": "PCE octobre",
+  "valeur": "3,8%",
+  "extrait": "L'indice des prix PCE a progressé de 3,8% sur un an en octobre",
+  "media": "Investing.com",
+  "titre": "Dow Jones : séance en V et clôture au-dessus des 50 000 points avant Thanksgiving",
+  "url": "https://fr.investing.com/news/stock-market-news/dow-jones--seance-en-v-et-cloture-audessus-des-50-000-points-avant-thanksgiving-3713640",
+  "date": "2026-11-26"
+ },
+ {
+  "affirmation": "Agenda semaine Reuters consensus emploi",
+  "valeur": "90 000",
+  "extrait": "Le rapport sur l'emploi de vendredi table sur environ 90 000 créations d'emplois en novembre et un taux de chômage stable autour de 4,1 % ; JOLTS (mardi) ; ISM manufacturier et non manufacturier (mardi et jeudi) ; Michelle Bowman, est auditionnée mardi",
+  "media": "Boursorama (Reuters)",
+  "titre": "À ne pas manquer cette semaine et ce lundi 30 novembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-ne-pas-manquer-cette-semaine-et-ce-lundi-30-novembre-7662b6ac9c00bee3db63a5de929e243b",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Consensus chômage",
+  "valeur": "4,1 %",
+  "extrait": "un taux de chômage stable autour de 4,1 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "À ne pas manquer cette semaine et ce lundi 30 novembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-ne-pas-manquer-cette-semaine-et-ce-lundi-30-novembre-7662b6ac9c00bee3db63a5de929e243b",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Jensen Huang auditions",
+  "valeur": "Jensen Huang",
+  "extrait": "Jensen Huang doit être entendu mardi par plusieurs commissions de la Chambre des représentants, puis témoigner publiquement jeudi devant une commission du Sénat",
+  "media": "Boursorama (Reuters)",
+  "titre": "À ne pas manquer cette semaine et ce lundi 30 novembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-ne-pas-manquer-cette-semaine-et-ce-lundi-30-novembre-7662b6ac9c00bee3db63a5de929e243b",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda ABC Bourse IPC zone euro mardi",
+  "valeur": "11:00",
+  "extrait": "Tuesday 1 December 2026 11:00 Europe \"Prix à la consommation\" ; 16:00 USA \"Indice ISM manufacturier\"",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Agenda ISM manufacturier 16 h",
+  "valeur": "16:00",
+  "extrait": "Tuesday 1 December 2026 16:00 USA \"Indice ISM manufacturier\" ; Thursday 3 December 2026 16:00 USA \"Indice ISM services\"",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Agenda ADP mercredi",
+  "valeur": "14:15",
+  "extrait": "Wednesday 2 December 2026 14:15 USA \"Indice emploi ADP\" ; 11:00 Europe \"Taux de chômage\"",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Agenda emploi vendredi 14 h 30",
+  "valeur": "14:30",
+  "extrait": "Friday 4 December 2026 14:30 USA \"Créations d'emploi\" ; 14:30 USA \"Taux de chômage\" ; 08:45 France \"Production industrielle\"",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Agenda BCE interventions",
+  "valeur": "15:30",
+  "extrait": "Monday 30 November 2026 15:30 Europe \"Intervention du président de la BCE\" ; Wednesday 2 December 09:40 ; Thursday 3 December 10:00",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Agenda prix allemands lundi",
+  "valeur": "14:00",
+  "extrait": "Monday 30 November 2026 14:00 Germany \"Prix à la consommation\"",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine : statistiques et publications à venir",
+  "url": "https://www.abcbourse.com/marches/stats_eco/",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS calendrier emploi novembre",
+  "valeur": "Dec. 04, 2026",
+  "extrait": "November 2026 ; Dec. 04, 2026 ; 08:30 AM",
+  "media": "BLS",
+  "titre": "Schedule of Releases for The Employment Situation",
+  "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS 8 h 30",
+  "valeur": "08:30",
+  "extrait": "November 2026 ; Dec. 04, 2026 ; 08:30 AM",
+  "media": "BLS",
+  "titre": "Schedule of Releases for The Employment Situation",
+  "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Emploi octobre créations",
+  "valeur": "165,000",
+  "extrait": "Total nonfarm payroll employment rose by 165,000 in October",
+  "media": "BLS",
+  "titre": "The Employment Situation - October 2026",
+  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Emploi octobre chômage",
+  "valeur": "4.1 percent",
+  "extrait": "the unemployment rate changed little at 4.1 percent ; the number of unemployed people, at 7.1 million",
+  "media": "BLS",
+  "titre": "The Employment Situation - October 2026",
+  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Emploi octobre chômeurs",
+  "valeur": "7.1 million",
+  "extrait": "the number of unemployed people, at 7.1 million",
+  "media": "BLS",
+  "titre": "The Employment Situation - October 2026",
+  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Emploi octobre participation",
+  "valeur": "61.9 percent",
+  "extrait": "Both the labor force participation rate, at 61.9 percent, and the employment-population ratio, at 59.3 percent, changed little in October",
+  "media": "BLS",
+  "titre": "The Employment Situation - October 2026",
+  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Emploi octobre ratio emploi-population",
+  "valeur": "59.3 percent",
+  "extrait": "the employment-population ratio, at 59.3 percent, changed little in October",
+  "media": "BLS",
+  "titre": "The Employment Situation - October 2026",
+  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "BLS définition chômeur",
+  "valeur": "4-week",
+  "extrait": "They were not employed during the survey reference week. They were available for work during the survey reference week, except for temporary illness. They made at least one specific, active effort to find a job during the 4-week period ending with the survey reference week OR they were temporarily laid off and expecting to be recalled to their job.",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS définition population active",
+  "valeur": "16",
+  "extrait": "The labor force includes all people age 16 and older who are classified as either employed and unemployed",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS définition taux de chômage",
+  "valeur": "percentage of the labor force",
+  "extrait": "The unemployment rate represents the number of unemployed people as a percentage of the labor force",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS définition taux de participation",
+  "valeur": "civilian noninstitutional population",
+  "extrait": "The labor force participation rate represents the number of people in the labor force as a percentage of the civilian noninstitutional population.",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS définition ratio emploi-population",
+  "valeur": "employment-population ratio",
+  "extrait": "The employment-population ratio represents the number of employed people as a percentage of the civilian noninstitutional population.",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS définition inactifs",
+  "valeur": "not in the labor force",
+  "extrait": "people are classified as not in the labor force if: they were not employed during the survey reference week ; they had not actively looked for work (or been on temporary layoff) in the last 4 weeks",
+  "media": "BLS",
+  "titre": "Concepts and Definitions (CPS)",
+  "url": "https://www.bls.gov/cps/definitions.htm",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "BLS enquête ménages",
+  "valeur": "60,000",
+  "extrait": "It is a sample survey of about 60,000 eligible households",
+  "media": "BLS",
+  "titre": "Employment Situation Technical Note",
+  "url": "https://www.bls.gov/news.release/empsit.tn.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "BLS enquête entreprises",
+  "valeur": "119,000",
+  "extrait": "Each month the CES program surveys about 119,000 businesses and government agencies",
+  "media": "BLS",
+  "titre": "Employment Situation Technical Note",
+  "url": "https://www.bls.gov/news.release/empsit.tn.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "BLS différences enquêtes",
+  "valeur": "self-employed",
+  "extrait": "The household survey includes agricultural workers, self-employed workers ; These groups are excluded from the establishment survey ; employees working at more than one job and thus appearing on more than one payroll are counted separately",
+  "media": "BLS",
+  "titre": "Employment Situation Technical Note",
+  "url": "https://www.bls.gov/news.release/empsit.tn.htm",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Focus exemple population active",
+  "valeur": "63",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "60 + 3 = 63 millions",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus taux de chômage initial",
+  "valeur": "4,76",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 / 63 x 100 = 4,7619 %, arrondi 4,76 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus participation initiale",
+  "valeur": "63 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "63 / 100 x 100 = 63 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus ratio emploi",
+  "valeur": "60 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "60 / 100 x 100 = 60 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus découragés 0,5",
+  "valeur": "0,5",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "chômeurs 3 - 0,5 = 2,5 millions ; population active 60 + 2,5 = 62,5 millions",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus taux après découragement",
+  "valeur": "4,00",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "2,5 / 62,5 x 100 = 4,00 % ; participation 62,5 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Focus baisse taux",
+  "valeur": "0,76",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,76 - 4,00 = 0,76 point",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Question : retour de 1 million",
+  "valeur": "64",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "chômeurs 3 + 1 = 4 millions ; population active 64 millions ; participation 64 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Question : taux de chômage",
+  "valeur": "6,25",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4 / 64 x 100 = 6,25 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Question : hausse",
+  "valeur": "1,49",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "6,25 - 4,76 = 1,49 point",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Emploi octobre créations (format français)",
+  "valeur": "165 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "165,000 (format américain) = 165 000",
+  "url": "calcul",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Enquête ménages (format français)",
+  "valeur": "60 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "about 60,000 eligible households = environ 60 000 foyers",
+  "url": "calcul",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Enquête entreprises (format français)",
+  "valeur": "119 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "about 119,000 businesses and government agencies = environ 119 000",
+  "url": "calcul",
+  "date": "2026-11-06"
+ },
+ {
+  "affirmation": "Focus population active après découragement",
+  "valeur": "62,5",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "60 + 2,5 = 62,5 millions",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Article 990 I visé par l'amendement",
+  "valeur": "990 I",
+  "extrait": "modifie le premier alinéa du I de l'article 990 I du code général des impôts",
+  "media": "Sénat",
+  "titre": "Amendement n° I-538 rect.",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-538.html",
+  "date": "2026-11-25"
+ },
+ {
+  "affirmation": "Or règlement officiel 27/11 (GCG27)",
+  "valeur": "3,668.50",
+  "extrait": "Nov 27, 2026 3,619.80 3,712.80 3,578.80 3,668.50 ; The February gold contract settled at US$3,668.50 an ounce on Comex on Friday, November 27, 2026",
+  "media": "Yahoo Finance (et Mugglehead)",
+  "titre": "Gold Feb 27 (GCG27.CMX) Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Or règlement 20/11",
+  "valeur": "3,544.10",
+  "extrait": "Nov 20, 2026 3,660.30 3,666.90 3,531.60 3,544.10 ; its November 20 settlement of US$3,544.10",
+  "media": "Yahoo Finance",
+  "titre": "Gold Feb 27 (GCG27.CMX) Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "Or variation semaine règlement",
+  "valeur": "+3,51 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 668,50 / 3 544,10 - 1 = +3,510 %, arrondi +3,51 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Brent règlement officiel 27/11 (BZF27)",
+  "valeur": "95,44",
+  "extrait": "Nov 27, 2026 94.50 98.00 93.54 95.44 ; Brent crude futures settled at $95.44 a barrel on Friday, November 27, 2026, down $1.13 (1.2%) ; Brent settles 1.2% lower at $95.44 but logs a weekly gain before OPEC+",
+  "media": "Yahoo Finance (et MLQ, CNBC)",
+  "titre": "Brent (BZF27.NYM) Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent règlement 20/11",
+  "valeur": "92.57",
+  "extrait": "Nov 20, 2026 92.52 93.05 90.06 92.57",
+  "media": "Yahoo Finance",
+  "titre": "Brent (BZF27.NYM) Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-20"
+ },
+ {
+  "affirmation": "Brent variation semaine règlement",
+  "valeur": "+3,10 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "95,44 / 92,57 - 1 = +3,100 %, arrondi +3,10 %",
+  "url": "calcul",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Fréquentation PassBy",
+  "valeur": "PassBy",
+  "extrait": "La fréquentation des magasins américains a baissé de 2,2 % ; Près de 930 millions de visites ont été enregistrées lors du Black Friday, selon PassBy",
+  "media": "Boursorama (Reuters)",
+  "titre": "Aux États-Unis, les dépenses en ligne du « Black Friday »...",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ventes-en-ligne-du-black-friday-ont-atteint-13-1-milliards-de-dollars-aux-etats-unis-selon-les-donnees-d-adobe-analytics-640b6b2ff037eb90c3b3d118cbb6f5a9",
+  "date": "2026-11-28"
+ },
+ {
+  "affirmation": "Or règlement (format français)",
+  "valeur": "3 668,50",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,668.50 (format américain) = 3 668,50 $/once",
+  "url": "calcul",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Amendement numéro",
+  "valeur": "I-538",
+  "extrait": "Amendement n° I-538 rect. ; Adopté",
+  "media": "Sénat",
+  "titre": "Amendement n° I-538 rect.",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-538.html",
+  "date": "2026-11-25"
+ }
+]
