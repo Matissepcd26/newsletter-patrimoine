@@ -1,0 +1,758 @@
+[
+ {
+  "affirmation": "Vote première partie PLF 2027 Sénat, scrutin 209",
+  "valeur": "194",
+  "extrait": "Voici le résultat du scrutin n°209 : Nombre de suffrages exprimés 313 Pour l'adoption 194 Contre 119 La première partie du projet de loi de finances, modifiée, est adoptée.",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Voix contre",
+  "valeur": "119",
+  "extrait": "Contre 119 La première partie du projet de loi de finances, modifiée, est adoptée.",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Numéro du scrutin",
+  "valeur": "209",
+  "extrait": "Voici le résultat du scrutin n°209",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Plafond abattement 10 % abaissé à 1 000 euros (Lavarde)",
+  "valeur": "1 000",
+  "extrait": "Mme Christine Lavarde, rapporteur général. – Ce transfert devait avoir lieu en cas de suppression de l'abattement. Or le Sénat a décidé de le maintenir en abaissant son plafond à 1 000 euros.",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Abattement de 10 % des pensions de retraite",
+  "valeur": "10",
+  "extrait": "l'abaissement du plafond de l'abattement de 10 % des pensions de retraite à 1 000 euros",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Prévision de déficit 5,1 % dégradation 0,1 point",
+  "valeur": "5,1",
+  "extrait": "La prévision de solde s'établit à moins 5,1 % du PIB, soit une dégradation de 0,1 point par rapport au texte déposé par le Gouvernement. Cette détérioration s'explique notamment par la réindexation complète des pensions dans le PLFSS et la diminution de l'effort demandé aux collectivités dans le PLF.",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Dégradation de 0,1 point",
+  "valeur": "0,1",
+  "extrait": "soit une dégradation de 0,1 point par rapport au texte déposé par le Gouvernement",
+  "media": "Sénat",
+  "titre": "Compte rendu abrégé officiel du dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Adoption première partie le 29 novembre",
+  "valeur": "29 novembre",
+  "extrait": "Dimanche 29 novembre, le Sénat a adopté la première partie du projet de loi de finances pour 2027",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Rejet à l'Assemblée le 4 novembre",
+  "valeur": "4 novembre",
+  "extrait": "Mercredi 4 novembre 2026, le texte a été rejeté par l'Assemblée nationale.",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Seconde partie du 30 novembre au 9 décembre",
+  "valeur": "30 novembre",
+  "extrait": "qui aura lieu du lundi 30 novembre au mercredi 9 décembre",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Vote 194 contre 119 (MoneyVox/AFP)",
+  "valeur": "194",
+  "extrait": "À 194 voix contre 119, les sénateurs ont donné leur feu vert à cette première partie du budget.",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Objectif de déficit 5 %",
+  "valeur": "5",
+  "extrait": "ambitionne de ramener le déficit à 5 % du Produit intérieur brut (PIB) en 2027",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Lecornu reçoit les socialistes lundi soir",
+  "valeur": "lundi soir",
+  "extrait": "seront reçus dès lundi soir par Sébastien Lecornu",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Option 49.3",
+  "valeur": "49.3",
+  "extrait": "l'utilisation du 49.3 pour faire passer son budget dans les prochaines semaines",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Option ordonnances",
+  "valeur": "ordonnances",
+  "extrait": "Autre option pour le chef du gouvernement : les ordonnances.",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Pour rappel : note France A+ confirmée, perspective négative",
+  "valeur": "A+",
+  "extrait": "L'agence de notation S&P Global Ratings a confirmé vendredi la note souveraine de la France à A+ ; l'a assortie d'une perspective négative",
+  "media": "Boursorama (Reuters)",
+  "titre": "S&P assortit la note souveraine de la France d'une perspective négative",
+  "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Pour rappel : risque de fragmentation après 2027",
+  "valeur": "2027",
+  "extrait": "le risque élevé que la fragmentation politique persiste après l'élection présidentielle de 2027",
+  "media": "Boursorama (Reuters)",
+  "titre": "S&P assortit la note souveraine de la France d'une perspective négative",
+  "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Pour rappel : PIB T3 -0,2 % Insee",
+  "valeur": "0,2",
+  "extrait": "a reculé de 0,2 % au troisième trimestre après avoir stagné au deuxième et reculé de 0,2 % au premier, a annoncé l'Insee.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine la semaine dans le vert",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8.156,09",
+  "extrait": "Le CAC 40 a pris 0,58 % à 8.156,09 points, soit une hausse de 47,35 points.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine la semaine dans le vert",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "CAC 40 script",
+  "valeur": "+0,58",
+  "extrait": "CAC 40 ; 8 156,09 pts ; +0,58 % sur la séance ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "CAC 40 semaine",
+  "valeur": "2,88",
+  "extrait": "Sur la semaine, l'indice vedette parisien prend 2,88 %.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine la semaine dans le vert",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "S&P 500 script",
+  "valeur": "7 297,49",
+  "extrait": "S&P 500 ; 7 297,49 pts ; +1,60 % sur la séance ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "S&P 500 ABC Bourse",
+  "valeur": "7.297,49",
+  "extrait": "Le S&P 500 a progressé de 1,6% , à 7.297,49 points, et le Nasdaq Composite s'est adjugé 2,3%, à 24.129,50 points.",
+  "media": "ABC Bourse",
+  "titre": "USA: Wall Street confirme son rebond à l'issue d'une semaine mouvementée",
+  "url": "https://www.abcbourse.com/marches/usa-wall-street-confirme-son-rebond-a-l-issue-d-une-semaine-mouvementee_706800",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Nasdaq script",
+  "valeur": "24 129,50",
+  "extrait": "Nasdaq Composite ; 24 129,50 pts ; +2,31 % sur la séance ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Micron et Nvidia vendredi",
+  "valeur": "7,60",
+  "extrait": "Micron +7,60 %, AMD +4,56 % ; le titre n'a progressé que de 0,80 %",
+  "media": "Boursorama (AFP)",
+  "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-une-semaine-particulierement-nerveuse-142a86ed5b1f009ac80814509cb079e7",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Nvidia +0,80 %",
+  "valeur": "0,80",
+  "extrait": "le titre n'a progressé que de 0,80 %",
+  "media": "Boursorama (AFP)",
+  "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-une-semaine-particulierement-nerveuse-142a86ed5b1f009ac80814509cb079e7",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Nasdaq 12 % sous son record",
+  "valeur": "12",
+  "extrait": "12 % en deçà de son plus haut historique",
+  "media": "Boursorama (AFP)",
+  "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-une-semaine-particulierement-nerveuse-142a86ed5b1f009ac80814509cb079e7",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Rendement 10 ans américain",
+  "valeur": "4,93",
+  "extrait": "se tendait à 4,93 %, contre 4,85 % à la clôture de mercredi",
+  "media": "Boursorama (AFP)",
+  "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-une-semaine-particulierement-nerveuse-142a86ed5b1f009ac80814509cb079e7",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Rendement 10 ans mercredi",
+  "valeur": "4,85",
+  "extrait": "contre 4,85 % à la clôture de mercredi",
+  "media": "Boursorama (AFP)",
+  "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-une-semaine-particulierement-nerveuse-142a86ed5b1f009ac80814509cb079e7",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 script",
+  "valeur": "6 089,20",
+  "extrait": "Euro Stoxx 50 ; 6 089,20 pts ; +1,24 % sur la séance ; clôture du 27/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0957",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0957 ; -0,16 % sur la séance ; taux du 27/11/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar des États-Unis (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "OAT 10 ans Reuters",
+  "valeur": "4,4",
+  "extrait": "le rendement de l'OAT à dix ans a perdu 4,4 points de base à 4,6992%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, se redresse après des jours agités",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-se-redresse-apres-des-jours-agites-f3cd78bfd36ec12964968ddf70254f9e",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "OAT 10 ans AFP",
+  "valeur": "4,70",
+  "extrait": "Le rendement français à échéance 10 ans a reculé à 4,70 %, contre 4,72 % la veille.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine la semaine dans le vert",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Bund 10 ans AFP",
+  "valeur": "3,26",
+  "extrait": "Son équivalent allemand a atteint 3,26 %, contre 3,25 %.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine la semaine dans le vert",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Bund 10 ans Reuters",
+  "valeur": "3,2642",
+  "extrait": "Celui du Bund à dix ans a fini à 3,2642%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, se redresse après des jours agités",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-se-redresse-apres-des-jours-agites-f3cd78bfd36ec12964968ddf70254f9e",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Écart OAT-Bund 4,70 - 3,26 = 144 pb",
+  "valeur": "144",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or script",
+  "valeur": "3 679,90",
+  "extrait": "Or (contrat févr. 2027) ; 3 679,90 $/once ; +3,14 % sur la séance ; cours du 27/11/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Or : confiance des marchés (AuCoffre)",
+  "valeur": "confiance",
+  "extrait": "Le cours de l'or grimpe vendredi, soutenu par l'amélioration de la confiance sur les marchés",
+  "media": "ABC Bourse",
+  "titre": "L'or progresse avec l'amélioration de la confiance sur les marchés",
+  "url": "https://www.abcbourse.com/marches/l-or-progresse-avec-l-amelioration-de-la-confiance-sur-les-marches_706786",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent script",
+  "valeur": "94,03",
+  "extrait": "Brent (contrat janv. 2027) ; 94,03 $/baril ; -0,51 % sur la séance ; cours du 27/11/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Bitcoin script",
+  "valeur": "59 938,79",
+  "extrait": "Bitcoin ; 59 938,79 $ ; +1,05 % sur la séance ; clôture du 29/11/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Bitcoin sous 60 000 dollars",
+  "valeur": "60.000",
+  "extrait": "Le bitcoin repasse sous les 60.000 dollars",
+  "media": "ABC Bourse",
+  "titre": "Le bitcoin repasse sous les 60.000 dollars",
+  "url": "https://www.abcbourse.com/marches/le-bitcoin-repasse-sous-les-60000-dollars_706802",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Fed réunion 8 et 9 décembre",
+  "valeur": "8 et 9 décembre",
+  "extrait": "lors de sa réunion des 8 et 9 décembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Probabilité hausse Fed 99 %",
+  "valeur": "99",
+  "extrait": "Les marchés anticipent une probabilité de 99 % d'une hausse des taux",
+  "media": "Boursorama (Reuters)",
+  "titre": "Rebond des marchés boursiers asiatiques, Nvidia sous les projecteurs",
+  "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "FedWatch CME 25 pb quasi unanime",
+  "valeur": "25",
+  "extrait": "le marché anticipe de manière quasi unanime un relèvement des taux de 25 points de base selon l'outil FedWatch de CME Group.",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 30 NOVEMBRE AU 4 DECEMBRE: L'inflation européenne et l'emploi US en ligne de mire",
+  "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Emploi attendu 90 000",
+  "valeur": "90 000",
+  "extrait": "les analystes prévoyant une hausse de 90 000 emplois",
+  "media": "Boursorama (Reuters)",
+  "titre": "Rebond des marchés boursiers asiatiques, Nvidia sous les projecteurs",
+  "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Emploi octobre 165.000",
+  "valeur": "165.000",
+  "extrait": "Les emplois non agricoles avaient bondi de 165.000 en octobre, dépassant largement les prévisions des économistes.",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "BCE probabilité 95 % hausse 25 pb",
+  "valeur": "95",
+  "extrait": "une probabilité de 95 % qu'elle relève ses taux de 25 points de base",
+  "media": "Boursorama (Reuters)",
+  "titre": "Rebond des marchés boursiers asiatiques, Nvidia sous les projecteurs",
+  "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "BoJ probabilité 75 %",
+  "valeur": "75",
+  "extrait": "les marchés estiment à 75 % la probabilité que la Banque du Japon procède à une hausse",
+  "media": "Boursorama (Reuters)",
+  "titre": "Rebond des marchés boursiers asiatiques, Nvidia sous les projecteurs",
+  "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Pour rappel : anticipations 12 mois 3,1 -> 3,5 %",
+  "valeur": "3.5",
+  "extrait": "Median expectations for inflation over the next 12 months also rose to 3.5% from 3.1%",
+  "media": "BCE",
+  "titre": "ECB Consumer Expectations Survey results – October 2026",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Anticipations 12 mois précédent 3,1 %",
+  "valeur": "3.1",
+  "extrait": "rose to 3.5% from 3.1%",
+  "media": "BCE",
+  "titre": "ECB Consumer Expectations Survey results – October 2026",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Anticipations 5 ans 2,5 % plus haut depuis août 2022",
+  "valeur": "2.5",
+  "extrait": "Median expectations for inflation five years ahead were unchanged at 2.5% for the third consecutive month, the highest level since the start of the series in August 2022.",
+  "media": "BCE",
+  "titre": "ECB Consumer Expectations Survey results – October 2026",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Espagne PP 132 sièges 32,5 %",
+  "valeur": "132",
+  "extrait": "le PP obtient 132 sièges (32,5 % des suffrages)",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Espagne PP 32,5 %",
+  "valeur": "32,5",
+  "extrait": "le PP obtient 132 sièges (32,5 % des suffrages)",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Vox 52 sièges 16,1 %",
+  "valeur": "52",
+  "extrait": "Vox 52 (16,1 %)",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Vox 16,1 %",
+  "valeur": "16,1",
+  "extrait": "Vox 52 (16,1 %)",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Seuil majorité absolue 176",
+  "valeur": "176",
+  "extrait": "soit un total largement supérieur au seuil des 176 marquant la majorité absolue",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "PSOE 116 sièges",
+  "valeur": "116",
+  "extrait": "Le Parti socialiste (PSOE) de Pedro Sanchez n'obtient, lui, que 116 sièges",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Participation 78 %",
+  "valeur": "78",
+  "extrait": "le taux de participation aux législatives en Espagne a atteint plus de 78 %",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Feijoo changement radical",
+  "valeur": "changement radical",
+  "extrait": "Les Espagnols ont demandé « un changement radical »",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Sanchez nuit triste",
+  "valeur": "nuit triste",
+  "extrait": "C'est une nuit triste pour notre pays",
+  "media": "Boursorama (AFP)",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/espagne-la-droite-obtient-la-majorite-absolue-avec-l-extreme-droite-aux-portes-du-pouvoir-5efc9c0202ee6f02281b034837b19345",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Espagne baisses d'impôts (Reuters)",
+  "valeur": "baisses d'impôts",
+  "extrait": "laisse entrevoir des baisses d'impôts",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "OPEP+ pas d'accord, Irak bloque",
+  "valeur": "OPEP+",
+  "extrait": "l'OPEP+ n'est pas parvenue à s'entendre sur de nouveaux quotas ; l'Irak ayant bloqué une évaluation de la capacité de production pétrolière",
+  "media": "Boursorama (Reuters)",
+  "titre": "Rebond des marchés boursiers asiatiques, Nvidia sous les projecteurs",
+  "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Ormuz réouverture",
+  "valeur": "Ormuz",
+  "extrait": "le détroit d'Ormuz sera rouvert au trafic commercial",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "S&P note Nvidia sous surveillance",
+  "valeur": "surveillance",
+  "extrait": "S&P a placé sous surveillance la note de crédit du géant technologique,",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Huang témoigne le 3 décembre",
+  "valeur": "3 décembre",
+  "extrait": "Jensen Huang témoignera devant la commission bancaire du Sénat le 3 décembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "POINT HEBDO-Vers un mois de décembre à haut risque",
+  "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-vers-un-mois-de-decembre-a-haut-risque-6545aa4ea738665d565f9e120280eba5",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Agenda lundi Allemagne inflation 14h00",
+  "valeur": "14h00",
+  "extrait": "14h00 : Taux d'inflation (annuel) prel (Allemagne)",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "Agenda Macro Zonebourse : semaine du 30 au 4 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-30-au-4-decembre-2026-99e9f362f2f9eed287db9656f6f0fb84",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda Chicago PMI 15h45",
+  "valeur": "15h45",
+  "extrait": "15h45 : Indice Chicago PMI (États-Unis)",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "Agenda Macro Zonebourse : semaine du 30 au 4 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-30-au-4-decembre-2026-99e9f362f2f9eed287db9656f6f0fb84",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda Dallas Fed 16h30",
+  "valeur": "16h30",
+  "extrait": "16h30 : Dallas indice manufacturier de la Fed (États-Unis)",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "Agenda Macro Zonebourse : semaine du 30 au 4 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-30-au-4-decembre-2026-99e9f362f2f9eed287db9656f6f0fb84",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda mardi inflation flash 11h00",
+  "valeur": "11h00",
+  "extrait": "Zone euro: inflation flash de novembre (11h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 30 NOVEMBRE AU 4 DECEMBRE: L'inflation européenne et l'emploi US en ligne de mire",
+  "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda mardi ISM 16h00",
+  "valeur": "16h00",
+  "extrait": "Etats-Unis: indice ISM manufacturier de novembre (16h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 30 NOVEMBRE AU 4 DECEMBRE: L'inflation européenne et l'emploi US en ligne de mire",
+  "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Agenda vendredi emploi US 14h30",
+  "valeur": "14h30",
+  "extrait": "rapport sur l'emploi de novembre, publié le vendredi 4 décembre à 14h30",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 30 NOVEMBRE AU 4 DECEMBRE: L'inflation européenne et l'emploi US en ligne de mire",
+  "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Art. 158 CGI plafond 4 439 € par foyer",
+  "valeur": "4 439",
+  "extrait": "Les pensions et retraites font l'objet d'un abattement de 10 % qui ne peut excéder 4 439 €. Ce plafond s'applique au montant total des pensions et retraites perçues par l'ensemble des membres du foyer fiscal. Chaque année, il est révisé selon les mêmes modalités que la limite supérieure de la première tranche du barème",
+  "media": "Légifrance",
+  "titre": "Article 158 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542725/2026-11-30",
+  "date": "2026-07-01"
+ },
+ {
+  "affirmation": "Art. 158 CGI minimum 454 € par pensionné",
+  "valeur": "454",
+  "extrait": "ne peut être inférieur à 454 €, sans pouvoir excéder le montant brut des pensions et retraites. Cette disposition s'applique au montant des pensions ou retraites perçu par chaque retraité ou pensionné",
+  "media": "Légifrance",
+  "titre": "Article 158 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542725/2026-11-30",
+  "date": "2026-07-01"
+ },
+ {
+  "affirmation": "Version en vigueur depuis le 1er juillet 2026",
+  "valeur": "1er juillet 2026",
+  "extrait": "En vigueur depuis le 1er juillet 2026",
+  "media": "Légifrance",
+  "titre": "Article 158 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542725/2026-11-30",
+  "date": "2026-07-01"
+ },
+ {
+  "affirmation": "impots.gouv minimum 454 plafond 4 439",
+  "valeur": "4 439",
+  "extrait": "être inférieur à 454 € pour chacun des titulaires de pensions ; dépasser 4 439 € par foyer",
+  "media": "impots.gouv.fr",
+  "titre": "Pensions, Retraites",
+  "url": "https://www.impots.gouv.fr/particulier/pensions-retraites",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "BOFiP plafond apprécié sur la somme des abattements",
+  "valeur": "somme des abattements",
+  "extrait": "Sa mise en œuvre s'apprécie donc par rapport à la somme des abattements de 10 % éventuellement portés au minimum calculés, pour chaque titulaire, sur l'ensemble des pensions et retraites qu'il a perçues.",
+  "media": "BOFiP",
+  "titre": "RSA - Pensions et rentes viagères - Détermination du revenu net imposable - Pensions et rentes viagères à titre gratuit",
+  "url": "https://bofip.impots.gouv.fr/bofip/7458-PGP.html",
+  "date": "2015-04-21"
+ },
+ {
+  "affirmation": "BOFiP minimum sans déficit, par membre du foyer",
+  "valeur": "déficit",
+  "extrait": "Le minimum d'abattement ne peut excéder le montant brut des pensions ou retraites. Il ne peut donc avoir pour effet de créer un déficit. Le minimum d'abattement joue pour chaque membre du foyer fiscal (chacun des conjoints, chacune des personnes à charge)",
+  "media": "BOFiP",
+  "titre": "RSA - Pensions et rentes viagères - Détermination du revenu net imposable - Pensions et rentes viagères à titre gratuit",
+  "url": "https://bofip.impots.gouv.fr/bofip/7458-PGP.html",
+  "date": "2015-04-21"
+ },
+ {
+  "affirmation": "Exemple Paul 10 % x 52 000 = 5 200 ; Anne 300 -> 454 ; somme 5 654 ; retenu 4 439 ; net 55 000 - 4 439 = 50 561",
+  "valeur": "5 200 ; 52 000 ; 3 000 ; 300 ; 5 654 ; 55 000 ; 50 561",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Variante Sénat : 55 000 - 1 000 = 54 000 ; écart 3 439 ; 3 439 x 11 % = 378,29",
+  "valeur": "54 000 ; 3 439 ; 11 ; 378,29",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : 30 000 -> 3 000 ; 2 500 -> 250 -> 454 ; somme 3 454 ; net 32 500 - 3 454 = 29 046",
+  "valeur": "30 000 ; 2 500 ; 250 ; 3 454 ; 32 500 ; 29 046",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Référence art. 158 du CGI, 5, a",
+  "valeur": "158",
+  "extrait": "ne peut excéder un plafond fixé par le deuxième alinéa du a du 5 de l'article 158 du CGI",
+  "media": "BOFiP",
+  "titre": "RSA - Pensions et rentes viagères - Détermination du revenu net imposable - Pensions et rentes viagères à titre gratuit",
+  "url": "https://bofip.impots.gouv.fr/bofip/7458-PGP.html",
+  "date": "2015-04-21"
+ },
+ {
+  "affirmation": "Brent règlement vendredi -1,17 % (Reuters)",
+  "valeur": "1.17",
+  "extrait": "Brent crude futures rose 76 cents, or 0.80%, to $96.20 a barrel by 0403 GMT, after settling down 1.17% on Friday.",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil heads for first monthly loss in five on Middle East exports",
+  "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Brent règlement 96,20 - 0,76 = 95,44 (recoupe AFP 95,42, -1,2 %)",
+  "valeur": "95,44",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Brent AFP",
+  "valeur": "95,42",
+  "extrait": "tandis que le brent a cédé 1,2%, à 95,42 dollars",
+  "media": "ABC Bourse",
+  "titre": "USA: Wall Street confirme son rebond à l'issue d'une semaine mouvementée",
+  "url": "https://www.abcbourse.com/marches/usa-wall-street-confirme-son-rebond-a-l-issue-d-une-semaine-mouvementee_706800",
+  "date": "2026-11-27"
+ }
+]
