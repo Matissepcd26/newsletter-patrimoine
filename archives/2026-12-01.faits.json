@@ -1,0 +1,902 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 30/11",
+  "valeur": "8.150,11",
+  "extrait": "À Paris, le CAC 40 a perdu 0,07% à 8.150,11 points.",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "0,07",
+  "extrait": "le CAC 40 a perdu 0,07% à 8.150,11 points",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "0,05",
+  "extrait": "l'EuroStoxx 50 gagne 0,05 %",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 niveau",
+  "valeur": "6 092,09",
+  "extrait": "Euro Stoxx 50 ; 6 092,09 pts ; +0,05 % sur la séance ; clôture du 30/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "DAX",
+  "valeur": "0,31",
+  "extrait": "le DAX perd 0,31%",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Les Bourses européennes font du surplace malgré une actualité chargée",
+  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-font-du-surplace-malgre-une-actualite-chargee-21f2095195725a0b2dfc58d5d6a86cdc",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "DBV",
+  "valeur": "17,24",
+  "extrait": "DBV Technologies chute lourdement de 17,24%",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Les Bourses européennes font du surplace malgré une actualité chargée",
+  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-font-du-surplace-malgre-une-actualite-chargee-21f2095195725a0b2dfc58d5d6a86cdc",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "S&P perspective négative France (vendredi 27/11)",
+  "valeur": "négative",
+  "extrait": "S&P a abaissé vendredi sa perspective de \"stable\" à \"négative\" sur la note souveraine de la France",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Les Bourses européennes font du surplace malgré une actualité chargée",
+  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-font-du-surplace-malgre-une-actualite-chargee-21f2095195725a0b2dfc58d5d6a86cdc",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 344,73",
+  "extrait": "S&P 500 : hausse de 0,65 %, à 7 344,73 points",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "0,65",
+  "extrait": "le S&P 500 progressait de 0,65% à 7 344,7 points",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Wall Street termine un mois difficile sur une note encourageante",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-un-mois-difficile-sur-une-note-encourageante-5814e0695ffd9c0e18108d96e3f0a575",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "S&P 500 mois",
+  "valeur": "3,1",
+  "extrait": "l'indice perd 3,1 % sur le mois, sa plus forte baisse mensuelle depuis mars",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 479,21",
+  "extrait": "Nasdaq Composite : gain de 1,45 %, à 24 479,21 points",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "1,45",
+  "extrait": "Nasdaq Composite : gain de 1,45 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Nasdaq mois",
+  "valeur": "3,8",
+  "extrait": "Il a reculé de 3,8 % en novembre",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Alphabet",
+  "valeur": "7",
+  "extrait": "Alphabet : plus de +7 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "SOX",
+  "valeur": "2,7",
+  "extrait": "Indice des semi-conducteurs de Philadelphie (SOX) : +2,7 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Anthropic",
+  "valeur": "16",
+  "extrait": "Anthropic : +16 %, à 106,45 $",
+  "media": "Reuters via Boursorama",
+  "titre": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-porte-par-le-rebond-d-alphabet-et-d-autres-valeurs-liees-a-l-ia-00c6460d0d15a0264f4119235d1e801c",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Fed hausse pleinement anticipée 25 pb décembre",
+  "valeur": "25",
+  "extrait": "les marchés intègrent désormais pleinement une hausse des taux de 25 points de base en décembre",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Wall Street termine un mois difficile sur une note encourageante",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-un-mois-difficile-sur-une-note-encourageante-5814e0695ffd9c0e18108d96e3f0a575",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Fed seconde hausse janvier, troisième mars 2027",
+  "valeur": "2027",
+  "extrait": "une seconde en janvier, puis une troisième en mars 2027",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Wall Street termine un mois difficile sur une note encourageante",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-un-mois-difficile-sur-une-note-encourageante-5814e0695ffd9c0e18108d96e3f0a575",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "PMI Chicago",
+  "valeur": "57,4",
+  "extrait": "l'indice PMI de Chicago a agréablement surpris en remontant à 57,4 points en novembre, contre 55,3 en octobre",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Wall Street termine un mois difficile sur une note encourageante",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-un-mois-difficile-sur-une-note-encourageante-5814e0695ffd9c0e18108d96e3f0a575",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "PMI Chicago octobre",
+  "valeur": "55,3",
+  "extrait": "contre 55,3 en octobre",
+  "media": "Zonebourse via Boursorama",
+  "titre": "Wall Street termine un mois difficile sur une note encourageante",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-un-mois-difficile-sur-une-note-encourageante-5814e0695ffd9c0e18108d96e3f0a575",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Fed décision 9 décembre",
+  "valeur": "9 décembre",
+  "extrait": "La Fed doit annoncer sa décision le 9 décembre",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause, le dollar se raffermit alors que l'IA et les risques liés à la Fed sont au centre de l'attention",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Probabilité hausse d'un demi-point",
+  "valeur": "8",
+  "extrait": "environ 8 % de probabilité pour une hausse exceptionnelle d'un demi-point",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause, le dollar se raffermit alors que l'IA et les risques liés à la Fed sont au centre de l'attention",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "FOMC 8-9 décembre",
+  "valeur": "8-9",
+  "extrait": "December 8-9*",
+  "media": "Federal Reserve",
+  "titre": "Meeting calendars, statements, and minutes (2021-2027)",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-11-12"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "4,9655",
+  "extrait": "Le rendement à 10 ans progresse de 3 points de base, à 4,9655 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause, le dollar se raffermit alors que l'IA et les risques liés à la Fed sont au centre de l'attention",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Treasury 10 ans arrondi",
+  "valeur": "4,97",
+  "extrait": "Le rendement à 10 ans progresse de 3 points de base, à 4,97 % (4,9655 % arrondi)",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Dollar index",
+  "valeur": "104,59",
+  "extrait": "L'indice du dollar évolue près de son plus haut depuis 20 mois, à 104,59",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Dollar plus haut depuis 20 mois",
+  "valeur": "20",
+  "extrait": "près de son plus haut depuis 20 mois",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Yen",
+  "valeur": "159,59",
+  "extrait": "Le dollar reste stable à 159,59 yens, proche du seuil de 160 yens",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Seuil yen",
+  "valeur": "160",
+  "extrait": "proche du seuil de 160 yens",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "CSI 300",
+  "valeur": "1",
+  "extrait": "Les valeurs phares de la Chine continentale (CSI 300) reculent de 1 %, et le Hang Seng de Hong Kong perd 1,1 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Hang Seng",
+  "valeur": "1,1",
+  "extrait": "le Hang Seng de Hong Kong perd 1,1 %",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Ormuz attaques pétroliers, frappes ports saoudiens",
+  "valeur": "Ormuz",
+  "extrait": "attaques contre des pétroliers dans le détroit d'Ormuz, ainsi que des frappes contre des installations énergétiques et des ports saoudiens",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Huang témoigne devant le Sénat jeudi",
+  "valeur": "jeudi",
+  "extrait": "Il doit témoigner publiquement devant le Sénat américain jeudi",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Brent première baisse mensuelle depuis juin",
+  "valeur": "juin",
+  "extrait": "le brut enregistre sa première baisse mensuelle depuis juin",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers asiatiques marquent une pause",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-marquent-une-pause-le-dollar-se-raffermit-alors-que-l-ia-et-les-risques-lies-a-la-fed-sont-au-centre-de-l-attention-aad380ebb5bd708df25c5a7884baf20d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "OpenAI peine à boucler 20 milliards (FT, non vérifié Reuters)",
+  "valeur": "20",
+  "extrait": "OpenAI peine à boucler une levée de fonds de 20 milliards de dollars",
+  "media": "Reuters via Boursorama",
+  "titre": "OpenAI peine à boucler une levée de fonds de 20 milliards de dollars alors que les doutes des investisseurs s'amplifient, selon le Financial Times",
+  "url": "https://www.boursorama.com/bourse/actualites/openai-peine-a-boucler-une-levee-de-fonds-de-20-milliards-de-dollars-alors-que-les-doutes-des-investisseurs-s-amplifient-selon-le-financial-times-941f94f6b6907c3aad00ec91c1a5af17",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation Allemagne novembre",
+  "valeur": "2,7",
+  "extrait": "en Allemagne, l'inflation ralentit à 2,7 % sur un an, grâce à la baisse des prix de l'énergie",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3,26",
+  "extrait": "Nov 30, 2026 : 3.2566 ; -0.36% (soit 3,26 % arrondi)",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "1,2",
+  "extrait": "Nov 30 3.2566 ; Nov 27 3.2683 : -1,2 pb",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture",
+  "valeur": "4,64",
+  "extrait": "Nov 30, 2026 : 4.639 ; -1.40% (soit 4,64 % arrondi)",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "OAT variation",
+  "valeur": "6,6",
+  "extrait": "Nov 30 4.639 ; Nov 27 4.705 : -6,6 pb",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "OAT plus bas depuis deux mois, spread 137 pb",
+  "valeur": "137",
+  "extrait": "l'OAT à 10 ans clôture à 4,6333 %, son plus bas niveau depuis deux mois ; son écart avec le Bund se réduit à 137 points de base",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Euro recule face au dollar",
+  "valeur": "0,59",
+  "extrait": "l'euro perd 0,59 % à 1,0870 dollar",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0894",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0894 ; -0,57 % sur la séance ; taux du 30/11/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro : dollar américain (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "EUR/USD var",
+  "valeur": "0,57",
+  "extrait": "1,0894 ; -0,57 % sur la séance",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro : dollar américain (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 665,40",
+  "extrait": "Or (contrat févr. 2027) ; 3 665,40 $/once ; -0,39 % sur la séance ; cours du 30/11/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Or var",
+  "valeur": "0,39",
+  "extrait": "3 665,40 $/once ; -0,39 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "95,82",
+  "extrait": "Brent (contrat janv. 2027) ; 95,82 $/baril ; +1,90 % sur la séance ; cours du 30/11/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Brent var",
+  "valeur": "1,90",
+  "extrait": "95,82 $/baril ; +1,90 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "59 539,45",
+  "extrait": "Bitcoin ; 59 539,45 $ ; -0,67 % sur la séance ; clôture du 30/11/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Bitcoin var",
+  "valeur": "0,67",
+  "extrait": "59 539,45 $ ; -0,67 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "BCE réunion 16-17 décembre",
+  "valeur": "17",
+  "extrait": "17/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council and the General Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.fr.html",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "BCE réunion jour 1",
+  "valeur": "16",
+  "extrait": "16/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 1)",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council and the General Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.fr.html",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre consensus 11h",
+  "valeur": "3,9",
+  "extrait": "11:00 Europe Prix à la consommation (novembre) consensus 3,90 précédent 4,00",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Inflation zone euro octobre",
+  "valeur": "4,0",
+  "extrait": "Prix à la consommation (novembre) consensus 3,90 précédent 4,00",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "ISM manufacturier 16h",
+  "valeur": "55,0",
+  "extrait": "16:00 États-Unis ISM manufacturier (novembre) consensus 55,00 précédent 55,50",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "ISM précédent",
+  "valeur": "55,5",
+  "extrait": "ISM manufacturier (novembre) consensus 55,00 précédent 55,50",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "PMI manufacturier US 15h45",
+  "valeur": "54,5",
+  "extrait": "15:45 États-Unis PMI manufacturier (novembre) précédent 54,50",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Emploi US vendredi 14h30 consensus",
+  "valeur": "90 000",
+  "extrait": "14:30 États-Unis créations d'emploi (novembre) consensus 90 000 précédent 165 000",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Emploi US précédent",
+  "valeur": "165 000",
+  "extrait": "consensus 90 000 précédent 165 000",
+  "media": "ABC Bourse",
+  "titre": "Calendrier économique de la semaine du 30 novembre au 4 décembre 2026 : statistiques et agenda des marchés",
+  "url": "https://www.abcbourse.com/marches/stats_eco",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "PLF 2027 rejeté AN 4 novembre",
+  "valeur": "4 novembre",
+  "extrait": "Texte n° 362 considéré comme rejeté par l'Assemblée nationale le 4 novembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossierleg/pjlf2027.html",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "PLF 2027 transmis Sénat 19 novembre",
+  "valeur": "19 novembre",
+  "extrait": "Texte n° 155 (2026-2027) transmis au Sénat le 19 novembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossierleg/pjlf2027.html",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "PLF 2027 séance 1er au 9 décembre",
+  "valeur": "9 décembre",
+  "extrait": "discussion en séance publique les 1er, 2, 3, 4, 5, (éventuellement) 6, 7, 8 et 9 décembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossierleg/pjlf2027.html",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Taxe foncière amendement Sénat valeurs locatives à chaque vente, gouvernement contre",
+  "valeur": "valeurs locatives",
+  "extrait": "Le Sénat a adopté un amendement pour mettre à jour les valeurs locatives cadastrales à chaque vente immobilière, mesure que le gouvernement rejette, dans la navette du budget 2027",
+  "media": "MoneyVox",
+  "titre": "Simulateur de l'abattement fiscal des retraités, Crédit Mutuel, taxe foncière... Les 3 infos du lundi 30 novembre",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111491/simulateur-de-abattement-fiscal-des-retraites-credit-mutuel-taxe-fonciere-les-3-infos-du-lundi-30-novembre",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Immatriculations novembre",
+  "valeur": "12,98",
+  "extrait": "Les immatriculations de voitures neuves en France ont augmenté en novembre de 12,98% en rythme annuel",
+  "media": "Reuters via Boursorama",
+  "titre": "France-Les immatriculations de voitures neuves en hausse de 12,98% en novembre-PFA",
+  "url": "https://www.boursorama.com/bourse/actualites/france-les-immatriculations-de-voitures-neuves-en-hausse-de-12-98-en-novembre-pfa-0f5a922de915014854551c9e1223eb5d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Jours ouvrables 20 vs 19",
+  "valeur": "20",
+  "extrait": "Le mois de novembre a compté 20 jours ouvrables cette année, contre 19 l'an dernier.",
+  "media": "Reuters via Boursorama",
+  "titre": "France-Les immatriculations de voitures neuves en hausse de 12,98% en novembre-PFA",
+  "url": "https://www.boursorama.com/bourse/actualites/france-les-immatriculations-de-voitures-neuves-en-hausse-de-12-98-en-novembre-pfa-0f5a922de915014854551c9e1223eb5d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Jours ouvrables an dernier",
+  "valeur": "19",
+  "extrait": "contre 19 l'an dernier",
+  "media": "Reuters via Boursorama",
+  "titre": "France-Les immatriculations de voitures neuves en hausse de 12,98% en novembre-PFA",
+  "url": "https://www.boursorama.com/bourse/actualites/france-les-immatriculations-de-voitures-neuves-en-hausse-de-12-98-en-novembre-pfa-0f5a922de915014854551c9e1223eb5d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Cumul onze mois",
+  "valeur": "5,16",
+  "extrait": "Sur les onze premiers mois de l'année, le marché a enregistré une hausse de 5,16% sur un an",
+  "media": "Reuters via Boursorama",
+  "titre": "France-Les immatriculations de voitures neuves en hausse de 12,98% en novembre-PFA",
+  "url": "https://www.boursorama.com/bourse/actualites/france-les-immatriculations-de-voitures-neuves-en-hausse-de-12-98-en-novembre-pfa-0f5a922de915014854551c9e1223eb5d",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Livret A 1,7 % (pour rappel, arrêté jusqu'au 31 janvier 2027)",
+  "valeur": "1,7",
+  "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Livret A plafond",
+  "valeur": "22 950",
+  "extrait": "Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "150-0 B ter report de plein droit, société contrôlée",
+  "valeur": "de plein droit",
+  "extrait": "L'imposition de la plus-value réalisée lors de l'apport de titres est reportée de plein droit lorsque, toutes conditions étant par ailleurs remplies : la société bénéficiaire de l'apport est contrôlée par le contribuable ; et le montant de la soulte reçue, le cas échéant, n'excède pas 10 % de la valeur nominale des titres reçus à l'échange.",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-10",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12038-PGP",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "Soulte 10 %",
+  "valeur": "10",
+  "extrait": "le montant de la soulte reçue, le cas échéant, n'excède pas 10 % de la valeur nominale des titres reçus à l'échange",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-10",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12038-PGP",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "Société IS",
+  "valeur": "IS",
+  "extrait": "l'apport est effectué à une société de capitaux ou assimilée soumise à l'IS ou à un impôt équivalent",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-10",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12038-PGP",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "Présomption de contrôle 33,33 %",
+  "valeur": "33,33",
+  "extrait": "le contribuable est présumé exercer le contrôle de la société bénéficiaire de l'apport lorsqu'il dispose, directement ou indirectement, d'une fraction des droits de vote ou des droits dans les bénéfices sociaux égale ou supérieure à 33,33 % et qu'aucun autre associé ou actionnaire ne détient, directement ou indirectement, une fraction supérieure à la sienne",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-10",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12038-PGP",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "LF 2026 art. 11, cessions à compter du 21 février 2026",
+  "valeur": "21 février 2026",
+  "extrait": "L'article 11 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 aménage les modalités de réinvestissement prévues au 2° du I de l'article 150-0 B ter du CGI. Ces aménagements s'appliquent aux cessions de titres apportés réalisées à compter du 21 février 2026.",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Loi 2026-103",
+  "valeur": "2026-103",
+  "extrait": "L'article 11 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Délai trois ans après apport",
+  "valeur": "trois ans",
+  "extrait": "la cession à titre onéreux, le rachat par la société émettrice, le remboursement ou l'annulation des titres apportés entraînent l'expiration du report d'imposition de la plus-value d'apport et, par conséquent, l'imposition immédiate de cette plus-value lorsqu'un tel événement intervient dans un délai de trois ans, décompté de date à date, à partir de la date de réalisation de l'apport",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Réinvestissement 70 % en trois ans",
+  "valeur": "70",
+  "extrait": "il n'est pas mis fin au report d'imposition lorsque la société bénéficiaire de l'apport cède les titres dans un délai de trois ans à compter de la date de l'apport et prend l'engagement d'investir au moins 70 % du produit de la cession, dans un délai de trois ans à compter de la date de la cession",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Exclusions activités",
+  "valeur": "activités immobilières",
+  "extrait": "à l'exclusion des activités procurant des revenus garantis en raison de l'existence d'un tarif réglementé de rachat de la production ou bénéficiant d'un contrat offrant un complément de rémunération, des activités financières, des activités de gestion de son propre patrimoine mobilier et des activités de construction d'immeubles en vue de leur vente ou de leur location ainsi que des activités immobilières. Les activités de gestion de son propre patrimoine immobilier sont également exclues",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Conservation cinq ans",
+  "valeur": "cinq ans",
+  "extrait": "les actifs acquis en remploi doivent être conservés par la société cédante pendant un délai d'au moins cinq ans",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Imposition au titre de l'année d'expiration",
+  "valeur": "année d'expiration",
+  "extrait": "Le manquement à l'une de ces conditions de réinvestissement entraîne l'expiration du report d'imposition et donc l'imposition de la plus-value concernée, selon le cas : au titre de l'année d'expiration du délai de trois ans, décompté de la date de la cession",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/pgp/12039-PGP",
+  "date": "2026-08-27"
+ },
+ {
+  "affirmation": "Ancien régime 60 % deux ans",
+  "valeur": "60",
+  "extrait": "prend l'engagement d'investir au moins 60 % du produit de la cession (50 % s'agissant des cessions intervenues avant le 1er janvier 2019), dans un délai de deux ans à compter de la date de la cession",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-PVBMI-30-10-60-20-20221207",
+  "url": "https://bofip.impots.gouv.fr/bofip/12039-PGP.html/identifiant%3DBOI-RPPM-PVBMI-30-10-60-20-20221207",
+  "date": "2022-12-07"
+ },
+ {
+  "affirmation": "Exemple : prix d'acquisition",
+  "valeur": "200 000",
+  "extrait": "hypothèse de l'exemple : prix d'acquisition 200 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : valeur d'apport / prix de cession",
+  "valeur": "1 500 000",
+  "extrait": "hypothèse : valeur d'apport et prix de cession 1 500 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : plus-value d'apport",
+  "valeur": "1 300 000",
+  "extrait": "1 500 000 - 200 000 = 1 300 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : seuil 70 %",
+  "valeur": "1 050 000",
+  "extrait": "0,70 × 1 500 000 = 1 050 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : réinvestissement partiel",
+  "valeur": "900 000",
+  "extrait": "hypothèse : 900 000 € réinvestis",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : taux réinvesti",
+  "valeur": "60",
+  "extrait": "900 000 / 1 500 000 = 0,60 soit 60 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : manque",
+  "valeur": "150 000",
+  "extrait": "1 050 000 - 900 000 = 150 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : seuil sur 2 M€",
+  "valeur": "1 400 000",
+  "extrait": "0,70 × 2 000 000 = 1 400 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : prix 2 M€",
+  "valeur": "2 000 000",
+  "extrait": "hypothèse : 2 000 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Écart OAT-Bund Investing",
+  "valeur": "138",
+  "extrait": "(4,639 - 3,2566) × 100 = 138,24 pb, soit 138",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Taux réel Livret A",
+  "valeur": "2,3",
+  "extrait": "1,7 - 4,0 = -2,3 points",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "CAC 40 clôture (script)",
+  "valeur": "8 150,11",
+  "extrait": "CAC 40 ; 8 150,11 pts ; -0,07 % sur la séance ; clôture du 30/11/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Or au comptant recule, dollar plus fort",
+  "valeur": "0,82",
+  "extrait": "L'or au comptant, qui s'échangeait en baisse de 0,82 %, sous la pression d'un dollar plus fort",
+  "media": "Reuters via Boursorama",
+  "titre": "Les marchés boursiers terminent un mois de novembre mouvementé sur une note positive",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-terminent-un-mois-de-novembre-mouvemente-sur-une-note-positive-aeb5d9681519bcabb26b0607b31c45e0",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Exemple : délai de revente",
+  "valeur": "18",
+  "extrait": "hypothèse : revente 18 mois après l'apport",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Brent clôture Yahoo 30/11",
+  "valeur": "95,66",
+  "extrait": "Nov 30, 2026 : Open 94.91 High 96.83 Low 94.91 Close 95,66 ; Nov 27, 2026 Close 95,44",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZF27.NYM/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Brent variation clôture",
+  "valeur": "0,23",
+  "extrait": "(95,66 - 95,44) / 95,44 = 0,23 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or clôture Yahoo 30/11",
+  "valeur": "3 665,80",
+  "extrait": "Nov 30, 2026 Close 3 665,80 ; Nov 27, 2026 Close 3 668,50",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Or variation clôture",
+  "valeur": "0,07",
+  "extrait": "(3 665,80 - 3 668,50) / 3 668,50 = -0,07 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "BCE hausse attendue décembre",
+  "valeur": "Francfort relèvera",
+  "extrait": "Les marchés sont pratiquement certains que Francfort relèvera ses taux en décembre, mais les perspectives pour 2027 sont moins claires.",
+  "media": "Reuters via Boursorama",
+  "titre": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+  "date": "2026-11-30"
+ }
+]
