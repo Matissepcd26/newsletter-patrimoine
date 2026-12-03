@@ -1,0 +1,956 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 2/12",
+  "valeur": "8 359,09",
+  "extrait": "CAC 40 ; 8 359,09 pts ; +1,72 % sur la séance ; clôture du 02/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "1,72",
+  "extrait": "À Paris, le CAC 40 a gagné 1,72% à 8.359,09 points",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 401,26",
+  "extrait": "S&P 500 ; 7 401,26 pts ; -0,04 % sur la séance ; clôture du 02/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-0,04 %",
+  "extrait": "S&P 500 ; 7 401,26 pts ; -0,04 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 689,01",
+  "extrait": "Nasdaq Composite ; 24 689,01 pts ; -0,45 % sur la séance ; clôture du 02/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-0,45 %",
+  "extrait": "Nasdaq Composite ; 24 689,01 pts ; -0,45 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Nasdaq sous son record",
+  "valeur": "10,5",
+  "extrait": "Cet indice à forte composante technologique reste à environ 10,5% en dessous de son plus haut historique de clôture atteint le 6 octobre",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street termine en ordre dispersé alors que le rebond lié à l'IA marque une pause pour un pivot vers les valeurs de rendement",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-alors-que-le-rebond-lie-a-l-ia-marque-une-pause-pour-un-pivot-vers-les-valeurs-de-rendement-4b78d049a83f9ef1b89be0492c54ae3a",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "SOX recule",
+  "valeur": "2,6",
+  "extrait": "L'indice Philadelphia SE Semiconductor .SOX a été le plus grand perdant, reculant de 2,6%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street termine en ordre dispersé alors que le rebond lié à l'IA marque une pause pour un pivot vers les valeurs de rendement",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-alors-que-le-rebond-lie-a-l-ia-marque-une-pause-pour-un-pivot-vers-les-valeurs-de-rendement-4b78d049a83f9ef1b89be0492c54ae3a",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 210,59",
+  "extrait": "Euro Stoxx 50 ; 6 210,59 pts ; +1,19 % sur la séance ; clôture du 02/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "1,19",
+  "extrait": "L'EuroStoxx 50 a terminé la séance sur un gain de 1,19%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Stoxx défense",
+  "valeur": "2,9",
+  "extrait": "soutenu notamment par les secteurs de la défense (+2,9%) et de de l'énergie (+1,91%)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Airbus",
+  "valeur": "6,4",
+  "extrait": "Airbus a quant à lui fini la séance sur un gain de 6,4%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Sondage Lisnard",
+  "valeur": "Lisnard",
+  "extrait": "un sondage qui place, pour la première fois, le candidat libéral David Lisnard au second tour des élections présidentielles de 2027 face à Marine Le Pen",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0856",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0856 ; -0,47 % sur la séance ; taux du 02/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,47 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0856 ; -0,47 % sur la séance",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Dollar plus haut 21 mois",
+  "valeur": "21",
+  "extrait": "Le dollar a atteint mercredi son plus haut niveau depuis 21 mois, les investisseurs ayant renforcé leurs anticipations d'une hausse des taux d'intérêt par la Fed",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "OAT 10 ans",
+  "valeur": "4,5829",
+  "extrait": "En France, le rendement de l'OAT à dix ans a abandonné 14,7 points de base à 4,5829%, réduisant à 126 points de base son écart par rapport au titre allemand",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "OAT 10 ans arrondi",
+  "valeur": "4,58",
+  "extrait": "le rendement de l'OAT à dix ans a abandonné 14,7 points de base à 4,5829% (arrondi 4,58)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "OAT variation",
+  "valeur": "14,7",
+  "extrait": "le rendement de l'OAT à dix ans a abandonné 14,7 points de base",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "126",
+  "extrait": "réduisant à 126 points de base son écart par rapport au titre allemand de même échéance",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Bund 10 ans",
+  "valeur": "3,3119",
+  "extrait": "le rendement de l'obligation allemande à dix ans s'est détendu mercredi après la hausse de la veille, reculant de 1,5 point de base à 3,3119%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,31",
+  "extrait": "Der. 3,263 3,256 3,324 3,311 Var. - - - -1,3 BP (Bund 10 ans 02-12 : 3,311)",
+  "media": "Boursorama",
+  "titre": "DEU BENCHMARK 10A : Cours Taux DEUBM10A",
+  "url": "https://www.boursorama.com/bourse/taux/cours/2xDEUBM10A/",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "1,5",
+  "extrait": "reculant de 1,5 point de base à 3,3119%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "5,07",
+  "extrait": "Le rendement des Treasuries à dix ans prend près de 2 points de base à 5,0723% (arrondi 5,07)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 678,90",
+  "extrait": "Or (contrat févr. 2027) ; 3 678,90 $/once ; +1,44 % sur la séance ; cours du 02/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "+1,44 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 678,90 $/once ; +1,44 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Brent règlement 2/12 contrat février",
+  "valeur": "95,33",
+  "extrait": "BZ=F 2026-12-02 05:00:00 95.33000183105469 (2026-12-01 94.79)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours BZ=F",
+  "url": "https://finance.yahoo.com/quote/BZ%3DF/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "+0,57 %",
+  "extrait": "calcul 95,33/94,79-1 = +0,57 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Brent 54 cents",
+  "valeur": "54",
+  "extrait": "Brent crude futures settled 54 cents, or 0.6%, higher",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Brent bond veille",
+  "valeur": "4",
+  "extrait": "Both benchmarks had risen more than $4 in the previous session",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Gardiens deux pétroliers mines",
+  "valeur": "Two oil tankers",
+  "extrait": "Two oil tankers caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab and the other in the eastern part of the waterway, Iran's Revolutionary Guards navy said",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Abdollahi menace",
+  "valeur": "Abdollahi",
+  "extrait": "Iran's armed forces chief of staff Ali Abdollahi said on Wednesday that Tehran would target energy infrastructure across the region, including oil terminals, if Iran's energy infrastructure was attacked",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Exportations Golfe 80 %",
+  "valeur": "80",
+  "extrait": "Preliminary tanker-tracking data showed Gulf oil exports remained above 80% of pre-war levels in November",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "ING prime de risque",
+  "valeur": "ING",
+  "extrait": "\"While these incidents are disruptive and support the view that the market will continue to price in a higher risk premium, we're unlikely to see significantly higher prices,\" ING analysts said",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "58 856,59",
+  "extrait": "Bitcoin ; 58 856,59 $ ; -1,30 % sur la séance ; clôture du 02/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-1,30 %",
+  "extrait": "Bitcoin ; 58 856,59 $ ; -1,30 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "FedWatch 25 pb et 10 % pour 50",
+  "valeur": "25",
+  "extrait": "Les marchés anticipent largement une hausse de 25 points de base mercredi prochain, et estiment même à environ 10% la probabilité d'une augmentation exceptionnelle de 50 points de base, selon le CME FedWatch",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "FedWatch 10 %",
+  "valeur": "10",
+  "extrait": "estiment même à environ 10% la probabilité d'une augmentation exceptionnelle de 50 points de base, selon le CME FedWatch",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "FedWatch 50 pb",
+  "valeur": "50",
+  "extrait": "la probabilité d'une augmentation exceptionnelle de 50 points de base",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Sondage Reuters 93 économistes fourchette",
+  "valeur": "4.00% to 4.25%",
+  "extrait": "All 93 economists in the November 30 to December 2 Reuters poll predicted the Federal Open Market Committee would lift the federal funds rate for the second time this year to a 4.00% to 4.25% range next week",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed to raise interest rates this month and again early next year: Reuters poll",
+  "url": "https://ca.finance.yahoo.com/news/fed-raise-interest-rates-month-122411661.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Sondage 93",
+  "valeur": "93",
+  "extrait": "All 93 economists in the November 30 to December 2 Reuters poll predicted the Federal Open Market Committee would lift the federal funds rate",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed to raise interest rates this month and again early next year: Reuters poll",
+  "url": "https://ca.finance.yahoo.com/news/fed-raise-interest-rates-month-122411661.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Sondage 52 sur 93",
+  "valeur": "52",
+  "extrait": "Nearly 60% of economists, 52 of 93, expect an additional rate increase after December, with most saying by the end of March",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed to raise interest rates this month and again early next year: Reuters poll",
+  "url": "https://ca.finance.yahoo.com/news/fed-raise-interest-rates-month-122411661.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Fed 9 décembre",
+  "valeur": "9",
+  "extrait": "The Federal Reserve will raise its key interest rate on December 9 and again in the first quarter of next year",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed to raise interest rates this month and again early next year: Reuters poll",
+  "url": "https://ca.finance.yahoo.com/news/fed-raise-interest-rates-month-122411661.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Inflation US double cible",
+  "valeur": "2",
+  "extrait": "Inflation is nearly twice the Fed's 2% target",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed to raise interest rates this month and again early next year: Reuters poll",
+  "url": "https://ca.finance.yahoo.com/news/fed-raise-interest-rates-month-122411661.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "ADP 76 000",
+  "valeur": "76 000",
+  "extrait": "Le secteur privé aux Etats-Unis a recensé 76 000 (76.000 dans la dépêche) créations de postes le mois dernier, moins que prévu, montre mercredi l'enquête mensuelle du cabinet ADP",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Chômage zone euro",
+  "valeur": "6.6%",
+  "extrait": "In October 2026, the euro area seasonally adjusted unemployment rate was 6.6%, up from 6.5% in September 2026 and from 6.3% in October 2025",
+  "media": "Eurostat",
+  "titre": "Euro area unemployment at 6.6%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Chômage septembre",
+  "valeur": "6.5%",
+  "extrait": "the euro area seasonally adjusted unemployment rate was 6.6%, up from 6.5% in September 2026",
+  "media": "Eurostat",
+  "titre": "Euro area unemployment at 6.6%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre",
+  "valeur": "3.7%",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October according to a flash estimate from Eurostat",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation octobre",
+  "valeur": "4.0%",
+  "extrait": "down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Énergie 18,1 %",
+  "valeur": "18.1%",
+  "extrait": "energy is expected to have the highest annual rate in November (18.1%, compared with 21.0% in October)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE",
+  "valeur": "2.50",
+  "extrait": "2026 16 Sep. 2.50 2.65 - 2.90",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Réunion BCE 16-17 décembre",
+  "valeur": "17",
+  "extrait": "16/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 1) 17/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Marchés anticipent hausse BCE",
+  "valeur": "ce mois-ci",
+  "extrait": "Dans la zone euro, les marchés financiers anticipent également une hausse des taux ce mois-ci et une ou deux mesures supplémentaires en 2027",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Lane OIS 65 pb",
+  "valeur": "65",
+  "extrait": "The ten-year euro area OIS rate is now about 65 basis points above its 2024 average",
+  "media": "BCE",
+  "titre": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+  "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Lane trois composantes",
+  "valeur": "r*",
+  "extrait": "A rise in long-term yields may reflect some combination of: expectations of our reaction function; an increase in the natural rate, r*; and greater compensation for bearing risk",
+  "media": "BCE",
+  "titre": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+  "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "49.3 délibération",
+  "valeur": "49.3",
+  "extrait": "Le gouvernement français a dit mercredi avoir délibéré de la possibilité d'engager sa responsabilité pour faire adopter sans vote le projet de budget 2027 d'ici à la fin de l'année, en vertu de l'article 49.3 de la Constitution, mais aucun \"choix définitif\" n'est arrêté à ce stade, a déclaré son porte-parole",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Déficit État fin octobre",
+  "valeur": "134,2",
+  "extrait": "En France, le déficit du budget de l'État s'est établi à 134,2 milliards d'euros à fin octobre, selon les données publiées mercredi par le ministère de l'Action et des Comptes publics",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Eramet",
+  "valeur": "7,9",
+  "extrait": "Eramet, qui a annoncé mercredi avoir finalisé son augmentation de capital, une opération faisant de l'État français son premier actionnaire, a perdu 7,9%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux 15 ans",
+  "valeur": "3,85",
+  "extrait": "Le baromètre Meilleurtaux affiche un bon taux de 3,85% sur 15 ans, 3,95% sur 20 ans et 4,07% sur 25 ans",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux 20 ans",
+  "valeur": "3,95",
+  "extrait": "un bon taux de 3,85% sur 15 ans, 3,95% sur 20 ans et 4,07% sur 25 ans",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux 25 ans",
+  "valeur": "4,07",
+  "extrait": "un bon taux de 3,85% sur 15 ans, 3,95% sur 20 ans et 4,07% sur 25 ans",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux 240 000 revenu",
+  "valeur": "3 650",
+  "extrait": "Pour financer 240 000 euros sur 25 ans, un emprunteur doit désormais justifier 3 650 euro",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux 240 000",
+  "valeur": "240 000",
+  "extrait": "Pour financer 240 000 euros sur 25 ans",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux mensualité 25 ans",
+  "valeur": "1 276",
+  "extrait": "25 ans 4,07% 1 276 euros 3 650 euros",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux endettement 35 %",
+  "valeur": "35",
+  "extrait": "avec un taux d'endettement de 35%",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Société Générale rachat",
+  "valeur": "1,25",
+  "extrait": "SOCIÉTÉ GÉNÉRALE SOGN.PA a annoncé mercredi un programme de rachat d'actions exceptionnel de 1,25 milliard d'euros à des fins d'annulation, qui débutera au plus tôt le 4 décembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les valeurs à suivre à Paris et en Europe",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-3-decembre-2026-7483e3095f73d3d529cd9f88b9ac05c0",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Yen 161,47",
+  "valeur": "161,47",
+  "extrait": "Mercredi, le dollar a atteint son plus haut niveau depuis quatre mois, à 161,47 yens",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les ministres des Finances du Japon et des États-Unis se réuniront en ligne jeudi alors que le yen s'effondre",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ministres-des-finances-du-japon-et-des-etats-unis-se-reuniront-en-ligne-jeudi-alors-que-le-yen-s-effondre-353f91a15a77aead436f0f7146723e8f",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Katayama Bessent 14 h GMT",
+  "valeur": "14 h 00 GMT",
+  "extrait": "La réunion se tiendra vers 14 h 00 GMT, a précisé cette source directement informée du dossier",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les ministres des Finances du Japon et des États-Unis se réuniront en ligne jeudi alors que le yen s'effondre",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ministres-des-finances-du-japon-et-des-etats-unis-se-reuniront-en-ligne-jeudi-alors-que-le-yen-s-effondre-353f91a15a77aead436f0f7146723e8f",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Katayama 15 h Paris",
+  "valeur": "15 h",
+  "extrait": "calcul : 14 h 00 GMT = 15 h Paris (UTC+1 en décembre)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Katayama décisive 160",
+  "valeur": "160",
+  "extrait": "La chute de la devise japonaise sous la barre des 160 yens pour un dollar, considérée comme augmentant le risque d'une intervention visant à acheter des yens, a déclenché mercredi un avertissement verbal d'une action « décisive » de la part de Katayama",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les ministres des Finances du Japon et des États-Unis se réuniront en ligne jeudi alors que le yen s'effondre",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ministres-des-finances-du-japon-et-des-etats-unis-se-reuniront-en-ligne-jeudi-alors-que-le-yen-s-effondre-353f91a15a77aead436f0f7146723e8f",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "BoJ 18 décembre",
+  "valeur": "18",
+  "extrait": "une hausse des taux lors d'une réunion de deux jours s'achevant le 18 décembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les ministres des Finances du Japon et des États-Unis se réuniront en ligne jeudi alors que le yen s'effondre",
+  "url": "https://www.boursorama.com/bourse/actualites/les-ministres-des-finances-du-japon-et-des-etats-unis-se-reuniront-en-ligne-jeudi-alors-que-le-yen-s-effondre-353f91a15a77aead436f0f7146723e8f",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Huang audition Sénat 10 h ET",
+  "valeur": "10 a.m. ET",
+  "extrait": "Nvidia CEO Jensen Huang will testify before the Senate Banking Committee on Dec. 3, starting at 10 a.m. ET",
+  "media": "Yahoo News (NBC News)",
+  "titre": "Jensen Huang to testify he 'never provided sensitive or confidential' info to Alice Huang",
+  "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-never-provided-031204344.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Huang 16 h Paris",
+  "valeur": "16 h 00",
+  "extrait": "HEURES_NY : 10 h 00 à New York = 16 h 00 à Paris",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Huang déclaration",
+  "valeur": "never provided sensitive or confidential information",
+  "extrait": "Nvidia CEO Jensen Huang plans to tell senators Thursday that he \"never provided sensitive or confidential information\" to Alice Huang, the former Megaspeed executive who suspected of being a Chinese intelligence asset",
+  "media": "Yahoo News (NBC News)",
+  "titre": "Jensen Huang to testify he 'never provided sensitive or confidential' info to Alice Huang",
+  "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-never-provided-031204344.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Nvidia recule près de 3 %",
+  "valeur": "3",
+  "extrait": "Le géant des puces Nvidia, qui continue de monopoliser l'attention, recule de près de 3% après trois séances de gains",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-la-reprise-de-l-ia-s-essouffle-a-new-york-e59e89a0e073f9fee70a2204069637cf",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Agenda Lagarde 10h",
+  "valeur": "10h00",
+  "extrait": "10h00 : Discours de la présidente de la BCE Lagarde (Zone euro)",
+  "media": "Boursorama (AOF)",
+  "titre": "Agenda Macro Zonebourse : le 3 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-3-decembre-2026-7483e3095f73d3d529cd9f88b9ac05c0",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Agenda chômage US 14h30",
+  "valeur": "14h30",
+  "extrait": "14h30 : Inscriptions hebdomadaires au chômage (États-Unis)",
+  "media": "Boursorama (AOF)",
+  "titre": "Agenda Macro Zonebourse : le 3 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-3-decembre-2026-7483e3095f73d3d529cd9f88b9ac05c0",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Agenda ISM 16h",
+  "valeur": "16h00",
+  "extrait": "16h00 : Indice ISM services (États-Unis)",
+  "media": "Boursorama (AOF)",
+  "titre": "Agenda Macro Zonebourse : le 3 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-3-decembre-2026-7483e3095f73d3d529cd9f88b9ac05c0",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Services 90 % des créations",
+  "valeur": "90",
+  "extrait": "le secteur des services représente généralement environ 90% des créations d'emplois mensuelles hors secteur public",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street termine en ordre dispersé alors que le rebond lié à l'IA marque une pause pour un pivot vers les valeurs de rendement",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-ordre-disperse-alors-que-le-rebond-lie-a-l-ia-marque-une-pause-pour-un-pivot-vers-les-valeurs-de-rendement-4b78d049a83f9ef1b89be0492c54ae3a",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "AMF prix obligations sens inverse",
+  "valeur": "taux fixe",
+  "extrait": "Quand une obligation est à taux fixe, les coupons versés sont constants mais sa valeur varie en fonction de l'évolution des taux d'intérêt",
+  "media": "AMF",
+  "titre": "Pourquoi le prix des obligations baisse lorsque les taux montent ?",
+  "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent",
+  "date": "2017-10-16"
+ },
+ {
+  "affirmation": "AMF risque de taux",
+  "valeur": "risque de taux",
+  "extrait": "Il est donc possible qu'un investisseur perde une partie de son investissement s'il revend son obligation à taux fixe avant son échéance et alors que les taux d'intérêt ont monté depuis son investissement. On parle de « risque de taux »",
+  "media": "AMF",
+  "titre": "Pourquoi le prix des obligations baisse lorsque les taux montent ?",
+  "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent",
+  "date": "2017-10-16"
+ },
+ {
+  "affirmation": "Focus nominal 100 coupon 4 maturité 5 taux 4,58",
+  "valeur": "100",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus coupon",
+  "valeur": "4",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus valeurs actualisées",
+  "valeur": "3,82",
+  "extrait": "calcul : 3,8248 ; 3,6573 ; 3,4971 ; 3,3440 ; 83,1362",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus VA2",
+  "valeur": "3,66",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus VA3",
+  "valeur": "3,50",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus VA4",
+  "valeur": "3,34",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus VA5",
+  "valeur": "83,14",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus flux final",
+  "valeur": "104",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus prix",
+  "valeur": "97,46",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus somme t×VA",
+  "valeur": "450,69",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus duration",
+  "valeur": "4,62",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus 1,0458",
+  "valeur": "1,0458",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus sensibilité",
+  "valeur": "4,42",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus baisse 0,147",
+  "valeur": "0,147",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus approx +0,65 %",
+  "valeur": "0,65",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus prix approx 98,09",
+  "valeur": "98,09",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus prix exact 98,10",
+  "valeur": "98,10",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus +1 point approx",
+  "valeur": "4,42",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus +1 point exact",
+  "valeur": "4,30",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus prix +1 point",
+  "valeur": "93,27",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus taux 5,58",
+  "valeur": "5,58",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus 0,12 écart convexité",
+  "valeur": "0,12",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement officiel 2/12",
+  "valeur": "3 679,50",
+  "extrait": "GC=F 2026-12-02 05:00:00 3679.5 (2026-12-01 3627.7) ; GCG27.CMX 2026-12-02 3679.5 → 3 679,50",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours GC=F",
+  "url": "https://finance.yahoo.com/quote/GC%3DF/history",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Or variation règlement",
+  "valeur": "+1,43 %",
+  "extrait": "calcul 3679,5/3627,7-1 = +1,43 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Spread recalculé",
+  "valeur": "127",
+  "extrait": "calcul 4,5829-3,3119 = 1,271 soit environ 127 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-02"
+ }
+]
