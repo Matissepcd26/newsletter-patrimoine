@@ -1,6 +1,6 @@
 [
  {
-  "affirmation": "CAC 40 clôture 4 décembre",
+  "affirmation": "CAC 40 clôture",
   "valeur": "8 347,40",
   "extrait": "CAC 40 ; 8 347,40 pts ; +2,35 % sur la semaine ; clôture du 04/12/2026",
   "media": "Yahoo Finance",
@@ -9,8 +9,8 @@
   "date": "2026-12-04"
  },
  {
-  "affirmation": "CAC 40 variation semaine",
-  "valeur": "2,35",
+  "affirmation": "CAC 40 semaine",
+  "valeur": "+2,35 %",
   "extrait": "CAC 40 ; 8 347,40 pts ; +2,35 % sur la semaine ; clôture du 04/12/2026",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
@@ -19,11 +19,65 @@
  },
  {
   "affirmation": "CAC 40 vendredi",
-  "valeur": "0,22",
-  "extrait": "À Paris, le CAC 40 a perdu 0,22% à 8.347,40 points.",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
+  "valeur": "0,22%",
+  "extrait": "clôturant en baisse de 0,22% à 8.347,40 points",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "CAC mardi mercredi",
+  "valeur": "1,7%",
+  "extrait": "respectivement 0,8% et 1,7%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "CAC mardi",
+  "valeur": "0,8%",
+  "extrait": "respectivement 0,8% et 1,7%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Soitec",
+  "valeur": "5%",
+  "extrait": "Soitec a chuté de 5%, STMicroelectronics a cédé 3,5% et Schneider Electric a reculé de 2,8%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "STMicro",
+  "valeur": "3,5%",
+  "extrait": "Soitec a chuté de 5%, STMicroelectronics a cédé 3,5% et Schneider Electric a reculé de 2,8%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Schneider",
+  "valeur": "2,8%",
+  "extrait": "Soitec a chuté de 5%, STMicroelectronics a cédé 3,5% et Schneider Electric a reculé de 2,8%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Consensus emploi",
+  "valeur": "86.000",
+  "extrait": "tablaient sur 86.000 créations de postes",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
   "date": "2026-12-04"
  },
  {
@@ -37,20 +91,11 @@
  },
  {
   "affirmation": "S&P 500 semaine",
-  "valeur": "0,01",
+  "valeur": "-0,01 %",
   "extrait": "S&P 500 ; 7 297,07 pts ; -0,01 % sur la semaine ; clôture du 04/12/2026",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
   "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "S&P 500 vendredi",
-  "valeur": "1.47",
-  "extrait": "The S&P 500 fell 1.47% to end at 7,297.07",
-  "media": "CNBC",
-  "titre": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
   "date": "2026-12-04"
  },
  {
@@ -64,7 +109,7 @@
  },
  {
   "affirmation": "Nasdaq semaine",
-  "valeur": "0,24",
+  "valeur": "+0,24 %",
   "extrait": "Nasdaq Composite ; 24 186,78 pts ; +0,24 % sur la semaine ; clôture du 04/12/2026",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
@@ -72,12 +117,39 @@
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Nasdaq vendredi",
-  "valeur": "2.37",
-  "extrait": "the Nasdaq Composite dropped 2.37% to 24,186.78",
-  "media": "CNBC",
-  "titre": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "affirmation": "Wall Street vendredi Nasdaq",
+  "valeur": "2,4%",
+  "extrait": "Le Nasdaq a perdu 2,4% sur la journée, tandis que le S&P 500 et le Dow Jones ont reculé respectivement de 1,5% et 0,8%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street recule et clôture une semaine mouvementée là où elle avait commencé",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Wall Street vendredi S&P",
+  "valeur": "1,5%",
+  "extrait": "Le Nasdaq a perdu 2,4% sur la journée, tandis que le S&P 500 et le Dow Jones ont reculé respectivement de 1,5% et 0,8%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street recule et clôture une semaine mouvementée là où elle avait commencé",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Nvidia",
+  "valeur": "7,8%",
+  "extrait": "L'action Nvidia a chuté de 7,8% sur la journée, de 7,8% sur la semaine",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street recule et clôture une semaine mouvementée là où elle avait commencé",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Nvidia depuis janvier",
+  "valeur": "25,6%",
+  "extrait": "affiche actuellement une baisse de 25,6% depuis le début de l'année",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street recule et clôture une semaine mouvementée là où elle avait commencé",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
   "date": "2026-12-04"
  },
  {
@@ -91,29 +163,11 @@
  },
  {
   "affirmation": "Euro Stoxx 50 semaine",
-  "valeur": "1,84",
+  "valeur": "+1,84 %",
   "extrait": "Euro Stoxx 50 ; 6 201,54 pts ; +1,84 % sur la semaine ; clôture du 04/12/2026",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
   "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Euro Stoxx 50 vendredi",
-  "valeur": "0,32",
-  "extrait": "l'indice EuroStoxx 50 a en revanche abandonné 0,32%",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Europe deuxième semaine de gains",
-  "valeur": "deuxième",
-  "extrait": "enregistrent leur deuxième semaine consécutive de gains",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
   "date": "2026-12-04"
  },
  {
@@ -127,7 +181,7 @@
  },
  {
   "affirmation": "EUR/USD semaine",
-  "valeur": "1,42",
+  "valeur": "-1,42 %",
   "extrait": "EUR/USD (taux de référence BCE) ; 1,0801 ; -1,42 % sur la semaine ; taux du 04/12/2026",
   "media": "BCE",
   "titre": "Taux de change de référence de l'euro : dollar américain",
@@ -135,124 +189,142 @@
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Dollar sixième semaine de hausse",
-  "valeur": "sixième",
-  "extrait": "en passe d'enregistrer une sixième semaine consécutive de hausse",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "OAT 10 ans clôture vendredi",
-  "valeur": "4,5359",
-  "extrait": "En France, le rendement de l'OAT à dix ans a reculé de 6,9 points de base à 4,5359%,",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "OAT 10 ans variation vendredi",
-  "valeur": "6,9",
-  "extrait": "En France, le rendement de l'OAT à dix ans a reculé de 6,9 points de base à 4,5359%,",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "OAT 10 ans Investing 4 déc (contrôle)",
-  "valeur": "4.531",
-  "extrait": "Dec 04, 2026 : 4.531 (-1.78%)",
+  "affirmation": "OAT 10 ans 4 déc",
+  "valeur": "4,531",
+  "extrait": "04/12/2026 4,531 -1.78%",
   "media": "Investing.com",
-  "titre": "France 10-Year Bond Yield Historical Data",
-  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "titre": "Rendement Obligation France 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "OAT 10 ans Investing 27 nov (base hebdo)",
-  "valeur": "4.705",
-  "extrait": "Nov 27, 2026 : 4.705 (-0.65%)",
+  "affirmation": "OAT 10 ans 27 nov",
+  "valeur": "4,705",
+  "extrait": "27/11/2026 4,705 -0.65%",
   "media": "Investing.com",
-  "titre": "France 10-Year Bond Yield Historical Data",
-  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "titre": "Rendement Obligation France 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "OAT arrondi deux décimales",
-  "valeur": "4,54",
-  "extrait": "calcul",
+  "affirmation": "OAT 10 ans 2 déc",
+  "valeur": "4,588",
+  "extrait": "02/12/2026 4,588 -2.66% ; 01/12/2026 4,714",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation France 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OAT 10 ans 1 déc",
+  "valeur": "4,714",
+  "extrait": "02/12/2026 4,588 -2.66% ; 01/12/2026 4,714",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation France 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Bund 10 ans 4 déc",
+  "valeur": "3,2248",
+  "extrait": "04/12/2026 3,2248 -2.08%",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation Allemagne 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Bund 10 ans 27 nov",
+  "valeur": "3,2683",
+  "extrait": "27/11/2026 3,2683 +0.33%",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation Allemagne 10 ans - Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OAT variation semaine",
+  "valeur": "-17 pb",
+  "extrait": "calcul : 4,531 - 4,705 = -0,174 point, soit -17 pb",
   "media": "calcul",
   "titre": "calcul",
   "url": "calcul",
   "date": "calcul"
  },
  {
-  "affirmation": "OAT variation hebdo (4,5359 - 4,705) en pb",
-  "valeur": "17",
-  "extrait": "calcul",
+  "affirmation": "Bund variation semaine",
+  "valeur": "-4 pb",
+  "extrait": "calcul : 3,2248 - 3,2683 = -0,0435 point, soit -4 pb",
   "media": "calcul",
   "titre": "calcul",
   "url": "calcul",
   "date": "calcul"
  },
  {
-  "affirmation": "Bund clôture vendredi",
-  "valeur": "3,2261",
-  "extrait": "Le rendement du Bund allemand à dix ans a perdu 6,5 points de base à 3,2261%.",
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "131 pb",
+  "extrait": "calcul : 4,531 - 3,2248 = 1,3062 point, soit 131 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT arrondi",
+  "valeur": "4,53 %",
+  "extrait": "calcul : 4,531 arrondi à 4,53 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,22 %",
+  "extrait": "calcul : 3,2248 arrondi à 3,22 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT Boursorama",
+  "valeur": "4,5359%",
+  "extrait": "le rendement de l'OAT à dix ans a reculé de 6,9 points de base à 4,5359%",
   "media": "Boursorama (Reuters)",
   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Bund variation vendredi",
-  "valeur": "6,5",
-  "extrait": "Le rendement du Bund allemand à dix ans a perdu 6,5 points de base à 3,2261%.",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
+  "affirmation": "OAT spread 130 pb 3 déc",
+  "valeur": "130 pb",
+  "extrait": "ramenant le spread avec le Bund allemand de même échéance autour des 130 pb",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "La dette française respire pendant que Jensen Huang passe sur le gril",
+  "url": "https://www.boursorama.com/bourse/actualites/la-dette-francaise-respire-pendant-que-jensen-huang-passe-sur-le-gril-394c77383d359df32645bb88b3e1d6b6",
+  "date": "2026-12-03"
  },
  {
-  "affirmation": "Bund Investing 27 nov (base hebdo)",
-  "valeur": "3.2683",
-  "extrait": "Nov 27, 2026 : 3.2683 (+0.33%)",
-  "media": "Investing.com",
-  "titre": "Germany 10-Year Bond Yield Historical Data",
-  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
-  "date": "2026-12-04"
+  "affirmation": "OAT 24 pb mercredi",
+  "valeur": "24 pb",
+  "extrait": "après avoir cédé 24 pb hier",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "La dette française respire pendant que Jensen Huang passe sur le gril",
+  "url": "https://www.boursorama.com/bourse/actualites/la-dette-francaise-respire-pendant-que-jensen-huang-passe-sur-le-gril-394c77383d359df32645bb88b3e1d6b6",
+  "date": "2026-12-03"
  },
  {
-  "affirmation": "Bund arrondi deux décimales",
-  "valeur": "3,23",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
+  "affirmation": "Lisnard sondages",
+  "valeur": "David Lisnard",
+  "extrait": "Ce mouvement pourrait être lié à la percée dans les sondages de David Lisnard",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "La dette française respire pendant que Jensen Huang passe sur le gril",
+  "url": "https://www.boursorama.com/bourse/actualites/la-dette-francaise-respire-pendant-que-jensen-huang-passe-sur-le-gril-394c77383d359df32645bb88b3e1d6b6",
+  "date": "2026-12-03"
  },
  {
-  "affirmation": "Bund variation hebdo (3,2261 - 3,2683) en pb",
-  "valeur": "4",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Spread OAT-Bund (4,5359 - 3,2261) en pb",
-  "valeur": "131",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Or contrat février",
+  "affirmation": "Or",
   "valeur": "3 782,80",
   "extrait": "Or (contrat févr. 2027) ; 3 782,80 $/once ; +2,80 % sur la semaine ; cours du 04/12/2026 à 13 h 30 heure de New York (règlement)",
   "media": "Yahoo Finance",
@@ -262,7 +334,7 @@
  },
  {
   "affirmation": "Or semaine",
-  "valeur": "2,80",
+  "valeur": "+2,80 %",
   "extrait": "Or (contrat févr. 2027) ; 3 782,80 $/once ; +2,80 % sur la semaine ; cours du 04/12/2026 à 13 h 30 heure de New York (règlement)",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
@@ -270,7 +342,25 @@
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Brent contrat février",
+  "affirmation": "Or emplois baisse",
+  "valeur": "6,000",
+  "extrait": "U.S. nonfarm payrolls fell by 6,000 in November, well below forecasts, which eased worries that interest rates would stay high",
+  "media": "CNBC",
+  "titre": "Gold heads for second weekly gain as weak U.S. jobs data eases higher-rate worries",
+  "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Or jeudi crypto",
+  "valeur": "3%",
+  "extrait": "Gold rose nearly 3% on Thursday amid a broad crypto selloff",
+  "media": "CNBC",
+  "titre": "Gold heads for second weekly gain as weak U.S. jobs data eases higher-rate worries",
+  "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Brent script",
   "valeur": "91,62",
   "extrait": "Brent (contrat févr. 2027) ; 91,62 $/baril ; +1,59 % sur la semaine ; cours du 04/12/2026 à 14 h 30 heure de New York (règlement)",
   "media": "Yahoo Finance",
@@ -280,42 +370,33 @@
  },
  {
   "affirmation": "Brent semaine",
-  "valeur": "1,59",
-  "extrait": "Brent (contrat févr. 2027) ; 91,62 $/baril ; +1,59 % sur la semaine ; cours du 04/12/2026 à 14 h 30 heure de New York (règlement)",
+  "valeur": "+1,59 %",
+  "extrait": "Brent (contrat févr. 2027) ; 91,62 $/baril ; +1,59 % sur la semaine ; cours du 04/12/2026",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
   "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Brent règlement ICE vendredi",
-  "valeur": "91,63",
-  "extrait": "Les contrats à terme sur le Brent de février sur l'ICE ont perdu 1,31 $ pour clôturer à 91,63 $ le baril vendredi.",
-  "media": "Boursorama (Reuters)",
-  "titre": "Pétrole brut américain au comptant-Des cotations mitigées alors que le nombre d'appareils de forage aux États-Unis reste stable et que les attaques dans le détroit d'Ormuz se poursuivent",
-  "url": "https://www.boursorama.com/bourse/actualites/petrole-brut-americain-au-comptant-des-cotations-mitigees-alors-que-le-nombre-d-appareils-de-forage-aux-etats-unis-reste-stable-et-que-les-attaques-dans-le-detroit-d-ormuz-se-poursuivent-55e84407a894fc2853dbeb3f637ea720",
+  "affirmation": "Brent règlement",
+  "valeur": "91.63",
+  "extrait": "Brent crude futures settled at $91.63 a barrel, down $1.31, or 1.4%, after falling 2.5% on Thursday",
+  "media": "CNBC",
+  "titre": "Oil falls after US employment declines, crude inventories build",
+  "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Brent baisse vendredi",
-  "valeur": "1,31",
-  "extrait": "Les contrats à terme sur le Brent de février sur l'ICE ont perdu 1,31 $ pour clôturer à 91,63 $ le baril vendredi.",
-  "media": "Boursorama (Reuters)",
-  "titre": "Pétrole brut américain au comptant-Des cotations mitigées alors que le nombre d'appareils de forage aux États-Unis reste stable et que les attaques dans le détroit d'Ormuz se poursuivent",
-  "url": "https://www.boursorama.com/bourse/actualites/petrole-brut-americain-au-comptant-des-cotations-mitigees-alors-que-le-nombre-d-appareils-de-forage-aux-etats-unis-reste-stable-et-que-les-attaques-dans-le-detroit-d-ormuz-se-poursuivent-55e84407a894fc2853dbeb3f637ea720",
+  "affirmation": "Brent vendredi",
+  "valeur": "1.4%",
+  "extrait": "Brent crude futures settled at $91.63 a barrel, down $1.31, or 1.4%, after falling 2.5% on Thursday",
+  "media": "CNBC",
+  "titre": "Oil falls after US employment declines, crude inventories build",
+  "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Brent recul : stocks américains",
-  "valeur": "stocks",
-  "extrait": "l'augmentation des stocks de brut et de carburant aux États-Unis",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Bitcoin clôture 0 h UTC",
+  "affirmation": "Bitcoin",
   "valeur": "45 417,23",
   "extrait": "Bitcoin ; 45 417,23 $ ; -24,13 % sur la semaine ; clôture du 04/12/2026 à 24 h UTC",
   "media": "Yahoo Finance",
@@ -325,7 +406,7 @@
  },
  {
   "affirmation": "Bitcoin semaine",
-  "valeur": "24,13",
+  "valeur": "-24,13 %",
   "extrait": "Bitcoin ; 45 417,23 $ ; -24,13 % sur la semaine ; clôture du 04/12/2026 à 24 h UTC",
   "media": "Yahoo Finance",
   "titre": "Historique des cours",
@@ -333,714 +414,750 @@
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Bitcoin sous 46 000 $ première fois depuis 2024",
-  "valeur": "46,000",
-  "extrait": "falling below $46,000 for the first time since 2024",
-  "media": "CoinDesk",
-  "titre": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-  "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Bitcoin a effacé gains depuis ETF 11 janvier 2024",
-  "valeur": "January 11, 2024",
-  "extrait": "round-tripped all gains since the heralded launch of the spot ETFs on January 11, 2024",
-  "media": "CoinDesk",
-  "titre": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-  "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Bitcoin : avertissement d'agences de sécurité américaines (CNBC)",
-  "valeur": "security agencies",
-  "extrait": "after U.S. security agencies warned about potential encryption risks from AI and quantum computing",
+  "affirmation": "Bitcoin jeudi CNBC",
+  "valeur": "12%",
+  "extrait": "Bitcoin was last lower by 12% at $52,124.24",
   "media": "CNBC",
-  "titre": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-  "date": "2026-12-04"
+  "titre": "Bitcoin drops 12% as quantum security worries grow",
+  "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Avertissement NSA CISA",
+  "valeur": "do not present an immediate and widespread threat",
+  "extrait": "advances do not present an immediate and widespread threat to that cryptography",
+  "media": "CNBC",
+  "titre": "Bitcoin drops 12% as quantum security worries grow",
+  "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "NSA CISA ONCD",
+  "valeur": "NSA",
+  "extrait": "The NSA, CISA, and the Office of the National Cyber Director issued a joint statement saying AI advances impact the security of some cryptography currently in use",
+  "media": "CNBC",
+  "titre": "Bitcoin drops 12% as quantum security worries grow",
+  "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+  "date": "2026-12-03"
  },
  {
   "affirmation": "Emploi US novembre",
-  "valeur": "6,000",
-  "extrait": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent",
+  "valeur": "-6,000",
+  "extrait": "Total nonfarm payroll employment was essentially unchanged in November (-6,000)",
   "media": "BLS",
-  "titre": "The Employment Situation — November 2026",
+  "titre": "The Employment Situation - November 2026",
   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Chômage US novembre",
-  "valeur": "4.0",
-  "extrait": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent",
+  "affirmation": "Emploi US 6000",
+  "valeur": "6.000",
+  "extrait": "L'économie américaine a perdu 6.000 emplois le mois dernier",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Chômage US",
+  "valeur": "4.0 percent",
+  "extrait": "the unemployment rate changed little at 4.0 percent",
   "media": "BLS",
-  "titre": "The Employment Situation — November 2026",
+  "titre": "The Employment Situation - November 2026",
   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Révisions septembre-octobre",
+  "affirmation": "Chômage attendu",
+  "valeur": "4,1%",
+  "extrait": "anticipait une stabilité à 4,1%",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Révisions emploi",
   "valeur": "78,000",
-  "extrait": "With these revisions, employment in September and October combined is 78,000 lower than previously reported.",
+  "extrait": "September and October together are 78,000 lower than previously reported",
   "media": "BLS",
-  "titre": "The Employment Situation — November 2026",
+  "titre": "The Employment Situation - November 2026",
   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Salaire horaire sur un an",
-  "valeur": "3.0",
-  "extrait": "Over the past 12 months, average hourly earnings have increased by 3.0 percent.",
-  "media": "BLS",
-  "titre": "The Employment Situation — November 2026",
-  "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "FedWatch probabilité hausse 25 pb",
-  "valeur": "94%",
-  "extrait": "a more than 94% likelihood of policymakers raising rates by a quarter percentage point",
-  "media": "CNBC",
-  "titre": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Hausse Fed attendue de 25 pb la semaine prochaine",
-  "valeur": "25",
-  "extrait": "relever les taux d'intérêt de 25 points de base lors de leur réunion de la semaine prochaine",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Marché : hausse de 50 pb écartée",
-  "valeur": "50",
-  "extrait": "écartent désormais toute possibilité d'une hausse des taux de 50 points de base mercredi",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Marché : deux hausses en 2027",
-  "valeur": "deux",
-  "extrait": "anticipent seulement deux nouvelles hausses d'un quart de point en 2027",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Réunion FOMC 8-9 décembre 2026",
-  "valeur": "8-9",
-  "extrait": "December 8-9*",
-  "media": "Federal Reserve",
-  "titre": "Meeting calendars and information",
-  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-  "date": "2026-11-18"
- },
- {
-  "affirmation": "Fourchette Fed (pour rappel, 28 octobre)",
-  "valeur": "3-3/4 to 4",
+  "affirmation": "Fed fourchette",
+  "valeur": "3-3/4 to 4 percent",
   "extrait": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
-  "media": "Federal Reserve",
-  "titre": "Federal Reserve issues FOMC statement (October 28, 2026)",
+  "media": "Réserve fédérale",
+  "titre": "Federal Reserve issues FOMC statement",
   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
   "date": "2026-10-28"
  },
  {
-  "affirmation": "Fourchette Fed en pourcentage",
-  "valeur": "3.75% to 4%",
-  "extrait": "The current target range is 3.75% to 4%.",
-  "media": "CNBC",
-  "titre": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "affirmation": "Fed fourchette fr",
+  "valeur": "3,75 %",
+  "extrait": "fourchette 3-3/4 to 4 percent, soit 3,75 % à 4 %",
+  "media": "Réserve fédérale",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "Fed réunion",
+  "valeur": "Dec. 8-9",
+  "extrait": "Markets still expect another rate hike at the Dec. 8-9 meeting; Futures markets continued to assign a high probability to a 25-basis-point increase",
+  "media": "Kitco",
+  "titre": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+  "url": "https://kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Fed : inflation élevée (pour rappel)",
-  "valeur": "elevated",
-  "extrait": "Inflation remains elevated.",
-  "media": "Federal Reserve",
-  "titre": "Federal Reserve issues FOMC statement (October 28, 2026)",
-  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-  "date": "2026-10-28"
+  "affirmation": "Fed hausse 25 pb",
+  "valeur": "25-basis-point",
+  "extrait": "Futures markets continued to assign a high probability to a 25-basis-point increase",
+  "media": "Kitco",
+  "titre": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+  "url": "https://kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+  "date": "2026-12-04"
  },
  {
-  "affirmation": "Inflation zone euro novembre flash",
-  "valeur": "3.7",
-  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
+  "affirmation": "Hausses 2027",
+  "valeur": "deux hausses de taux de 0,25 point en 2027",
+  "extrait": "Les opérateurs anticipent désormais seulement deux hausses de taux de 0,25 point en 2027, contre jusqu'à trois auparavant",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
+  "date": "2026-12-04"
  },
  {
-  "affirmation": "Inflation zone euro octobre",
-  "valeur": "4.0",
-  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
- },
- {
-  "affirmation": "Énergie zone euro novembre",
-  "valeur": "18.1",
-  "extrait": "energy is expected to have the highest annual rate in November (18.1%, compared with 21.0% in October)",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
- },
- {
-  "affirmation": "Services zone euro novembre",
-  "valeur": "3.1",
-  "extrait": "followed by services (3.1%, compared with 3.3% in October)",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
- },
- {
-  "affirmation": "France IPCH novembre estimé",
-  "valeur": "3.2",
-  "extrait": "France 3.2e (HICP annual rate, November 2026)",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
- },
- {
-  "affirmation": "Données complètes Eurostat 17 décembre",
-  "valeur": "17 December 2026",
-  "extrait": "the next release with full data for November 2026 is scheduled for 17 December 2026",
-  "media": "Eurostat",
-  "titre": "Euro area annual inflation down to 3.7%",
-  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-  "date": "2026-12-01"
- },
- {
-  "affirmation": "Taux de dépôt BCE depuis 16 septembre",
-  "valeur": "2.50",
-  "extrait": "2026, 16 Sep. : deposit facility 2.50, MRO 2.65, marginal lending 2.90",
-  "media": "BCE",
-  "titre": "Key ECB interest rates",
-  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-  "date": "2026-09-16"
- },
- {
-  "affirmation": "BCE hausse attendue 17 décembre",
+  "affirmation": "BCE attendue 17 décembre",
   "valeur": "17 décembre",
-  "extrait": "La Banque centrale européenne (BCE) devrait également relever ses taux d'intérêt le 17 décembre prochain",
+  "extrait": "une nouvelle hausse de taux est attendue le 17 décembre",
   "media": "Boursorama (Reuters)",
   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
   "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Production industrielle France octobre",
-  "valeur": "1,7",
-  "extrait": "En France, la production industrielle a augmenté bien plus que prévu en octobre, de 1,7%",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
+  "affirmation": "BCE taux dépôt",
+  "valeur": "2.50%",
+  "extrait": "will remain unchanged at 2.50%, 2.65% and 2.90% respectively",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+  "date": "2026-10-29"
  },
  {
-  "affirmation": "Conseil des ministres délibère sur 49.3 mercredi 2 décembre",
-  "valeur": "49.3",
-  "extrait": "Face à l'impasse budgétaire, Lecornu n'écarte plus un \"49.3\" et le risque d'une censure",
-  "media": "Boursorama (Reuters)",
-  "titre": "Face à l'impasse budgétaire, Lecornu n'écarte plus un \"49.3\" et le risque d'une censure",
-  "url": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c",
+  "affirmation": "Inflation zone euro",
+  "valeur": "3.7%",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation octobre",
+  "valeur": "4.0%",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Énergie",
+  "valeur": "18,1 %",
+  "extrait": "Énergie : 18,1 % (contre 21,0 %)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Énergie octobre",
+  "valeur": "21,0 %",
+  "extrait": "Énergie : 18,1 % (contre 21,0 %)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Services",
+  "valeur": "3,1 %",
+  "extrait": "Services : 3,1 % (contre 3,3 %)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "France IPCH",
+  "valeur": "3,2 %",
+  "extrait": "France : 3,2 % en novembre 2026, contre 3,7 % en octobre",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "PIB T3",
+  "valeur": "0,2 %",
+  "extrait": "Le produit intérieur brut (PIB) en volume recule de 0,2 % au troisième trimestre 2026",
+  "media": "Insee",
+  "titre": "Au troisième trimestre 2026, le PIB recule",
+  "url": "https://insee.fr/fr/statistiques/9165918",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Sénat recettes",
+  "valeur": "194 voix",
+  "extrait": "Dimanche 29 novembre, adoptée par 194 voix pour et 119 contre",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Sénat contre",
+  "valeur": "119 contre",
+  "extrait": "Dimanche 29 novembre, adoptée par 194 voix pour et 119 contre",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Sénat calendrier",
+  "valeur": "9 décembre",
+  "extrait": "du lundi 30 novembre au mercredi 9 décembre",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "AN rejet",
+  "valeur": "4 novembre",
+  "extrait": "Mercredi 4 novembre 2026, rejeté par l'Assemblée nationale",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Déficit 5,1 %",
+  "valeur": "5,1 %",
+  "extrait": "un déficit à 5,1 % du PIB en 2027 - contre 5,4 % en 2026",
+  "media": "MoneyVox (AFP)",
+  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
+  "url": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Déficit 2026",
+  "valeur": "5,4 %",
+  "extrait": "un déficit à 5,1 % du PIB en 2027 - contre 5,4 % en 2026",
+  "media": "MoneyVox (AFP)",
+  "titre": "Budget 2027 : premier feu vert au Sénat",
+  "url": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Objectif 5 %",
+  "valeur": "5 %",
+  "extrait": "ramener le déficit à 5 % du Produit intérieur brut (PIB) en 2027",
+  "media": "MoneyVox (AFP)",
+  "titre": "Budget 2027 : premier feu vert au Sénat",
+  "url": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Lecornu 49.3",
+  "valeur": "49",
+  "extrait": "article 49 alinéa 3 de la Constitution",
+  "media": "Boursorama (AFP)",
+  "titre": "Lecornu prêt à risquer la censure sur les budgets",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/lecornu-pret-a-risquer-la-censure-sur-les-budgets-b6e64227cc31cc7a0d10d8272ffa1172",
   "date": "2026-12-02"
  },
  {
-  "affirmation": "Porte-parole : pas de choix définitif",
-  "valeur": "choix définitif",
-  "extrait": "ça ne préjuge évidemment en rien du choix définitif",
-  "media": "Boursorama (Reuters)",
-  "titre": "Face à l'impasse budgétaire, Lecornu n'écarte plus un \"49.3\" et le risque d'une censure",
-  "url": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c",
+  "affirmation": "Lecornu avant Noël",
+  "valeur": "dans les temps, avant Noël",
+  "extrait": "Lecornu veut un budget dans les temps, avant Noël",
+  "media": "Boursorama (AFP)",
+  "titre": "Lecornu prêt à risquer la censure sur les budgets",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/lecornu-pret-a-risquer-la-censure-sur-les-budgets-b6e64227cc31cc7a0d10d8272ffa1172",
   "date": "2026-12-02"
  },
  {
-  "affirmation": "Objectif déficit 2027",
-  "valeur": "5%",
-  "extrait": "un déficit public de 5% l'an prochain",
-  "media": "Boursorama (Reuters)",
-  "titre": "Face à l'impasse budgétaire, Lecornu n'écarte plus un \"49.3\" et le risque d'une censure",
-  "url": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "RN : désindexation des retraites ligne rouge",
+  "affirmation": "Chenu",
   "valeur": "infranchissable",
-  "extrait": "ligne rouge 'infranchissable'",
-  "media": "Boursorama (Reuters)",
-  "titre": "Face à l'impasse budgétaire, Lecornu n'écarte plus un \"49.3\" et le risque d'une censure",
-  "url": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "PLF 2027 rejeté par l'Assemblée 4 novembre (pour rappel)",
-  "valeur": "4 novembre 2026",
-  "extrait": "considéré comme rejeté par l'Assemblée nationale le 4 novembre 2026",
-  "media": "Sénat",
-  "titre": "Projet de loi de finances pour 2027",
-  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-  "date": "2026-11-19"
- },
- {
-  "affirmation": "PLF 2027 séance publique Sénat",
-  "valeur": "5, 6, 7, 8 et 9 décembre 2026",
-  "extrait": "5, 6, 7, 8 et 9 décembre 2026",
-  "media": "Sénat",
-  "titre": "Projet de loi de finances pour 2027",
-  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-  "date": "2026-11-19"
- },
- {
-  "affirmation": "Sénat adopte partie recettes 194 contre 119 (pour rappel)",
-  "valeur": "194",
-  "extrait": "À 194 voix contre 119, les sénateurs ont donné leur feu vert à cette première partie du budget",
-  "media": "Moneyvox",
-  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
-  "url": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
-  "date": "2026-11-29"
- },
- {
-  "affirmation": "Sénat 119 contre",
-  "valeur": "119",
-  "extrait": "À 194 voix contre 119, les sénateurs ont donné leur feu vert à cette première partie du budget",
-  "media": "Moneyvox",
-  "titre": "Budget 2027 : premier feu vert au Sénat, à l'aube d'une semaine de négociations",
-  "url": "https://www.moneyvox.fr/impot/actualites/111479/budget-2027-premier-feu-vert-au-senat-a-aube-une-semaine-de-negociations",
-  "date": "2026-11-29"
- },
- {
-  "affirmation": "Taux moyen 15 ans décembre (Pretto)",
-  "valeur": "3,59",
-  "extrait": "15 ans : 3,59 %",
-  "media": "Moneyvox",
-  "titre": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
-  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "Taux moyen 20 ans décembre (Pretto)",
-  "valeur": "3,80",
-  "extrait": "20 ans : 3,80 %",
-  "media": "Moneyvox",
-  "titre": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
-  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "Taux moyen 25 ans décembre (Pretto)",
-  "valeur": "3,91",
-  "extrait": "25 ans : 3,91 %",
-  "media": "Moneyvox",
-  "titre": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
-  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "Taux de crédit au-delà de 4 % (titre)",
-  "valeur": "4%",
-  "extrait": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
-  "media": "Moneyvox",
-  "titre": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
-  "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques",
-  "date": "2026-12-02"
- },
- {
-  "affirmation": "Ormuz : attaques contre navires se poursuivent",
-  "valeur": "Ormuz",
-  "extrait": "les attaques contre des navires se poursuivaient dans le détroit d'Ormuz",
-  "media": "Boursorama (Reuters)",
-  "titre": "Pétrole brut américain au comptant-Des cotations mitigées alors que le nombre d'appareils de forage aux États-Unis reste stable et que les attaques dans le détroit d'Ormuz se poursuivent",
-  "url": "https://www.boursorama.com/bourse/actualites/petrole-brut-americain-au-comptant-des-cotations-mitigees-alors-que-le-nombre-d-appareils-de-forage-aux-etats-unis-reste-stable-et-que-les-attaques-dans-le-detroit-d-ormuz-se-poursuivent-55e84407a894fc2853dbeb3f637ea720",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Armée US : drone maritime iranien frappé",
-  "valeur": "drone maritime iranien",
-  "extrait": "ses forces avaient frappé un drone maritime iranien qui tentait de poser des mines",
-  "media": "Boursorama (Reuters)",
-  "titre": "Pétrole brut américain au comptant-Des cotations mitigées alors que le nombre d'appareils de forage aux États-Unis reste stable et que les attaques dans le détroit d'Ormuz se poursuivent",
-  "url": "https://www.boursorama.com/bourse/actualites/petrole-brut-americain-au-comptant-des-cotations-mitigees-alors-que-le-nombre-d-appareils-de-forage-aux-etats-unis-reste-stable-et-que-les-attaques-dans-le-detroit-d-ormuz-se-poursuivent-55e84407a894fc2853dbeb3f637ea720",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Trump : pilote F-16 secouru",
-  "valeur": "F-16",
-  "extrait": "Donald Trump a annoncé vendredi qu'un pilote américain de F-16 avait été secouru.",
+  "extrait": "Sébastien Chenu juge la désindexation des retraites infranchissable",
   "media": "Boursorama (AFP)",
-  "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-  "url": "https://www.boursorama.com/actualite-economique/actualites/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-l-iran-28c6ab61af55c8e23f6a30e00788a137",
-  "date": "2026-12-05"
+  "titre": "Lecornu prêt à risquer la censure sur les budgets",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/lecornu-pret-a-risquer-la-censure-sur-les-budgets-b6e64227cc31cc7a0d10d8272ffa1172",
+  "date": "2026-12-02"
  },
  {
-  "affirmation": "Centcom : enquête sur la cause",
-  "valeur": "enquête",
-  "extrait": "Une enquête est ouverte sur la cause exacte de l'incident.",
-  "media": "Boursorama (AFP)",
-  "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-  "url": "https://www.boursorama.com/actualite-economique/actualites/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-l-iran-28c6ab61af55c8e23f6a30e00788a137",
-  "date": "2026-12-05"
+  "affirmation": "Crédit 20 ans Pretto",
+  "valeur": "3,80 %",
+  "extrait": "20 ans : Pretto 3,80 %, Eloa 3,74 %, Empruntis 3,97 %, Meilleurtaux 3,90 %, Vousfinancer 3,90 %",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%, apport personnel... Les banques durcissent les conditions en décembre",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
  },
  {
-  "affirmation": "Trump : touché ou problème technique",
-  "valeur": "touché",
-  "extrait": "Il a peut-être été touché, ou alors il s'agit peut-être d'un problème lié à l'appareil lui-même.",
-  "media": "Boursorama (AFP)",
-  "titre": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-  "url": "https://www.boursorama.com/actualite-economique/actualites/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-l-iran-28c6ab61af55c8e23f6a30e00788a137",
-  "date": "2026-12-05"
+  "affirmation": "Crédit 20 ans Meilleurtaux",
+  "valeur": "3,90 %",
+  "extrait": "20 ans : Pretto 3,80 %, Eloa 3,74 %, Empruntis 3,97 %, Meilleurtaux 3,90 %, Vousfinancer 3,90 %",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
  },
  {
-  "affirmation": "OpenAI chiffre d'affaires décevant (WSJ)",
-  "valeur": "OpenAI",
-  "extrait": "Si un article du Wall Street Journal sur le chiffre d'affaires décevant d'OpenAI avait déjà refroidi les ardeurs",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
+  "affirmation": "Crédit 25 ans Meilleurtaux",
+  "valeur": "4,05 %",
+  "extrait": "25 ans : Pretto 3,91 %, Eloa 3,79 %, Empruntis 4,05 %, Meilleurtaux 4,05 %, Vousfinancer 4,40 %",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Crédit 25 ans Vousfinancer",
+  "valeur": "4,40 %",
+  "extrait": "25 ans : Pretto 3,91 %, Eloa 3,79 %, Empruntis 4,05 %, Meilleurtaux 4,05 %, Vousfinancer 4,40 %",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Hausse CA IDF",
+  "valeur": "0,20 point",
+  "extrait": "une hausse de 0,20 point sur tous ses barèmes depuis le 24 novembre",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Revenus requis",
+  "valeur": "3 590",
+  "extrait": "pour emprunter 240 000 euros sur 25 ans, il faut désormais gagner 3 590 euros net par mois, contre 3 400 euros en janvier",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Revenus janvier",
+  "valeur": "3 400",
+  "extrait": "pour emprunter 240 000 euros sur 25 ans, il faut désormais gagner 3 590 euros net par mois, contre 3 400 euros en janvier",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Emprunt 240 000",
+  "valeur": "240 000",
+  "extrait": "pour emprunter 240 000 euros sur 25 ans",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : des taux à plus de 4%",
+  "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Iran Hormuz",
+  "valeur": "Strait of Hormuz",
+  "extrait": "Iran has continued attacks on oil and gas tankers transiting the Strait of Hormuz",
+  "media": "CNBC",
+  "titre": "Oil falls after US employment declines, crude inventories build",
+  "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Nvidia : report possible dépôt comptes SEC, non confirmé",
-  "valeur": "SEC",
-  "extrait": "le report du dépôt des comptes trimestriels de Nvidia auprès de la Securities and Exchange Commission (SEC)",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
+  "affirmation": "Houthis",
+  "valeur": "Houthis",
+  "extrait": "Yemen's Houthis have attacked Saudi energy infrastructure, threatening Gulf energy exports",
+  "media": "CNBC",
+  "titre": "Oil falls after US employment declines, crude inventories build",
+  "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
   "date": "2026-12-04"
  },
  {
-  "affirmation": "Nvidia n'a pas confirmé",
-  "valeur": "confirmé",
-  "extrait": "Bien que Nvidia n'ait pas confirmé cette information",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "Huang : audition musclée au Sénat",
-  "valeur": "Sénat",
-  "extrait": "une audition publique musclée devant le Sénat américain",
-  "media": "Boursorama (Reuters)",
-  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
-  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1",
-  "date": "2026-12-04"
- },
- {
-  "affirmation": "IPC américain novembre publié 10 décembre 8 h 30 NY",
-  "valeur": "08:30",
-  "extrait": "November 2026 : Dec. 10, 2026, 08:30 AM",
+  "affirmation": "IPC US 10 déc",
+  "valeur": "Dec. 10, 2026",
+  "extrait": "November 2026 ; Dec. 10, 2026 ; 08:30 AM",
   "media": "BLS",
-  "titre": "Schedule of Releases for the Consumer Price Index",
+  "titre": "Consumer Price Index release schedule",
   "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "PER limite légale",
+  "valeur": "10 %",
+  "extrait": "une fraction égale à 10 % de ses revenus d'activité professionnelle, retenus dans la limite de huit fois le montant annuel du plafond",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER plancher",
+  "valeur": "10 % du montant annuel du plafond",
+  "extrait": "ou, si elle est plus élevée, une somme égale à 10 % du montant annuel du plafond précité",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER report cinq ans",
+  "valeur": "cinq années suivantes",
+  "extrait": "peut être utilisée au cours de l'une des cinq années suivantes",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER mutualisation",
+  "valeur": "imposition commune",
+  "extrait": "les membres d'un couple marié ou les partenaires d'un PACS soumis à imposition commune peuvent déduire leurs cotisations dans une limite annuelle égale au total des montants déductibles pour chaque membre du couple",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER loi 2026-103",
+  "valeur": "2026-103",
+  "extrait": "En vigueur depuis le 21 février 2026, modifié par la LOI n°2026-103 du 19 février 2026",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER 8 PASS BOFiP",
+  "valeur": "huit fois",
+  "extrait": "lesquels sont retenus dans la limite de huit fois le montant annuel du plafond de la sécurité sociale",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20 - Limites de déduction des cotisations et primes d'épargne retraite",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "PER PERCO BOFiP",
+  "valeur": "PERCO",
+  "extrait": "au PERCO ou au PERECO (versements exonérés tels que l'abondement de l'entreprise)",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20 - Limites de déduction des cotisations et primes d'épargne retraite",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "PER article 83 BOFiP",
+  "valeur": "article 83",
+  "extrait": "les sommes versées en N-1 aux régimes de retraite supplémentaire article 83 au PERO",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "PER excédent",
+  "valeur": "ne sont pas reportables",
+  "extrait": "Les cotisations excédant la limite ne sont pas reportables",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "PER report BOFiP",
+  "valeur": "cinq années",
+  "extrait": "la différence positive peut être utilisée au cours de l'une des cinq années suivantes",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "PER plafond 2026 max",
+  "valeur": "37 680 €",
+  "extrait": "Pour les cotisations versées en 2026, le plafond de déductibilité est fixé à : 10 % des revenus professionnels de 2025, nets de cotisations sociales et de frais professionnels, dans la limite de 37 680 €, 4 710 €, si ce montant est plus élevé",
+  "media": "economie.gouv.fr",
+  "titre": "Comment fonctionne le plan d'épargne retraite (PER) individuel ?",
+  "url": "https://www.economie.gouv.fr/particuliers/plan-epargne-retraite-individuel",
   "date": "2026-12-05"
  },
  {
-  "affirmation": "Conversion 8 h 30 New York = 14 h 30 Paris",
-  "valeur": "14 h 30",
-  "extrait": "8 h 30 à New York = 14 h 30 à Paris",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
+  "affirmation": "PER plafond 2026 min",
+  "valeur": "4 710 €",
+  "extrait": "dans la limite de 37 680 €, 4 710 €, si ce montant est plus élevé",
+  "media": "economie.gouv.fr",
+  "titre": "Comment fonctionne le plan d'épargne retraite (PER) individuel ?",
+  "url": "https://www.economie.gouv.fr/particuliers/plan-epargne-retraite-individuel",
+  "date": "2026-12-05"
  },
  {
-  "affirmation": "Art. 150 VH bis I champ",
-  "valeur": "domiciliées fiscalement en France",
-  "extrait": "les plus-values réalisées par les personnes physiques domiciliées fiscalement en France",
+  "affirmation": "Barème 11 %",
+  "valeur": "11 %",
+  "extrait": "11 % pour la fraction supérieure à 11 600 € et inférieure ou égale à 29 579 €",
   "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
+  "titre": "Article 197 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051212954",
+  "date": "2026-02-21"
  },
  {
-  "affirmation": "Art. 150 VH bis II.A échanges sans soulte",
-  "valeur": "sans soulte",
-  "extrait": "ne sont pas applicables, au titre de l'année d'échange, aux opérations d'échange sans soulte",
-  "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
- },
- {
-  "affirmation": "Art. 150 VH bis II.B seuil 305 €",
-  "valeur": "305",
-  "extrait": "Les personnes réalisant des cessions dont la somme des prix, tels que définis au A du III, n'excède pas 305 € au cours de l'année d'imposition hors opérations mentionnées au A du présent II, sont exonérées.",
-  "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
- },
- {
-  "affirmation": "Art. 150 VH bis III formule",
-  "valeur": "valeur globale",
-  "extrait": "La plus ou moins-value brute réalisée lors de la cession de biens ou droits mentionnés au I est égale à la différence entre, d'une part, le prix de cession et, d'autre part, le produit du prix total d'acquisition de l'ensemble du portefeuille de crypto-actifs par le quotient du prix de cession sur la valeur globale de ce portefeuille.",
-  "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
- },
- {
-  "affirmation": "Art. 150 VH bis IV moins-values même année",
-  "valeur": "même année",
-  "extrait": "Les moins-values brutes subies au cours d'une année d'imposition au titre des cessions de biens ou droits mentionnés au I, autres que celles entrant dans le champ du II, sont imputées exclusivement sur les plus-values brutes de même nature, réalisées au titre de cette même année.",
-  "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
- },
- {
-  "affirmation": "BOFiP § 100 prix d'acquisition réduit des fractions déjà utilisées",
-  "valeur": "réduit",
-  "extrait": "est réduit de la somme des fractions de capital initial contenues dans la valeur ou le prix de chacune",
-  "media": "BOFiP",
-  "titre": "BOI-RPPM-PVBMC-30-20",
-  "url": "https://bofip.impots.gouv.fr/bofip/11968-PGP.html",
-  "date": "2019-09-02"
- },
- {
-  "affirmation": "BOFiP § 140 valeur globale au moment de chaque cession",
-  "valeur": "moment de chaque cession",
-  "extrait": "Cette valorisation doit s'effectuer au moment de chaque cession imposable en application de l'article 150 VH bis du CGI.",
-  "media": "BOFiP",
-  "titre": "BOI-RPPM-PVBMC-30-20",
-  "url": "https://bofip.impots.gouv.fr/bofip/11968-PGP.html",
-  "date": "2019-09-02"
- },
- {
-  "affirmation": "BOFiP option barème",
-  "valeur": "barème progressif",
-  "extrait": "le contribuable peut opter pour l'imposition suivant le barème progressif de l'impôt sur le revenu",
-  "media": "BOFiP",
-  "titre": "BOI-RPPM-PVBMC-30-30",
-  "url": "https://bofip.impots.gouv.fr/bofip/11969-PGP.html",
-  "date": "2024-04-23"
- },
- {
-  "affirmation": "impots.gouv taux 12,8 %",
-  "valeur": "12,8",
-  "extrait": "(12,8 % d'impôt + 18,6 % de prélèvements sociaux)",
-  "media": "impots.gouv.fr",
-  "titre": "Comment déclarer les plus ou moins values sur cessions d'actifs numériques (cryptomonnaies...) ?",
-  "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
-  "date": "2026-07-17"
- },
- {
-  "affirmation": "impots.gouv prélèvements sociaux 18,6 %",
-  "valeur": "18,6",
-  "extrait": "(12,8 % d'impôt + 18,6 % de prélèvements sociaux)",
-  "media": "impots.gouv.fr",
-  "titre": "Comment déclarer les plus ou moins values sur cessions d'actifs numériques (cryptomonnaies...) ?",
-  "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
-  "date": "2026-07-17"
- },
- {
-  "affirmation": "impots.gouv formulaire 2086",
-  "valeur": "2086",
-  "extrait": "Indiquez le total de la plus‑value ou de la moins‑value de l'année dans la déclaration annexe n° 2086",
-  "media": "impots.gouv.fr",
-  "titre": "Comment déclarer les plus ou moins values sur cessions d'actifs numériques (cryptomonnaies...) ?",
-  "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
-  "date": "2026-07-17"
- },
- {
-  "affirmation": "Taux global 12,8 + 18,6",
-  "valeur": "31,4",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa prix total d'acquisition",
-  "valeur": "20 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa valeur portefeuille mars",
-  "valeur": "30 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa cession mars",
-  "valeur": "6 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa fraction 20000*6000/30000",
-  "valeur": "4 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa plus-value 6000-4000",
-  "valeur": "2 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa prix résiduel 20000-4000",
-  "valeur": "16 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa valeur portefeuille décembre",
-  "valeur": "12 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa fraction 16000*6000/12000",
-  "valeur": "8 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa bilan 2000-2000",
-  "valeur": "0",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Cas Léa impôt sans vente 2000*31,4 %",
-  "valeur": "628",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom acquisition",
-  "valeur": "10 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom valeur portefeuille",
-  "valeur": "25 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom cession",
-  "valeur": "5 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom fraction 10000*5000/25000",
-  "valeur": "2 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom plus-value 5000-2000",
-  "valeur": "3 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Question Tom résiduel 10000-2000",
-  "valeur": "8 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Conversion 46,000 $ (CoinDesk) en notation française",
-  "valeur": "46 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "Conversion 78,000 (BLS) en notation française",
-  "valeur": "78 000",
-  "extrait": "calcul",
-  "media": "calcul",
-  "titre": "calcul",
-  "url": "calcul",
-  "date": "calcul"
- },
- {
-  "affirmation": "BOFiP 2024 taux global 30 %",
+  "affirmation": "Barème 30 %",
   "valeur": "30 %",
-  "extrait": "auxquels s'ajoutent les prélèvements sociaux, pour un taux global de 30 %",
-  "media": "BOFiP",
-  "titre": "BOI-RPPM-PVBMC-30-30",
-  "url": "https://bofip.impots.gouv.fr/bofip/11969-PGP.html",
-  "date": "2024-04-23"
+  "extrait": "30 % pour la fraction supérieure à 29 579 € et inférieure ou égale à 84 577 €",
+  "media": "Légifrance",
+  "titre": "Article 197 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051212954",
+  "date": "2026-02-21"
  },
  {
-  "affirmation": "Art. 150 VH bis I réserve bénéfices professionnels",
-  "valeur": "bénéfices professionnels",
-  "extrait": "Sous réserve des dispositions propres aux bénéfices professionnels",
+  "affirmation": "Barème seuil 84 577",
+  "valeur": "84 577",
+  "extrait": "30 % pour la fraction supérieure à 29 579 € et inférieure ou égale à 84 577 €",
   "media": "Légifrance",
-  "titre": "Article 150 VH bis - Code général des impôts",
-  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050366751",
-  "date": "2026-07-01"
+  "titre": "Article 197 - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051212954",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PASS 2025 déduit",
+  "valeur": "47 100",
+  "extrait": "calcul : 4 710 / 10 % = 47 100 ; 8 × 47 100 = 376 800 ; 10 % × 376 800 = 37 680",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Seuil 8 PASS",
+  "valeur": "376 800",
+  "extrait": "calcul : 8 × 47 100 = 376 800",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Hypothèse revenus Claire",
+  "valeur": "60 000",
+  "extrait": "calcul : hypothèse de revenus d'activité 2025 nets de 60 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Plafond Claire",
+  "valeur": "6 000",
+  "extrait": "calcul : 10 % × 60 000 = 6 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR avant",
+  "valeur": "11 103,99",
+  "extrait": "calcul : (29 579 - 11 600) × 11 % = 17 979 × 0,11 = 1 977,69 ; (60 000 - 29 579) × 30 % = 30 421 × 0,30 = 9 126,30 ; total 11 103,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR tranche 11",
+  "valeur": "1 977,69",
+  "extrait": "calcul : 17 979 × 0,11 = 1 977,69",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR écart",
+  "valeur": "17 979",
+  "extrait": "calcul : 29 579 - 11 600 = 17 979",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR tranche 30 avant",
+  "valeur": "9 126,30",
+  "extrait": "calcul : 30 421 × 0,30 = 9 126,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Base 30 avant",
+  "valeur": "30 421",
+  "extrait": "calcul : 60 000 - 29 579 = 30 421",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Revenu après",
+  "valeur": "54 000",
+  "extrait": "calcul : 60 000 - 6 000 = 54 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Base 30 après",
+  "valeur": "24 421",
+  "extrait": "calcul : 54 000 - 29 579 = 24 421",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR tranche 30 après",
+  "valeur": "7 326,30",
+  "extrait": "calcul : 24 421 × 0,30 = 7 326,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "IR après",
+  "valeur": "9 303,99",
+  "extrait": "calcul : 1 977,69 + 7 326,30 = 9 303,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Économie",
+  "valeur": "1 800",
+  "extrait": "calcul : 11 103,99 - 9 303,99 = 1 800 = 6 000 × 30 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Abondement hypothèse",
+  "valeur": "1 500",
+  "extrait": "calcul : hypothèse d'abondement PERCO 2025 de 1 500 € ; 6 000 - 1 500 = 4 500 ; 4 500 × 30 % = 1 350",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Plafond avec abondement",
+  "valeur": "4 500",
+  "extrait": "calcul : 6 000 - 1 500 = 4 500",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Économie avec abondement",
+  "valeur": "1 350",
+  "extrait": "calcul : 4 500 × 0,30 = 1 350",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Révisions emploi fr",
+  "valeur": "78 000",
+  "extrait": "de fortes révisions à la baisse des chiffres de septembre et d'octobre, représentant au total 78 000 emplois",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street recule et clôture une semaine mouvementée là où elle avait commencé",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Consensus emploi notation",
+  "valeur": "86 000",
+  "extrait": "tablaient sur 86.000 créations de postes [notation française : 86 000]",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Vendredi sans relief",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Fed date décision",
+  "valeur": "28 octobre",
+  "extrait": "October 28, 2026 : The Committee decided to maintain the target range (28 octobre 2026)",
+  "media": "Réserve fédérale",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "49.3",
+  "valeur": "49.3",
+  "extrait": "Lecornu leur prête l'intention d'obtenir un 49.3 comme l'année dernière",
+  "media": "Boursorama (AFP)",
+  "titre": "Lecornu prêt à risquer la censure sur les budgets",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/lecornu-pret-a-risquer-la-censure-sur-les-budgets-b6e64227cc31cc7a0d10d8272ffa1172",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Article 163 quatervicies",
+  "valeur": "163 quatervicies",
+  "extrait": "Article 163 quatervicies - Code général des impôts",
+  "media": "Légifrance",
+  "titre": "Article 163 quatervicies - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836248/",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "PER 70 ans",
+  "valeur": "70 ans",
+  "extrait": "les versements effectués sur un PER individuel après 70 ans ne sont plus déductibles depuis le 1er janvier 2026",
+  "media": "economie.gouv.fr",
+  "titre": "Comment fonctionne le plan d'épargne retraite (PER) individuel ?",
+  "url": "https://www.economie.gouv.fr/particuliers/plan-epargne-retraite-individuel",
+  "date": "2026-12-05"
+ },
+ {
+  "affirmation": "PER demande expresse",
+  "valeur": "sur demande expresse",
+  "extrait": "mutualisation des plafonds des époux ou partenaires soumis à imposition commune, sur demande expresse",
+  "media": "BOFiP",
+  "titre": "BOI-IR-BASE-20-50-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP.html/identifiant=BOI-IR-BASE-20-50-20-20260810",
+  "date": "2026-08-10"
+ },
+ {
+  "affirmation": "Or jeudi près de 3",
+  "valeur": "nearly 3%",
+  "extrait": "Gold rose nearly 3% on Thursday amid a broad crypto selloff",
+  "media": "CNBC",
+  "titre": "Gold heads for second weekly gain",
+  "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+  "date": "2026-12-04"
  }
 ]
