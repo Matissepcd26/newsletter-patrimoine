@@ -1,0 +1,722 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 347,40",
+  "extrait": "CAC 40 ; 8 347,40 pts ; +2,35 % sur la semaine ; clôture du 04/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 297,07",
+  "extrait": "S&P 500 ; 7 297,07 pts ; -0,01 % sur la semaine ; clôture du 04/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 186,78",
+  "extrait": "Nasdaq Composite ; 24 186,78 pts ; +0,24 % sur la semaine ; clôture du 04/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 201,54",
+  "extrait": "Euro Stoxx 50 ; 6 201,54 pts ; +1,84 % sur la semaine ; clôture du 04/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 782,80",
+  "extrait": "Or (contrat févr. 2027) ; 3 782,80 $/once ; +2,80 % sur la semaine ; cours du 04/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "91,62",
+  "extrait": "Brent (contrat févr. 2027) ; 91,62 $/baril ; +1,59 % sur la semaine ; cours du 04/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Bitcoin clôture 0 h UTC",
+  "valeur": "43 027,32",
+  "extrait": "Bitcoin ; 43 027,32 $ ; -27,46 % sur la semaine ; clôture du 05/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-05"
+ },
+ {
+  "affirmation": "EUR/USD référence BCE",
+  "valeur": "1,0801",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0801 ; -1,42 % sur la semaine ; taux du 04/12/2026",
+  "media": "BCE",
+  "titre": "US dollar (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 4/12",
+  "valeur": "4,531",
+  "extrait": "Dec 04, 2026 ; Price 4.531 ; Open 4.597 ; High 4.598 ; Low 4.515 ; -1.78%",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OAT 10 ans arrondi",
+  "valeur": "4,53",
+  "extrait": "En France, le rendement de l'OAT à dix ans a reculé de 6,9 points de base à 4,5359% (arrondi 4,53 %)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-8b9a985bb74c1b2b03ba8cf7ceb4b03f",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 27/11",
+  "valeur": "4,705",
+  "extrait": "Nov 27, 2026 ; Price 4.705 ; Open 4.761 ; High 4.764 ; Low 4.689 ; -0.65%",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Bund clôture 4/12",
+  "valeur": "3,2248",
+  "extrait": "Dec 04, 2026 ; Price 3.2248 ; Open 3.2869 ; High 3.2869 ; Low 3.2202 ; -2.08%",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,22",
+  "extrait": "le rendement du Bund allemand à dix ans a perdu 6,5 points de base à 3,2261% (arrondi 3,22 %)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-8b9a985bb74c1b2b03ba8cf7ceb4b03f",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Bund clôture 27/11",
+  "valeur": "3,2683",
+  "extrait": "Nov 27, 2026 ; Price 3.2683 ; Open 3.2872 ; High 3.2931 ; Low 3.2568 ; +0.33%",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Variation hebdo OAT",
+  "valeur": "-17",
+  "extrait": "4,531 - 4,705 = -0,174 point, soit -17 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Variation hebdo Bund",
+  "valeur": "-4",
+  "extrait": "3,2248 - 3,2683 = -0,0435 point, soit -4 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "131",
+  "extrait": "4,531 - 3,2248 = 1,3062 point, soit 131 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread une semaine plus tôt",
+  "valeur": "144",
+  "extrait": "4,705 - 3,2683 = 1,4367 point, soit 144 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "S&P 500 séance du 4/12",
+  "valeur": "-1,47",
+  "extrait": "ticker shows the S&P at 7,297.07 (-1.47%)",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Nasdaq séance du 4/12",
+  "valeur": "2,37",
+  "extrait": "the Nasdaq at 24,186.78 (-2.37%)",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "CAC baisse 4/12 Soitec STMicro",
+  "valeur": "Soitec",
+  "extrait": "STMicroelectronics abandonnant 3,4% (Soitec : 5,2%)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-8b9a985bb74c1b2b03ba8cf7ceb4b03f",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Dollar près de plus hauts de plusieurs mois",
+  "valeur": "multimonth",
+  "extrait": "The U.S. dollar also surrendered its earlier gains after approaching multimonth highs",
+  "media": "Kitco",
+  "titre": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+  "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Or porté par la baisse des taux après l'emploi",
+  "valeur": "yields",
+  "extrait": "Hiring fell well short of forecasts; Treasury yields dropped after the report",
+  "media": "Kitco",
+  "titre": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+  "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Emplois US novembre",
+  "valeur": "6,000",
+  "extrait": "payroll employment was essentially flat in November, down 6,000 jobs",
+  "media": "Bureau of Labor Statistics",
+  "titre": "Employment Situation News Release - 2026 M11 Results",
+  "url": "https://www.bls.gov/news.release/empsit.htm",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Emplois US novembre (fr)",
+  "valeur": "6 000",
+  "extrait": "l'économie américaine a perdu 6 000 emplois en novembre (BLS : down 6,000 jobs)",
+  "media": "Bureau of Labor Statistics",
+  "titre": "Employment Situation News Release - 2026 M11 Results",
+  "url": "https://www.bls.gov/news.release/empsit.htm",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Chômage US",
+  "valeur": "4.0",
+  "extrait": "The unemployment rate changed little at 4.0 percent",
+  "media": "Bureau of Labor Statistics",
+  "titre": "Employment Situation News Release - 2026 M11 Results",
+  "url": "https://www.bls.gov/news.release/empsit.htm",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Consensus emploi",
+  "valeur": "90,000",
+  "extrait": "unexpectedly lost 6,000 jobs last month against a 90,000 consensus",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Consensus emploi (fr)",
+  "valeur": "90 000",
+  "extrait": "consensus attendait 90 000 créations (a 90,000 consensus)",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Brusuelas RSM",
+  "valeur": "Brusuelas",
+  "extrait": "Joe Brusuelas of RSM said \"Markets have already priced in a rate hike.\"",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "50 pb écartés",
+  "valeur": "50",
+  "extrait": "a weak jobs report \"took a 50 basis point hike off the table\" for the Fed's meeting next week",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "OpenAI revenus",
+  "valeur": "50",
+  "extrait": "OpenAI \"ended November with an annualized revenue run rate of $50 billion,\" about 20% below its internal target",
+  "media": "Yahoo Finance (WSJ)",
+  "titre": "Stock market today",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Fed hausse septembre",
+  "valeur": "3-3/4 to 4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Fed fourchette 3,75-4,00",
+  "valeur": "3,75-4,00",
+  "extrait": "3-3/4 to 4 percent = 3,75-4,00 % ; milieu 3,875 ; hausse de 25 points de base (1/4 percentage point)",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Fed octobre maintien vote",
+  "valeur": "10 – 2",
+  "extrait": "approved the following statement for release by a 10 – 2 vote ; Voting against were Lisa D. Cook and Beth M. Hammack, preferred 1/4 percentage point increase",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "Fed octobre vote (fr)",
+  "valeur": "10",
+  "extrait": "par 10 voix contre 2 (10 – 2 vote)",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "date": "2026-10-28"
+ },
+ {
+  "affirmation": "Réunion FOMC décembre",
+  "valeur": "8-9",
+  "extrait": "December: 8-9* ; Meeting associated with a Summary of Economic Projections",
+  "media": "Federal Reserve",
+  "titre": "Meeting calendars and information",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Heure décision Fed",
+  "valeur": "20 h 00",
+  "extrait": "14 h 00 à New York = 20 h 00 à Paris (routine HEURES_NY)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre",
+  "valeur": "3.7%",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation octobre",
+  "valeur": "4.0%",
+  "extrait": "down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Énergie",
+  "valeur": "18.1%",
+  "extrait": "energy is expected to have the highest annual rate in November (18.1%, compared with 21.0% in October)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "BCE taux de dépôt",
+  "valeur": "2.50%",
+  "extrait": "will remain unchanged at 2.50%, 2.65% and 2.90% respectively",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+  "date": "2026-10-29"
+ },
+ {
+  "affirmation": "BCE réunion décembre",
+  "valeur": "16/12/2026",
+  "extrait": "16/12/2026 Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 1) ; 17/12/2026 (Day 2)",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Inflation définitive 17 décembre",
+  "valeur": "17 December",
+  "extrait": "The full November HICP data is due 17 December 2026",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "PIB France T3",
+  "valeur": "-0,2",
+  "extrait": "Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %)",
+  "media": "Insee",
+  "titre": "Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %)",
+  "url": "https://insee.fr/fr/statistiques/9165918",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "PIB France T2",
+  "valeur": "0,0",
+  "extrait": "le PIB recule (-0,2 % après 0,0 %)",
+  "media": "Insee",
+  "titre": "Au troisième trimestre 2026, le PIB recule",
+  "url": "https://insee.fr/fr/statistiques/9165918",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Vote Sénat PLF 2027",
+  "valeur": "16 h 30",
+  "extrait": "Mercredi 9 décembre 2026, à 16 h 30 : Explications de vote sur l'ensemble du projet de loi de finances pour 2027 ; Scrutin public à la tribune de droit",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "PLF rejeté par l'AN",
+  "valeur": "considéré comme rejeté",
+  "extrait": "Projet de loi de finances pour 2027, considéré comme rejeté par l'Assemblée nationale",
+  "media": "Sénat",
+  "titre": "Séance publique - Ordre du jour",
+  "url": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Première partie adoptée",
+  "valeur": "194",
+  "extrait": "Pour l'adoption.....................194 Contre ..................................119 La première partie du projet de loi de finances, modifiée, est adoptée.",
+  "media": "Sénat",
+  "titre": "Compte rendu analytique, dimanche 29 novembre 2026",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Première partie contre",
+  "valeur": "119",
+  "extrait": "Contre ..................................119",
+  "media": "Sénat",
+  "titre": "Compte rendu analytique",
+  "url": "https://www.senat.fr/cra/s20261129/s20261129.pdf",
+  "date": "2026-11-29"
+ },
+ {
+  "affirmation": "Amendement 990 I",
+  "valeur": "100 000",
+  "extrait": "Le 25 novembre 2026, le Sénat a adopté deux amendements identiques visant à ramener l'abattement de l'article 990 I de 152 500 à 100 000 € par bénéficiaire",
+  "media": "Meilleurtaux",
+  "titre": "Assurance vie : vers la fin de l'abattement de 152 500 € ?",
+  "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/assurance-vie-vers-la-fin-de-labattement-de-152-500-eur.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Abattement actuel",
+  "valeur": "152 500",
+  "extrait": "de 152 500 à 100 000 € par bénéficiaire",
+  "media": "Meilleurtaux",
+  "titre": "Assurance vie : vers la fin de l'abattement de 152 500 € ?",
+  "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/assurance-vie-vers-la-fin-de-labattement-de-152-500-eur.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Contre l'avis",
+  "valeur": "contre l'avis",
+  "extrait": "contre l'avis de la commission des finances et du Gouvernement",
+  "media": "Meilleurtaux",
+  "titre": "Assurance vie : vers la fin de l'abattement de 152 500 € ?",
+  "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/assurance-vie-vers-la-fin-de-labattement-de-152-500-eur.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Primes visées",
+  "valeur": "1er janvier 2027",
+  "extrait": "les primes versées à compter du 1er janvier 2027",
+  "media": "Meilleurtaux",
+  "titre": "Assurance vie : vers la fin de l'abattement de 152 500 € ?",
+  "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/assurance-vie-vers-la-fin-de-labattement-de-152-500-eur.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Primes jusqu'au 31/12",
+  "valeur": "31 décembre 2026",
+  "extrait": "les primes versées jusqu'au 31 décembre 2026 conserveraient le bénéfice de l'abattement de 152 500 €",
+  "media": "Meilleurtaux",
+  "titre": "Assurance vie : vers la fin de l'abattement de 152 500 € ?",
+  "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/assurance-vie-vers-la-fin-de-labattement-de-152-500-eur.html",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "CMP logement échec",
+  "valeur": "2 décembre 2026",
+  "extrait": "Réunie le mercredi 2 décembre 2026, la commission mixte paritaire a constaté ne pouvoir parvenir à élaborer un texte commun sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement.",
+  "media": "Sénat",
+  "titre": "Résultat des travaux de la commission mixte paritaire",
+  "url": "https://www.senat.fr/leg/pjl26-228.pdf",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Pétroliers Ormuz",
+  "valeur": "two tankers",
+  "extrait": "Iran's Revolutionary Guards navy said two tankers caught fire after hitting sea mines in the Strait of Hormuz on Tuesday night",
+  "media": "Euronext (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://live.euronext.com/en/financial-news/oil-prices-extend-gains-shipping-attacks-strait-hormuz",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Abdollahi",
+  "valeur": "Abdollahi",
+  "extrait": "Armed forces chief of staff Ali Abdollahi: Tehran would target energy infrastructure across the region, including oil terminals,",
+  "media": "Euronext (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://live.euronext.com/en/financial-news/oil-prices-extend-gains-shipping-attacks-strait-hormuz",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Stocks US en hausse",
+  "valeur": "3.3 million",
+  "extrait": "crude inventories rose by 3.3 million barrels last week, the US Energy Information Administration said",
+  "media": "Euronext (Reuters)",
+  "titre": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+  "url": "https://live.euronext.com/en/financial-news/oil-prices-extend-gains-shipping-attacks-strait-hormuz",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Brent au-dessus de 90",
+  "valeur": "90",
+  "extrait": "Brent (contrat févr. 2027) ; 91,62 $/baril, au-dessus de 90",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "NSA CISA avertissement",
+  "valeur": "Dec. 2",
+  "extrait": "On Dec. 2, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA) urged organizations to accelerate their migration to encryption designed to resist attacks from future quantum computers ; not an \"immediate and widespread threat\"",
+  "media": "CoinDesk",
+  "titre": "Bitcoin (BTC) price crashes as U.S. urges faster adoption of quantum-resistant encryption",
+  "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "OpenAI Anthropic déclaration",
+  "valeur": "44,600",
+  "extrait": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat ; \"These findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public.\"",
+  "media": "CoinDesk",
+  "titre": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+  "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+  "date": "2026-12-05"
+ },
+ {
+  "affirmation": "Rebond bitcoin (fr)",
+  "valeur": "44 600",
+  "extrait": "Bitcoin rebounds to 44 600 $ (CoinDesk : $44,600)",
+  "media": "CoinDesk",
+  "titre": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+  "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+  "date": "2026-12-05"
+ },
+ {
+  "affirmation": "CPI US novembre",
+  "valeur": "08:30 AM",
+  "extrait": "November 2026 ; Dec. 10, 2026 ; 08:30 AM",
+  "media": "Bureau of Labor Statistics",
+  "titre": "Schedule of Releases for the Consumer Price Index",
+  "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Heure CPI Paris",
+  "valeur": "14 h 30",
+  "extrait": "8 h 30 à New York = 14 h 30 à Paris (routine HEURES_NY)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Dot plot définition",
+  "valeur": "1/8",
+  "extrait": "Each shaded circle indicates the value (rounded to the nearest 1/8 percentage point) of an individual participant's judgment",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Dot plot milieu de fourchette",
+  "valeur": "midpoint",
+  "extrait": "The projections for the federal funds rate are the value of the midpoint of the projected appropriate target range at the end of the specified calendar year",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Figure 2",
+  "valeur": "Figure 2",
+  "extrait": "Figure 2. FOMC participants' assessments of appropriate monetary policy: Midpoint of target range or target level for the federal funds rate",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Médiane fin 2026 septembre",
+  "valeur": "4.1",
+  "extrait": "Federal funds rate: 4.1 4.1 3.9 3.6 3.2 (median 2026, 2027, 2028, 2029, longer run)",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Points fin 2026",
+  "valeur": "18",
+  "extrait": "18 participants ; end-2026: 4.375%: 4 ; 4.125%: 12 ; 3.875%: 2",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Points fin 2026 (fr)",
+  "valeur": "4,125",
+  "extrait": "2 à 3,875 %, 12 à 4,125 %, 4 à 4,375 %",
+  "media": "Federal Reserve",
+  "titre": "September 16, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Quatre fois par an",
+  "valeur": "Quatre",
+  "extrait": "Meeting associated with a Summary of Economic Projections : March 17-18*, June 16-17*, September 15-16*, December 8-9* (quatre réunions)",
+  "media": "Federal Reserve",
+  "titre": "Meeting calendars and information",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Focus médiane",
+  "valeur": "4,125",
+  "extrait": "9e et 10e points = 4,125 et 4,125 ; médiane 4,125",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus écart",
+  "valeur": "0,25",
+  "extrait": "4,125 - 3,875 = 0,25 point = 25 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus moyenne",
+  "valeur": "4,1528",
+  "extrait": "(2 × 3,875 + 12 × 4,125 + 4 × 4,375) / 18 = 74,75 / 18 = 4,1528",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question médiane",
+  "valeur": "4,25",
+  "extrait": "9 à 4,125 et 9 à 4,375 ; (4,125 + 4,375) / 2 = 4,25 ; milieu 4,00-4,25 = 4,125 ; écart 0,125",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Pas de nombre",
+  "valeur": "2",
+  "extrait": "deux de ses membres ; 2 participants à 3,875 ; 9e 10e ; 1er décembre ; 1 2 3 étapes ; 25 points de base ; 50 milliards ; 20 h ; 2 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Brent règlement ICE 4/12",
+  "valeur": "91.63",
+  "extrait": "Dec 04, 2026 ; Price 91.63 ; -1.41%",
+  "media": "Investing.com",
+  "titre": "Brent Oil Futures Price History",
+  "url": "https://www.investing.com/commodities/brent-oil-historical-data",
+  "date": "2026-12-04"
+ },
+ {
+  "affirmation": "Brent 27/11",
+  "valeur": "90.22",
+  "extrait": "Nov 27, 2026 ; Price 90.22 ; -1.24%",
+  "media": "Investing.com",
+  "titre": "Brent Oil Futures Price History",
+  "url": "https://www.investing.com/commodities/brent-oil-historical-data",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Brent variation hebdo",
+  "valeur": "1,56",
+  "extrait": "91,63 / 90,22 - 1 = +1,56 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Abattement 990 I avant 70 ans",
+  "valeur": "70",
+  "extrait": "Si le décès intervient avant les 70 ans du titulaire, chaque bénéficiaire dispose d'un abattement de 152 500 euros",
+  "media": "Moneyvox",
+  "titre": "Assurance vie : le Sénat propose de réduire l'abattement de 152 500 à 100 000 euros dès janvier 2027",
+  "url": "https://www.moneyvox.fr/assurance-vie/actualites/111434/le-senat-propose-de-reduire-abattement-de-152-500-a-100-000-euros-des-janvier-2027",
+  "date": "2026-11-26"
+ }
+]
