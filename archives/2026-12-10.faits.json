@@ -1,0 +1,983 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 9/12",
+  "valeur": "8 375,78",
+  "extrait": "CAC 40 ; 8 375,78 pts ; +0,79 % sur la séance ; clôture du 09/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "0,79",
+  "extrait": "L'indice CAC 40 a terminé en hausse de 0,79 % à 8.375,78 points.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nexans chute",
+  "valeur": "20,61",
+  "extrait": "le titre Nexans a dégringolé de 20,61 % à 98,60 euros",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nexans acquisition Viakable",
+  "valeur": "4,4 milliards",
+  "extrait": "pour 4,4 milliards de dollars en numéraire",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Défense en hausse",
+  "valeur": "3,6",
+  "extrait": "Safran, Dassault Aviation, Exosens, en hausse de 2,62 % à 3,6 % (séance favorable pour le secteur)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Euro Stoxx 50",
+  "valeur": "6 210,30",
+  "extrait": "Euro Stoxx 50 ; 6 210,30 pts ; +0,59 % sur la séance ; clôture du 09/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "0,59",
+  "extrait": "Euro Stoxx 50 ; 6 210,30 pts ; +0,59 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "S&P 500",
+  "valeur": "7 258,07",
+  "extrait": "S&P 500 ; 7 258,07 pts ; +0,01 % sur la séance ; clôture du 09/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "0,01",
+  "extrait": "S&P 500 ; 7 258,07 pts ; +0,01 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nasdaq",
+  "valeur": "24 063,38",
+  "extrait": "Nasdaq Composite ; 24 063,38 pts ; +0,16 % sur la séance ; clôture du 09/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "0,16",
+  "extrait": "Nasdaq Composite ; 24 063,38 pts ; +0,16 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Indices US en baisse de 1,2 % en séance",
+  "valeur": "1.2%",
+  "extrait": "The Nasdaq rose 0.2% and the S&P 500 rose 0.01%. Both had traded 1.2% lower earlier in the session.",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed unanimously raises rates; Treasury yields pull back",
+  "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Taux 10 ans US",
+  "valeur": "4.96%",
+  "extrait": "the 10-year off 5 basis points at 4.96%",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed unanimously raises rates; Treasury yields pull back",
+  "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Taux 10 ans US baisse pb",
+  "valeur": "5 basis points",
+  "extrait": "the 10-year off 5 basis points at 4.96%",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed unanimously raises rates; Treasury yields pull back",
+  "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nvidia 10-Q, hausse après clôture",
+  "valeur": "3%",
+  "extrait": "Shares rose nearly 3% in after hours trading Wednesday",
+  "media": "Yahoo Finance (Axios)",
+  "titre": "Nvidia just filed its delayed quarterly financial report",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-filed-delayed-quarterly-215935775.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Nvidia faiblesses de contrôle",
+  "valeur": "material weaknesses",
+  "extrait": "material weaknesses in its internal control over financial reporting",
+  "media": "Yahoo Finance (Axios)",
+  "titre": "Nvidia just filed its delayed quarterly financial report",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-just-filed-delayed-quarterly-215935775.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0880",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0880 ; +0,31 % sur la séance ; taux du 09/12/2026",
+  "media": "BCE",
+  "titre": "Euro exchange rates charts",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "0,31",
+  "extrait": "1,0880 ; +0,31 % sur la séance ; taux du 09/12/2026",
+  "media": "BCE",
+  "titre": "Euro exchange rates charts",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "OAT 10 ans Reuters",
+  "valeur": "4,4932",
+  "extrait": "Le rendement de l'OAT à dix ans a progressé de 3,6 points de base à 4,4932%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "OAT variation",
+  "valeur": "3,6",
+  "extrait": "a progressé de 3,6 points de base à 4,4932%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "OAT 10 ans Investing",
+  "valeur": "4.49",
+  "extrait": "Dec 09, 2026 4.493 +0.69% ; Dec 08, 2026 4.462",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "OAT variation Investing (4,493 - 4,462)",
+  "valeur": "3,1",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund Reuters",
+  "valeur": "3,1837",
+  "extrait": "le rendement du Bund allemand à dix ans a pris 0,7 point de base à 3,1837%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "0,7",
+  "extrait": "a pris 0,7 point de base à 3,1837%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bund Investing",
+  "valeur": "3.18",
+  "extrait": "Dec 09, 2026 3.1836 +0.19% ; Dec 08, 2026 3.1777",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bund variation Investing (3,1836 - 3,1777)",
+  "valeur": "0,6",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund (4,4932 - 3,1837)",
+  "valeur": "131",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3,801.8",
+  "extrait": "U.S. gold futures for February delivery settled 0.1% higher at $3,801.8 per ounce.",
+  "media": "CNBC (Reuters)",
+  "titre": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+  "url": "https://www.cnbc.com/amp/2026/12/09/gold-federal-reserve-metals-silver.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "0.1%",
+  "extrait": "settled 0.1% higher at $3,801.8 per ounce",
+  "media": "CNBC (Reuters)",
+  "titre": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+  "url": "https://www.cnbc.com/amp/2026/12/09/gold-federal-reserve-metals-silver.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Or script",
+  "valeur": "3 802,10",
+  "extrait": "Or (contrat févr. 2027) ; 3 802,10 $/once ; +0,14 % sur la séance ; cours du 09/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Or spot plus haut 3 semaines",
+  "valeur": "3,834.65",
+  "extrait": "Spot gold was up 2.1% at $3,834.65 per ounce by 4:13 p.m. ET (2113 GMT), its highest since November 18.",
+  "media": "CNBC (Reuters)",
+  "titre": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+  "url": "https://www.cnbc.com/amp/2026/12/09/gold-federal-reserve-metals-silver.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "FedWatch hausse janvier",
+  "valeur": "71%",
+  "extrait": "Traders now see a 71% chance of a quarter-point Fed rate hike in January, CME FedWatch data showed.",
+  "media": "CNBC (Reuters)",
+  "titre": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
+  "url": "https://www.cnbc.com/amp/2026/12/09/gold-federal-reserve-metals-silver.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "89.70",
+  "extrait": "Brent crude futures closed down $1.05, or 1.16%, at $89.70 a barrel, its lowest close in more than two weeks",
+  "media": "CNBC",
+  "titre": "Oil settles $1 lower on hefty US crude stock build",
+  "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "1.16%",
+  "extrait": "closed down $1.05, or 1.16%, at $89.70 a barrel",
+  "media": "CNBC",
+  "titre": "Oil settles $1 lower on hefty US crude stock build",
+  "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Brent script",
+  "valeur": "89,83",
+  "extrait": "Brent (contrat févr. 2027) ; 89,83 $/baril ; -1,04 % sur la séance ; cours du 09/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Stocks brut US",
+  "valeur": "2.4 million",
+  "extrait": "US crude inventories rose by 2.4 million barrels to 424.6 million barrels",
+  "media": "CNBC",
+  "titre": "Oil settles $1 lower on hefty US crude stock build",
+  "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "50 428,75",
+  "extrait": "Bitcoin ; 50 428,75 $ ; +6,65 % sur la séance ; clôture du 09/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "6,65",
+  "extrait": "Bitcoin ; 50 428,75 $ ; +6,65 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bitcoin sous 48 000 jeudi, -30 % sur 30 jours",
+  "valeur": "48,000",
+  "extrait": "Bitcoin slumped below $48,000 early Thursday ; has lost more than 30% over the past 30 days",
+  "media": "Yahoo Finance (AP)",
+  "titre": "US markets subdued after Fed signals more aggressive stance on rates",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-climb-us-futures-042905456.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Bitcoin -30 % sur 30 jours",
+  "valeur": "30%",
+  "extrait": "has lost more than 30% over the past 30 days",
+  "media": "Yahoo Finance (AP)",
+  "titre": "US markets subdued after Fed signals more aggressive stance on rates",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-climb-us-futures-042905456.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Futures S&P jeudi",
+  "valeur": "0.6%",
+  "extrait": "S&P 500 futures fell 0.6%, while Dow Jones Industrial Average futures dropped 427 points, or 0.8%",
+  "media": "Yahoo Finance (AP)",
+  "titre": "US markets subdued after Fed signals more aggressive stance on rates",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-climb-us-futures-042905456.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Fed hausse fourchette",
+  "valeur": "4 to 4-1/4 percent",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent,",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed vote",
+  "valeur": "12-0",
+  "extrait": "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed 4 % à 4,25 %",
+  "valeur": "4.25%",
+  "extrait": "The Fed raised rates by a quarter point to a 4.00%-4.25% range, approved unanimously.",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed unanimously raises rates; Treasury yields pull back",
+  "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed inflation élevée",
+  "valeur": "Inflation remains elevated",
+  "extrait": "Inflation remains elevated.",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "IORB",
+  "valeur": "4.15 percent",
+  "extrait": "raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026.",
+  "media": "Federal Reserve",
+  "titre": "Implementation Note issued December 9, 2026",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Médiane fed funds 2027",
+  "valeur": "4.6",
+  "extrait": "Federal funds rate median: 2026: 4.1; 2027: 4.6; 2028: 4.1; Longer run: 3.4",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Croissance 2026",
+  "valeur": "2.9",
+  "extrait": "Real GDP change median: 2026: 2.9; 2027: 2.5",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "PCE cœur 2027",
+  "valeur": "2.7",
+  "extrait": "Core PCE inflation median 2027: 2.7",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Dot plot : 8 sur 18 voient trois hausses",
+  "valeur": "8 of 18",
+  "extrait": "8 of 18 officials see a third quarter-percentage-point increase over the year",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Fed unanimously raises rates; Treasury yields pull back",
+  "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Warsh bourse",
+  "valeur": "my first look isn't to what's happening in the stock market",
+  "extrait": "When I think ... about financial conditions, my first look isn't to what's happening in the stock market.",
+  "media": "CNBC",
+  "titre": "Fed interest rate decision December 2026: Live updates",
+  "url": "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Warsh inflation",
+  "valeur": "I don't believe that the inflation situation is deteriorating",
+  "extrait": "I don't believe that the inflation situation is deteriorating.",
+  "media": "CNBC",
+  "titre": "Fed interest rate decision December 2026: Live updates",
+  "url": "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "BCE taux de dépôt depuis le 16 septembre",
+  "valeur": "2.50",
+  "extrait": "16 Sep. 2026 : Deposit facility 2.50 ; Main refinancing operations 2.65 ; Marginal lending facility 2.90",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "BCE réunion 16-17 décembre",
+  "valeur": "17 December 2026",
+  "extrait": "16 December 2026: Governing Council monetary policy meeting, Day 1 (Frankfurt) ; 17 December 2026: Governing Council monetary policy meeting, Day 2, followed by press conference",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Sénat adopte PLF 2027",
+  "valeur": "188",
+  "extrait": "après l'échec d'une commission mixte paritaire et l'adoption par le Sénat (188 voix contre 123)",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Sénat contre",
+  "valeur": "123",
+  "extrait": "l'adoption par le Sénat (188 voix contre 123)",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Texte adopté par le Sénat, CMP en désaccord",
+  "valeur": "9 décembre 2026",
+  "extrait": "Texte n° 40 (2026-2027) adopté par le Sénat le 9 décembre 2026 ; Commission mixte paritaire (désaccord) ; Résultat des travaux de la commission n° 263 (2026-2027) déposé le 9 décembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Déficit 2027 texte Sénat vs objectif",
+  "valeur": "5,2%",
+  "extrait": "un déficit à 5% du PIB en 2027, contre 5,2% dans le texte de la chambre haute",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Objectif déficit 5 %",
+  "valeur": "5%",
+  "extrait": "un déficit à 5% du PIB en 2027",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Abattement retraités plafonné",
+  "valeur": "1 000",
+  "extrait": "le plafonnement à 1 000 euros de l'abattement dont bénéficient les retraités ; Marine Le Pen a annoncé un amendement pour le rétablir entièrement",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Abattement retraités ancien plafond",
+  "valeur": "4 439",
+  "extrait": "Le Sénat a voté l'indexation des pensions sur l'inflation tout en réduisant l'abattement des retraités de 4 439 € à 1 000 €",
+  "media": "Yahoo Actualités (Euronews)",
+  "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, mais le bras de fer politique se poursuit",
+  "url": "https://fr.news.yahoo.com/budget-2027-s%C3%A9nat-adopte-projet-055514298.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Motions de censure vendredi 9h",
+  "valeur": "9h00",
+  "extrait": "Les deux premières motions de censure seront examinées vendredi matin, à 9h00",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Adoption définitive visée",
+  "valeur": "18 décembre",
+  "extrait": "L'exécutif table sur une adoption définitive des deux budgets le 18 décembre",
+  "media": "Boursorama (AFP)",
+  "titre": "Le RN écarte une censure vendredi sur le budget de la Sécu, et maintient la pression sur celui de l'Etat",
+  "url": "https://boursorama.com/actualite-economique/actualites/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-et-maintient-la-pression-sur-celui-de-l-etat-eb338ae164818ba1942c04761d05b56f",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "MaPrimeRénov budget 2027",
+  "valeur": "2,1 milliards",
+  "extrait": "passant de 3,2 milliards d'euros en 2026 à 2,1 milliards d'euros en 2027",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "MaPrimeRénov 2026",
+  "valeur": "3,2 milliards",
+  "extrait": "passant de 3,2 milliards d'euros en 2026 à 2,1 milliards d'euros en 2027",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Rénovations globales",
+  "valeur": "1,8 milliard",
+  "extrait": "sera réduit de 30 % en 2027, à 1,8 milliard d'euros",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Rénovations globales -30 %",
+  "valeur": "30 %",
+  "extrait": "sera réduit de 30 % en 2027, à 1,8 milliard d'euros",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Par geste",
+  "valeur": "133,5 millions",
+  "extrait": "est divisée par 3 (à 133,5 millions d'euros) ; aucun nouveau dossier en 2027",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Copropriétés",
+  "valeur": "718 millions",
+  "extrait": "bénéficiera de 718 millions d'euros, soit 13,5 % de plus qu'en 2026",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Copropriétés hausse",
+  "valeur": "13,5 %",
+  "extrait": "soit 13,5 % de plus qu'en 2026",
+  "media": "Boursorama (AFP)",
+  "titre": "Nouveau coup de rabot de MaPrimeRénov', qui perd 1 milliard d'euros et exclut les aides aux petits travaux",
+  "url": "https://www.boursorama.com/immobilier/actualites/nouveau-coup-de-rabot-de-maprimerenov-qui-perd-1-milliard-d-euros-et-exclut-les-aides-aux-petits-travaux-0186d6d23b3f28ec03857ef2b2e543c7",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Taux crédit 20 ans (pour rappel, 1er décembre)",
+  "valeur": "3,80 %",
+  "extrait": "les taux moyens s'établissent à 3,59 % sur 15 ans, à 3,80 % sur 20 ans et à 3,91 % sur 25 ans",
+  "media": "Boursorama",
+  "titre": "Votre projet immobilier face à la hausse des taux : acheter maintenant ou attendre 2027 ?",
+  "url": "https://www.boursorama.com/immobilier/actualites/votre-projet-immobilier-face-a-la-hausse-des-taux-acheter-maintenant-ou-attendre-2027-b499350d1cd6caaba8445cb26dc79d63",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Taux crédit 25 ans",
+  "valeur": "3,91 %",
+  "extrait": "à 3,80 % sur 20 ans et à 3,91 % sur 25 ans",
+  "media": "Boursorama",
+  "titre": "Votre projet immobilier face à la hausse des taux : acheter maintenant ou attendre 2027 ?",
+  "url": "https://www.boursorama.com/immobilier/actualites/votre-projet-immobilier-face-a-la-hausse-des-taux-acheter-maintenant-ou-attendre-2027-b499350d1cd6caaba8445cb26dc79d63",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Houthis Riyadh 13 blessés",
+  "valeur": "13",
+  "extrait": "The strike injured 13 people, including seven Saudi citizens and six foreign residents.",
+  "media": "CNBC",
+  "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bessent pas de pétrole sur l'eau",
+  "valeur": "no oil on the water",
+  "extrait": "For the first time since it started exporting crude at the beginning of the 20th century, Iran has no oil on the water",
+  "media": "CNBC",
+  "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Qatar accuse l'Iran",
+  "valeur": "grave escalation",
+  "extrait": "Qatar accused Iran of attacking an LNG tanker, calling it a grave escalation",
+  "media": "CNBC",
+  "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Sanctions : 11 individus, 2 tankers, 22 entités (pour rappel, 8 décembre)",
+  "valeur": "22 entities",
+  "extrait": "They targeted 11 individuals, two tankers, and 22 entities, including firms in Singapore and Hong Kong.",
+  "media": "CNBC",
+  "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Sanctions individus",
+  "valeur": "11 individuals",
+  "extrait": "They targeted 11 individuals, two tankers, and 22 entities",
+  "media": "CNBC",
+  "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Phil Flynn",
+  "valeur": "somehow finding a way",
+  "extrait": "Despite reports that Iran has ramped up attacks in the Strait of Hormuz, oil is lower because it is somehow finding a way",
+  "media": "CNBC",
+  "titre": "Oil settles $1 lower on hefty US crude stock build",
+  "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI novembre attendu 3,7 %",
+  "valeur": "3.7%",
+  "extrait": "they are forecast to show an annual headline reading of 3.7% for headline inflation",
+  "media": "CNBC",
+  "titre": "CPI inflation report November 2026: What to expect",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI cœur 2,9 %",
+  "valeur": "2.9%",
+  "extrait": "and 2.9% for core",
+  "media": "CNBC",
+  "titre": "CPI inflation report November 2026: What to expect",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI cœur mensuel Dow Jones",
+  "valeur": "0.3%",
+  "extrait": "is projected to post a 0.3% gain, according to the Dow Jones consensus.",
+  "media": "CNBC",
+  "titre": "CPI inflation report November 2026: What to expect",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI global mensuel",
+  "valeur": "0.1%",
+  "extrait": "is expected to show a headline decline of 0.1%",
+  "media": "CNBC",
+  "titre": "CPI inflation report November 2026: What to expect",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI heure de Paris",
+  "valeur": "14 h 30",
+  "extrait": "8 h 30 à New York = 14 h 30 à Paris",
+  "media": "outils.py HEURES_NY",
+  "titre": "calendrier",
+  "url": "calcul",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "BdF interruption 10 et 11 décembre",
+  "valeur": "14",
+  "extrait": "les publications quotidiennes relatives aux taux de change et aux indices obligataires interrompues les 10 et 11 décembre (montée de version technique), reprise le 14 décembre",
+  "media": "Banque de France",
+  "titre": "Interruption temporaire des publications quotidiennes les 10 et 11 décembre",
+  "url": "https://www.banque-france.fr/fr/actualites/interruption-temporaire-des-publications-quotidiennes-les-10-et-11-decembre",
+  "date": "2026-12-07"
+ },
+ {
+  "affirmation": "Définition ratio de Sharpe AMF",
+  "valeur": "quotient",
+  "extrait": "Le ratio de Sharpe est le quotient de l'excès de rentabilité par rapport au taux sans risque divisé par le risque (mesuré par l'écart type des rentabilités).",
+  "media": "AMF",
+  "titre": "Rapport sur l'évaluation du cadre de régulation de la multigestion alternative en France et les voies envisageables de son amélioration",
+  "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/rapports_groupes_travail/Rapport%20du%20groupe%20de%20travail%20preside%20par%20M%20Philippe%20Adhemar%20sur%20l'evaluation%20du%20cadre%20de%20regulation%20de%20la%20multigestion%20alternative%20en%20France%20et%20les%20voies%20envisageables%20de%20son%20amelioration%20(fin%20de%20la%20consultation%20%2019%20novembre%202007).pdf",
+  "date": "2007-09-18"
+ },
+ {
+  "affirmation": "Limite du ratio AMF",
+  "valeur": "insuffisant",
+  "extrait": "Enfin, même correctement calculé, le ratio de Sharpe est un indicateur insuffisant pour pouvoir comparer le couple rendement/risque de différents placements.",
+  "media": "AMF",
+  "titre": "Rapport sur l'évaluation du cadre de régulation de la multigestion alternative en France et les voies envisageables de son amélioration",
+  "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/rapports_groupes_travail/Rapport%20du%20groupe%20de%20travail%20preside%20par%20M%20Philippe%20Adhemar%20sur%20l'evaluation%20du%20cadre%20de%20regulation%20de%20la%20multigestion%20alternative%20en%20France%20et%20les%20voies%20envisageables%20de%20son%20amelioration%20(fin%20de%20la%20consultation%20%2019%20novembre%202007).pdf",
+  "date": "2007-09-18"
+ },
+ {
+  "affirmation": "Même période, annualisation",
+  "valeur": "même période",
+  "extrait": "Les trois données doivent être exprimées sur la même période, le plus souvent en rythme annuel.",
+  "media": "ABC Bourse",
+  "titre": "Le ratio de Sharpe, mesure de la rentabilité",
+  "url": "https://www.abcbourse.com/apprendre/19_ratio_de_sharpe.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Seuil 1",
+  "valeur": "supérieur à 1",
+  "extrait": "Supérieur à 1 : le rendement supplémentaire compense largement le risque pris",
+  "media": "ABC Bourse",
+  "titre": "Le ratio de Sharpe, mesure de la rentabilité",
+  "url": "https://www.abcbourse.com/apprendre/19_ratio_de_sharpe.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Volatilité pénalise les hausses",
+  "valeur": "fortes hausses",
+  "extrait": "La volatilité pénalise de la même façon les fortes hausses et les fortes baisses",
+  "media": "ABC Bourse",
+  "titre": "Le ratio de Sharpe, mesure de la rentabilité",
+  "url": "https://www.abcbourse.com/apprendre/19_ratio_de_sharpe.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Sharpe A excès (9 - 2,5)",
+  "valeur": "6,5",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Sharpe A (6,5 / 18)",
+  "valeur": "0,361",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Sharpe B excès (6 - 2,5)",
+  "valeur": "3,5",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Sharpe B (3,5 / 8)",
+  "valeur": "0,4375",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Sharpe A à 2,75 (6,25/18)",
+  "valeur": "0,347",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Sharpe B à 2,75 (3,25/8)",
+  "valeur": "0,406",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Racine de 12",
+  "valeur": "3,464",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Vol mensuelle 2,31 x 3,464",
+  "valeur": "8,00",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Faux Sharpe B (3,5 / 2,31)",
+  "valeur": "1,52",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Hypothèses exemple",
+  "valeur": "9 % ; 18 % ; 6 % ; 8 % ; 2,75 % ; 2,31 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Effet hausse Rf sur B (0,25 / 8)",
+  "valeur": "0,031",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Effet hausse Rf sur A (0,25 / 18)",
+  "valeur": "0,014",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement, format français de 3,801.8",
+  "valeur": "3 801,8",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or comptant, format français de 3,834.65",
+  "valeur": "3 834,65",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Excès A à 2,75 (9 - 2,75)",
+  "valeur": "6,25",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Excès B à 2,75 (6 - 2,75)",
+  "valeur": "3,25",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Hausse hypothétique de Rf (2,75 - 2,50)",
+  "valeur": "0,25",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Date du rapport AMF",
+  "valeur": "2007",
+  "extrait": "Groupe de travail présidé par Philippe Adhémar 18 septembre 2007",
+  "media": "AMF",
+  "titre": "Rapport sur l'évaluation du cadre de régulation de la multigestion alternative en France et les voies envisageables de son amélioration",
+  "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/rapports_groupes_travail/Rapport%20du%20groupe%20de%20travail%20preside%20par%20M%20Philippe%20Adhemar%20sur%20l'evaluation%20du%20cadre%20de%20regulation%20de%20la%20multigestion%20alternative%20en%20France%20et%20les%20voies%20envisageables%20de%20son%20amelioration%20(fin%20de%20la%20consultation%20%2019%20novembre%202007).pdf",
+  "date": "2007-09-18"
+ },
+ {
+  "affirmation": "Bitcoin sous 48 000, format français de $48,000",
+  "valeur": "48 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 selon Reuters",
+  "valeur": "0,63",
+  "extrait": "L'indice EuroStoxx 50 a terminé la séance sur un gain de 0,63%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, les projecteurs braqués sur la Fed",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-2cd6bf1600376d774ee84f8a24244680",
+  "date": "2026-12-09"
+ }
+]
