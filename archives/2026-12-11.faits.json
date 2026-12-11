@@ -1,0 +1,947 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 10/12",
+  "valeur": "8 260,81",
+  "extrait": "CAC 40 ; 8 260,81 pts ; -1,37 % sur la séance ; clôture du 10/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "-1,37",
+  "extrait": "CAC 40 ; 8 260,81 pts ; -1,37 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CAC 40 clôture confirmée BFM",
+  "valeur": "8.260,81",
+  "extrait": "Il a clôturé ce jeudi 10 décembre à 8.260,81 points, en baisse de 1,37 %.",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Plombé par Wall Street et les craintes sur l'IA, le CAC 40 recule de 1,4%",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 046,57",
+  "extrait": "S&P 500 ; 7 046,57 pts ; -2,91 % sur la séance ; clôture du 10/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-2,91",
+  "extrait": "S&P 500 ; 7 046,57 pts ; -2,91 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "23 334,34",
+  "extrait": "Nasdaq Composite ; 23 334,34 pts ; -3,03 % sur la séance ; clôture du 10/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-3,03",
+  "extrait": "Nasdaq Composite ; 23 334,34 pts ; -3,03 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 120,96",
+  "extrait": "Euro Stoxx 50 ; 6 120,96 pts ; -1,44 % sur la séance ; clôture du 10/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "-1,44",
+  "extrait": "Euro Stoxx 50 ; 6 120,96 pts ; -1,44 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 745,60",
+  "extrait": "Or (contrat févr. 2027) ; 3 745,60 $/once ; -1,49 % sur la séance ; cours du 10/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "-1,49",
+  "extrait": "Or (contrat févr. 2027) ; 3 745,60 $/once ; -1,49 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "90,21",
+  "extrait": "Brent (contrat févr. 2027) ; 90,21 $/baril ; +0,42 % sur la séance ; cours du 10/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "+0,42",
+  "extrait": "Brent (contrat févr. 2027) ; 90,21 $/baril ; +0,42 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Bitcoin clôture 0 h UTC",
+  "valeur": "46 879,13",
+  "extrait": "Bitcoin ; 46 879,13 $ ; -7,04 % sur la séance ; clôture du 10/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-7,04",
+  "extrait": "Bitcoin ; 46 879,13 $ ; -7,04 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0855",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0855 ; -0,23 % sur la séance ; taux du 10/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,23",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0855 ; -0,23 % sur la séance",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture",
+  "valeur": "4,453",
+  "extrait": "Dec 10, 2026 : 4.453 (-0.89%) ; Dec 09, 2026 : 4.493",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "OAT 10 ans veille",
+  "valeur": "4,493",
+  "extrait": "Dec 09, 2026 : 4.493 (+0.69%)",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "OAT variation pb (4,453-4,493)",
+  "valeur": "-4,0",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "OAT arrondi",
+  "valeur": "4,45",
+  "extrait": "calcul : 4,453 arrondi à deux décimales = 4,45",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Bund 10 ans Investing (une seule source)",
+  "valeur": "3,1474",
+  "extrait": "Dec 10, 2026 : 3.1474 (-1.14%)",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 8 décembre (rappel) selon Matéis Mouflet XTB",
+  "valeur": "127",
+  "extrait": "son écart avec le Bund allemand à environ 127 points de base, contre près de 180",
+  "media": "ABC Bourse",
+  "titre": "Les taux globalement en baisse, la France à contre-courant",
+  "url": "https://www.abcbourse.com/marches/les-taux-globalement-en-baisse-la-france-a-contre-courant_707353",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "OAT pic octobre (rappel)",
+  "valeur": "5,14",
+  "extrait": "Le rendement de l'OAT à dix ans est revenu à 4,45% le 8 décembre, contre 5,14% au pic d'octobre",
+  "media": "ABC Bourse",
+  "titre": "Les taux globalement en baisse, la France à contre-courant",
+  "url": "https://www.abcbourse.com/marches/les-taux-globalement-en-baisse-la-france-a-contre-courant_707353",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed hausse taux 9 décembre (rappel) fourchette",
+  "valeur": "4 to 4-1/4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed vote unanime",
+  "valeur": "12-0",
+  "extrait": "by a 12-0 vote",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed 4 % - 4,25 %",
+  "valeur": "4,25",
+  "extrait": "target range ... to 4 to 4-1/4 percent (4,25)",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed hausse 25 pb",
+  "valeur": "25",
+  "extrait": "raise the target range for the federal funds rate by 1/4 percentage point (25 points de base)",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed objectif 2 % inflation",
+  "valeur": "2",
+  "extrait": "a timely return of inflation to the Committee's 2 percent goal",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Dot plot médiane fin 2026",
+  "valeur": "4.1",
+  "extrait": "Median federal funds rate projections: 2026: \"4.1\" ; 2027: \"4.6\" ; Longer run: \"3.4\"",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Dot plot médiane fin 2027",
+  "valeur": "4.6",
+  "extrait": "Median federal funds rate projections: 2026: \"4.1\" ; 2027: \"4.6\"",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Dot plot long terme",
+  "valeur": "3.4",
+  "extrait": "Longer run: \"3.4\"",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Écart médianes 2027-2026 en pb",
+  "valeur": "50",
+  "extrait": "calcul : 4,6 - 4,1 = 0,5 point = 50 pb, soit deux hausses de 25",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "PCE médiane 2027",
+  "valeur": "2.4",
+  "extrait": "Median PCE inflation projections: 2026: \"3.7\" ; 2027: \"2.4\"",
+  "media": "Federal Reserve",
+  "titre": "December 9, 2026: FOMC Projections materials, accessible version",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CPI US novembre sur un an",
+  "valeur": "3.7",
+  "extrait": "Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.",
+  "media": "BLS",
+  "titre": "Consumer Price Index Summary",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CPI US novembre sur un mois",
+  "valeur": "0.1",
+  "extrait": "decreased 0.1 percent on a seasonally adjusted basis in November",
+  "media": "BLS",
+  "titre": "Consumer Price Index Summary",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CPI core sur un mois",
+  "valeur": "0.2",
+  "extrait": "The index for all items less food and energy rose 0.2 percent in November",
+  "media": "BLS",
+  "titre": "Consumer Price Index Summary",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CPI core sur un an",
+  "valeur": "2.9",
+  "extrait": "The all items less food and energy index rose 2.9 percent over the year.",
+  "media": "BLS",
+  "titre": "Consumer Price Index Summary",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "CPI publication 8 h 30 ET",
+  "valeur": "8:30",
+  "extrait": "8:30 a.m. (ET) Thursday, December 10, 2026",
+  "media": "BLS",
+  "titre": "Consumer Price Index Summary",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Or au comptant -4 % mini-séance (Reuters via Investing)",
+  "valeur": "3,683.78",
+  "extrait": "spot gold plunged nearly 4% to $3,683.78 an ounce",
+  "media": "Investing.com",
+  "titre": "Gold dives 4% as firm dollar offsets softer U.S. inflation data and Fed outlook",
+  "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Dollar index +0,2 %",
+  "valeur": "0.2",
+  "extrait": "The U.S. dollar index... gained 0.2% to 104.82",
+  "media": "Investing.com",
+  "titre": "Gold dives 4% as firm dollar offsets softer U.S. inflation data and Fed outlook",
+  "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Fed deux hausses 2027 (Investing)",
+  "valeur": "two",
+  "extrait": "signalled that at least two further increases could be needed in 2027 to contain persistent price pressures",
+  "media": "Investing.com",
+  "titre": "Gold dives 4% as firm dollar offsets softer U.S. inflation data and Fed outlook",
+  "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Énergie liée à la guerre US-Iran",
+  "valeur": "U.S.-Iran war",
+  "extrait": "Elevated energy prices linked to the U.S.-Iran war have fueled inflationary pressures",
+  "media": "Investing.com",
+  "titre": "Gold dives 4% as firm dollar offsets softer U.S. inflation data and Fed outlook",
+  "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "ING sur l'or début 2027",
+  "valeur": "ING",
+  "extrait": "ING analysts: \"Gold should consolidate early in 2027 as a likely Fed rate hike in January and elevated real yields cap the upside.\"",
+  "media": "Investing.com",
+  "titre": "Gold dives 4% as firm dollar offsets softer U.S. inflation data and Fed outlook",
+  "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Inflation US 3,7 % (BFM) et Nscale",
+  "valeur": "3,7",
+  "extrait": "En novembre, l'inflation en glissement annuel est restée élevée, à 3,7%. ... après la décision de Nscale de suspendre la construction d'un centre de données.",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Plombé par Wall Street et les craintes sur l'IA, le CAC 40 recule de 1,4%",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Ubisoft +16,62 % Tencent",
+  "valeur": "16,62",
+  "extrait": "L'éditeur français de jeux vidéo s'envole de 16,62% à 3,52€",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Nvidia -4,3 %",
+  "valeur": "4,3",
+  "extrait": "Nvidia cède encore 4,3%",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "TF1-M6 valorisation M6",
+  "valeur": "1,9",
+  "extrait": "L'opération valoriserait M6 à 1,9 milliard d'euros, soit une prime de 36% sur son cours moyen du mois précédent.",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "TF1-M6 prime",
+  "valeur": "36",
+  "extrait": "soit une prime de 36% sur son cours moyen du mois précédent",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "TF1-M6 finalisation",
+  "valeur": "second semestre 2028",
+  "extrait": "avec une finalisation envisagée au second semestre 2028",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "M6 clôture -1,10 %",
+  "valeur": "1,10",
+  "extrait": "(-1,10% à 12,56€, et +1,70% pour TF1 à 6,58€)",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "TF1 +1,70 %",
+  "valeur": "1,70",
+  "extrait": "(-1,10% à 12,56€, et +1,70% pour TF1 à 6,58€)",
+  "media": "MoneyVox",
+  "titre": "Recul du CAC 40, fusion TF1 - M6... Le journal de la bourse du jeudi 10 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "INSEE estimation provisoire novembre 2,9 %",
+  "valeur": "2,9",
+  "extrait": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "INSEE octobre 3,4 %",
+  "valeur": "3,4",
+  "extrait": "les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "INSEE IPCH 3,2 %",
+  "valeur": "3,2",
+  "extrait": "l'indice des prix à la consommation harmonisé augmenterait de 3,2 % en novembre 2026",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "INSEE repli mensuel 0,7 %",
+  "valeur": "0,7",
+  "extrait": "les prix à la consommation se replieraient de 0,7 % en novembre 2026",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "INSEE définitif 11 décembre 8 h 45",
+  "valeur": "8h45",
+  "extrait": "Publication des résultats définitifs (novembre 2026) : le 11 décembre 2026, à 8h45",
+  "media": "INSEE",
+  "titre": "Calendrier IPC",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Sénat adoption PLF 2027",
+  "valeur": "9 décembre 2026",
+  "extrait": "Texte n° 40 (2026-2027) adopté par le Sénat le 9 décembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "CMP désaccord",
+  "valeur": "9 décembre 2026",
+  "extrait": "CMP : 9 décembre 2026 ... Commission mixte paritaire (désaccord)",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "AN rejet première lecture",
+  "valeur": "4 novembre 2026",
+  "extrait": "Texte n° 362 considéré comme rejeté par l'Assemblée nationale le 4 novembre 2026",
+  "media": "Sénat",
+  "titre": "Budget 2027",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Retour AN vendredi, 49.3 attendu ; adoption visée 18 décembre ; sept 49.3",
+  "valeur": "18 décembre",
+  "extrait": "Le gouvernement vise une adoption définitive des deux budgets le 18 décembre, après sept utilisations du 49.3",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : le RN entretient le suspense sur la censure, vote au Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111622/budget-2027-le-senat-vote-sa-copie-en-attendant-un-nouveau-493",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Sept 49.3",
+  "valeur": "sept",
+  "extrait": "après sept utilisations du 49.3",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : le RN entretient le suspense sur la censure, vote au Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111622/budget-2027-le-senat-vote-sa-copie-en-attendant-un-nouveau-493",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Abattement retraités plafond 1 000 € proposé",
+  "valeur": "1 000",
+  "extrait": "Abattement fiscal des retraités (plafond de 1 000 euros) : Proposition du gouvernement, en échange d'une réindexation complète des pensions au 1er janvier",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : le RN entretient le suspense sur la censure, vote au Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111622/budget-2027-le-senat-vote-sa-copie-en-attendant-un-nouveau-493",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Abattement retraités plafond actuel",
+  "valeur": "4 439",
+  "extrait": "L'abattement est actuellement plafonné à 4 439 euros",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : le RN entretient le suspense sur la censure, vote au Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111622/budget-2027-le-senat-vote-sa-copie-en-attendant-un-nouveau-493",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Pretto taux moyen 20 ans décembre",
+  "valeur": "3,80",
+  "extrait": "20 years: 3,80 % ; 25 years: 3,91 % ; 15 years: 3,59 %",
+  "media": "Pretto",
+  "titre": "Taux immobilier décembre 2026 : une fin d'année en légère hausse, sans flambée",
+  "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Pretto taux moyen 25 ans décembre",
+  "valeur": "3,91",
+  "extrait": "25 years: 3,91 %",
+  "media": "Pretto",
+  "titre": "Taux immobilier décembre 2026 : une fin d'année en légère hausse, sans flambée",
+  "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/",
+  "date": "2026-12-06"
+ },
+ {
+  "affirmation": "Livret A 1,7 %",
+  "valeur": "1,7",
+  "extrait": "Livret A : 1,7 % (en vigueur depuis le 1er août)",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Livret A février 2027 projection MoneyVox",
+  "valeur": "2,6",
+  "extrait": "Livret A : hausse attendue, au-dessus de 2,5 %, pouvant aller jusqu'à 2,6 %",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Livret A projection plancher",
+  "valeur": "2,5",
+  "extrait": "hausse attendue, au-dessus de 2,5 %",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "LEP 2,5 %",
+  "valeur": "2,5",
+  "extrait": "LEP : 2,5 %, défiscalisé, sous conditions de ressources",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Chambre des représentants résolution Iran 213-208",
+  "valeur": "213-208",
+  "extrait": "Vote tally: 213-208 ; The resolution now heads to the Senate.",
+  "media": "The Hill (via Yahoo)",
+  "titre": "House passes Iran war powers resolution for fourth time",
+  "url": "https://www.yahoo.com/news/politics/articles/house-passes-iran-war-powers-232038405.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Quatre républicains",
+  "valeur": "Four",
+  "extrait": "Four Republicans (Warren Davidson, Brian Fitzpatrick, Thomas Massie, and Nancy Mace) voted with Democrats.",
+  "media": "The Hill (via Yahoo)",
+  "titre": "House passes Iran war powers resolution for fourth time",
+  "url": "https://www.yahoo.com/news/politics/articles/house-passes-iran-war-powers-232038405.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Maison Blanche Article II",
+  "valeur": "Article II",
+  "extrait": "attempts to legislate away essential Article II authority",
+  "media": "The Hill (via Yahoo)",
+  "titre": "House passes Iran war powers resolution for fourth time",
+  "url": "https://www.yahoo.com/news/politics/articles/house-passes-iran-war-powers-232038405.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Eisenkot Knesset 58 contre 50",
+  "valeur": "58",
+  "extrait": "58 lawmakers backed the former military chief while 50 voted against his government.",
+  "media": "Al Jazeera (via Yahoo)",
+  "titre": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+  "url": "https://www.yahoo.com/news/world/articles/israel-gadi-eisenkot-wins-confidence-202138737.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Eisenkot 50 contre",
+  "valeur": "50",
+  "extrait": "50 voted against his government",
+  "media": "Al Jazeera (via Yahoo)",
+  "titre": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+  "url": "https://www.yahoo.com/news/world/articles/israel-gadi-eisenkot-wins-confidence-202138737.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Eisenkot pas de reprise des frappes",
+  "valeur": "Iran",
+  "extrait": "He has said he sees no imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied.",
+  "media": "Al Jazeera (via Yahoo)",
+  "titre": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+  "url": "https://www.yahoo.com/news/world/articles/israel-gadi-eisenkot-wins-confidence-202138737.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "Gouvernement soutien extérieur",
+  "valeur": "outside its ranks",
+  "extrait": "The new government will have to rely on support from outside its ranks.",
+  "media": "Al Jazeera (via Yahoo)",
+  "titre": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+  "url": "https://www.yahoo.com/news/world/articles/israel-gadi-eisenkot-wins-confidence-202138737.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "BOFiP art. 669 I barème base",
+  "valeur": "669",
+  "extrait": "Conformément au I de l' article 669 du CGI , pour la liquidation des droits d'enregistrement et de la taxe de publicité foncière, la valeur de la nue-propriété et de l'usufruit est déterminée par une quotité de la valeur de la propriété entière, selon le barème suivant",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Barème : moins de 21 ans 90/10",
+  "valeur": "90",
+  "extrait": "Moins de : 21 ans révolus 90 % 10 % 31 ans révolus 80 % 20 % 41 ans révolus 70 % 30 % 51 ans révolus 60 % 40 % 61 ans révolus 50 % 50 % 71 ans révolus 40 % 60 % 81 ans révolus 30 % 70 % 91 ans révolus 20 % 80 % Plus de 91 ans révolus 10 % 90 %",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Barème : moins de 71 ans révolus 40/60",
+  "valeur": "71",
+  "extrait": "71 ans révolus 40 % 60 %",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Barème : moins de 81 ans révolus 30/70",
+  "valeur": "81",
+  "extrait": "81 ans révolus 30 % 70 %",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Barème : moins de 91 ans révolus 20/80",
+  "valeur": "91",
+  "extrait": "91 ans révolus 20 % 80 % Plus de 91 ans révolus 10 % 90 %",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Barème plus de 91 ans 10/90",
+  "valeur": "10",
+  "extrait": "Plus de 91 ans révolus 10 % 90 %",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Âge lors de la transmission",
+  "valeur": "âge de l'usufruitier lors de la transmission",
+  "extrait": "variable en fonction de l'âge de l'usufruitier lors de la transmission, ou de la durée de l'usufruit, s'il est à durée fixe",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Usufruits ouverts au jour de la mutation",
+  "valeur": "usufruits ouverts au jour de la mutation",
+  "extrait": "il n'est tenu compte que des usufruits ouverts au jour de la mutation de cette nue-propriété",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Usufruit à durée fixe 23 % par dix ans (669 II)",
+  "valeur": "23",
+  "extrait": "L'usufruit constitué pour une durée fixe est estimé à 23 % de la valeur de la propriété entière pour chaque période de dix ans de la durée de l'usufruit, sans fraction et sans égard à l'âge de l'usufruitier ( CGI, art. 669, II )",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Plafond viager",
+  "valeur": "supérieure à la valeur de l'usufruit viager",
+  "extrait": "ces dispositions ne doivent pas avoir pour effet de donner à l'usufruit une valeur supérieure à la valeur de l'usufruit viager",
+  "media": "BOFiP",
+  "titre": "ENR – Mutations à titre gratuit – Successions – Assiette – Évaluation des biens transmis - Démembrement du droit de propriété (BOI-ENR-DMTG-10-40-10-50)",
+  "url": "https://bofip.impots.gouv.fr/bofip/2323-PGP.html",
+  "date": "2013-12-23"
+ },
+ {
+  "affirmation": "Exemple : 450 000 x 60 % (NP, 68 ans)",
+  "valeur": "270 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : 450 000 x 40 % (US, 68 ans)",
+  "valeur": "180 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : 450 000 x 70 % (NP, 71 ans)",
+  "valeur": "315 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : écart 315 000 - 270 000",
+  "valeur": "45 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : US 10 ans 450 000 x 23 %",
+  "valeur": "103 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : NP face à US 10 ans",
+  "valeur": "346 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : 30 ans 3 x 23 %",
+  "valeur": "69",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : 450 000 x 69 %",
+  "valeur": "310 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple : viager 75 ans 450 000 x 30 %",
+  "valeur": "135 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Exemple bien 450 000",
+  "valeur": "450 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Question : 200 000 x 80 %",
+  "valeur": "160 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Question : 200 000 x 20 %",
+  "valeur": "40 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Question bien 200 000",
+  "valeur": "200 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Âges exemple 68, 70, 75",
+  "valeur": "68",
+  "extrait": "calcul (hypothèses de l'exemple : 68 ans, 70 ans, 75 ans)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Age 70",
+  "valeur": "70",
+  "extrait": "calcul (hypothèse : 70 ans)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Age 75",
+  "valeur": "75",
+  "extrait": "calcul (hypothèse : 75 ans)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "BCE réunion 16-17 décembre",
+  "valeur": "17/12/2026",
+  "extrait": "17/12/2026: \"Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference\" ; 16/12/2026 Day 1",
+  "media": "BCE",
+  "titre": "Meetings of the Governing Council and the General Council",
+  "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+  "date": "2026-12-10"
+ },
+ {
+  "affirmation": "49.3 conditionné aux motions de censure",
+  "valeur": "censure",
+  "extrait": "Le budget revient devant les députés vendredi, avec un 49.3 attendu si le gouvernement a survécu aux motions de censure",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : le RN entretient le suspense sur la censure, vote au Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111622/budget-2027-le-senat-vote-sa-copie-en-attendant-un-nouveau-493",
+  "date": "2026-12-09"
+ }
+]
