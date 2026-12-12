@@ -1,5 +1,6 @@
-# Veille : vers 10 h 30 (heure de Paris), échoue si l'édition du jour n'est pas archivée alors qu'un envoi était prévu.
+# Veille : échoue si la dernière édition due n'est pas archivée alors qu'un envoi était prévu ce jour-là.
 # GitHub envoie alors un mail d'échec au propriétaire du dépôt : une alerte indépendante de la routine et de Gmail.
+# Programmée à 10 h 37 (heure de Paris), elle part souvent des heures plus tard, parfois le lendemain : GitHub retarde les tâches programmées.
 name: Veille de l'envoi du jour
 on:
   schedule:
@@ -13,12 +14,24 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Édition du jour archivée ?
+      - name: Dernière édition due archivée ?
         run: |
-          envoi=$(python3 routine/outils.py modele | grep '^ENVOI=')
-          echo "$envoi"
-          case "$envoi" in ENVOI=non*) echo "Pas d'envoi prévu aujourd'hui."; exit 0;; esac
-          jour=$(TZ=Europe/Paris date +%F)
+          python3 routine/outils.py modele > /dev/null
+          # Jour vérifié : le dernier dont l'édition est due (archivée vers 6 h 45, envoyée avant 9 h 30), pas la date du lancement.
+          lecture=$(python3 - <<'PY'
+          import json
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          jour = datetime.now(ZoneInfo("Europe/Paris")) - timedelta(hours=10)
+          c = json.load(open("/tmp/modele.json", encoding="utf-8"))["contenu"]
+          j = f"{jour:%Y-%m-%d}"
+          pause = c["pause_du"] and c["pause_au"] and c["pause_du"] <= j <= c["pause_au"]
+          print(j, "non" if pause or jour.weekday() not in c["jours"] else "oui")
+          PY
+          )
+          read -r jour envoi <<< "$lecture"
+          echo "Jour vérifié : $jour ; envoi prévu : $envoi"
+          [ "$envoi" = oui ] || exit 0
           git fetch -q origin claude/archives
           if git cat-file -e "FETCH_HEAD:archives/$jour.html" 2>/dev/null; then echo "Édition du $jour archivée."
           else echo "::error::Aucune édition archivée pour le $jour : la newsletter n'est probablement pas partie."; exit 1; fi

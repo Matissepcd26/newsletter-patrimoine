@@ -19,7 +19,7 @@ Mathéo règle l'esthétique (couleurs, police, taille, largeur, titres) et le c
 ## Surveillance
 
 - La routine envoie une notification au propriétaire si l'envoi, l'archivage ou un contrôle échoue (étape 13 bis).
-- `.github/workflows/veille.yml` vérifie vers 10 h 30 que l'édition du jour est archivée, sauf jour sans envoi ; sinon GitHub envoie un mail d'échec au propriétaire du dépôt.
+- `.github/workflows/veille.yml` vérifie que la dernière édition due (celle du jour après 10 h, sinon celle de la veille) est archivée, sauf jour sans envoi ; GitHub la lance souvent avec des heures de retard ; sinon GitHub envoie un mail d'échec au propriétaire du dépôt.
 - `.github/workflows/modele.yml` recopie chaque heure le modèle du dashboard dans `config/modele.json`.
 
 ## Réglages de Mathéo (page Modèle du mail)
