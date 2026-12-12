@@ -4,7 +4,7 @@ Newsletter patrimoniale quotidienne pour un étudiant de M2 Gestion de patrimoin
 
 ## Fonctionnement
 
-- Une **routine Claude** (<https://claude.ai/code/routines>) se lance chaque jour à 6 h 30 heure de Paris (envoi à l'heure choisie par Mathéo, 8 h à 9 h 30), toute l'année. Elle tourne sur l'abonnement Claude du propriétaire, sans aucun coût supplémentaire.
+- Une **routine Claude** (<https://claude.ai/code/routines>) se lance chaque jour à 6 h 30 heure de Paris (envoi à l'heure choisie par Mathéo, 8 h à 9 h 30), toute l'année. Elle repart à 13 h 30 : si l'édition du jour n'est pas dans les envoyés Gmail (par exemple quand la limite d'usage hebdomadaire de l'abonnement a coupé l'exécution du matin), elle l'envoie aussitôt ; sinon elle s'arrête tout de suite. Elle tourne sur l'abonnement Claude du propriétaire, sans aucun coût supplémentaire.
 - La routine travaille sur une copie de ce dépôt et suit `routine/procedure.md`. Elle cherche l'actualité, rédige la newsletter et vérifie les 9 sections. Elle attend ensuite 9h00 et envoie l'email avec le connecteur Gmail du propriétaire.
 - Les newsletters envoyées restent dans la boîte « Envoyés » de Gmail. Chaque matin, la routine y relit les sujets de Focus des 30 derniers jours pour ne pas les répéter.
 
