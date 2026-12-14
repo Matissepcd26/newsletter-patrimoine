@@ -1,0 +1,1442 @@
+[
+ {
+  "affirmation": "CAC 40 clôture vendredi",
+  "valeur": "8 230,29",
+  "extrait": "CAC 40 ; 8 230,29 pts ; -0,37 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "CAC 40 variation séance",
+  "valeur": "-0,37 %",
+  "extrait": "CAC 40 ; 8 230,29 pts ; -0,37 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "CAC 40 Reuters",
+  "valeur": "0,37%",
+  "extrait": "À Paris, le CAC 40 a perdu 0,37% à 8.230,29 points.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "TotalEnergies pire performance CAC",
+  "valeur": "4,5%",
+  "extrait": "A Paris, TotalEnergies a signé la pire performance du CAC 40 (-4,5%), affecté par la baisse des prix du pétrole.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Europe : aversion au risque IA",
+  "valeur": "IA",
+  "extrait": "entraînées par la vague d'aversion au risque alimentée une nouvelle fois par l'IA",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 066,17",
+  "extrait": "S&P 500 ; 7 066,17 pts ; +0,28 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "+0,28 %",
+  "extrait": "S&P 500 ; 7 066,17 pts ; +0,28 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "S&P 500 Reuters",
+  "valeur": "0,28%",
+  "extrait": "le S&P 500.SPX a gagné 19,60 points, soit 0,28%, à 7.066,17",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "23 587,96",
+  "extrait": "Nasdaq Composite ; 23 587,96 pts ; +1,09 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "+1,09 %",
+  "extrait": "Nasdaq Composite ; 23 587,96 pts ; +1,09 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Semi-conducteurs SOX vendredi",
+  "valeur": "4,2%",
+  "extrait": "l'indice des semi-conducteurs .SOX terminant en hausse de 4,2% après avoir perdu 4,7% jeudi",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 075,43",
+  "extrait": "Euro Stoxx 50 ; 6 075,43 pts ; -0,74 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "-0,74 %",
+  "extrait": "Euro Stoxx 50 ; 6 075,43 pts ; -0,74 % sur la séance ; clôture du 11/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 Reuters",
+  "valeur": "0,74%",
+  "extrait": "L'indice EuroStoxx 50 a terminé la séance sur un recul de 0,74%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Dax vendredi",
+  "valeur": "1,31%",
+  "extrait": "À Francfort, le Dax a reculé de 1,31%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "EUR/USD référence BCE",
+  "valeur": "1,0820",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0820 ; -0,32 % sur la séance ; taux du 11/12/2026",
+  "media": "BCE",
+  "titre": "ECB euro reference exchange rate : US dollar (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,32 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0820 ; -0,32 % sur la séance ; taux du 11/12/2026",
+  "media": "BCE",
+  "titre": "ECB euro reference exchange rate : US dollar (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Euro lundi matin 1,0782",
+  "valeur": "1,0782",
+  "extrait": "L'euro est resté bloqué à 1,0782 dollar , après avoir touché la semaine dernière son plus bas niveau depuis 20 mois à 1,0754 dollar",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Euro plus bas 20 mois",
+  "valeur": "20 mois",
+  "extrait": "son plus bas niveau depuis 20 mois à 1,0754 dollar",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture vendredi",
+  "valeur": "4,417",
+  "extrait": "11/12/2026 4,417 4,452 4,465 4,407 -0.79%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "OAT arrondi deux décimales",
+  "valeur": "4,42",
+  "extrait": "En France, le rendement de l'OAT à dix ans a perdu près de 5 points de base pour s'établir à 4,4206%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "OAT jeudi",
+  "valeur": "4,453",
+  "extrait": "10/12/2026 4,453 4,464 4,489 4,430 -0.89%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "OAT variation séance (4,417-4,453 = -3,6 pb arrondi)",
+  "valeur": "-4",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund clôture vendredi",
+  "valeur": "3,1239",
+  "extrait": "11/12/2026 3,1239 3,1302 3,1412 3,1106 -0.75%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Bund arrondi (3,1239)",
+  "valeur": "3,12",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund jeudi",
+  "valeur": "3,1474",
+  "extrait": "10/12/2026 3,1474 3,1684 3,1755 3,1389 -1.14%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Bund variation (3,1239-3,1474 = -2,35)",
+  "valeur": "-2",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund Reuters",
+  "valeur": "2,4 points de base",
+  "extrait": "le rendement du Bund allemand à dix ans a reculé de 2,4 points de base à 3,1251%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Spread OAT-Bund (4,417-3,1239 = 129,3)",
+  "valeur": "129",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Fuite vers obligations",
+  "valeur": "obligations d'État",
+  "extrait": "Les investisseurs se sont débarrassés vendredi des actions au profit des obligations d'État, jugées plus sûres",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Or règlement vendredi",
+  "valeur": "3 743,20",
+  "extrait": "Or (contrat févr. 2027) ; 3 743,20 $/once ; -0,06 % sur la séance ; cours du 11/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "-0,06 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 743,20 $/once ; -0,06 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Or lundi Asie",
+  "valeur": "3.714",
+  "extrait": "l'or, qui ne rapporte pas d'intérêts, a légèrement reculé de 0,4% à 3.714 dollars l'once",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Brent règlement vendredi",
+  "valeur": "84,77",
+  "extrait": "Le Brent a chuté à 84,77 dollars le baril, en baisse de 5,41 dollars, soit 6%.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Brent baisse en dollars",
+  "valeur": "5,41",
+  "extrait": "en baisse de 5,41 dollars, soit 6%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Brent variation (−5,41/90,18 = −6,00 %)",
+  "valeur": "-6,00",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Brent ligne script",
+  "valeur": "84,81",
+  "extrait": "Brent (contrat févr. 2027) ; 84,81 $/baril ; -5,99 % sur la séance ; cours du 11/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Pétrole : résolution Iran et gouvernement Eisenkot",
+  "valeur": "Eisenkot",
+  "extrait": "La séance a été en outre marquée par une nette baisse des prix du pétrole, alimentée par l'adoption, jeudi, d'une résolution visant à mettre fin à la guerre contre l'Iran par la Chambre des représentants des Etats-Unis, tandis que les analystes se demandent si le nouveau gouvernement israélien de Gadi Eisenkot",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Brent lundi Asie",
+  "valeur": "85,42",
+  "extrait": "Les contrats à terme sur le Brent LCOc1 ont progressé de 0,8% à 85,42 dollars le baril, après avoir perdu 7,5% la semaine dernière",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Brent lundi hausse",
+  "valeur": "0,8%",
+  "extrait": "ont progressé de 0,8% à 85,42 dollars le baril",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bitcoin clôture 13/12 0 h UTC",
+  "valeur": "47 568,40",
+  "extrait": "Bitcoin ; 47 568,40 $ ; -0,08 % sur la séance ; clôture du 13/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-0,08 %",
+  "extrait": "Bitcoin ; 47 568,40 $ ; -0,08 % sur la séance ; clôture du 13/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Bitcoin semaine près de 11 %",
+  "valeur": "11%",
+  "extrait": "Bitcoin jumped nearly 11% last week as it rebounded from near three-year lows hit earlier in December.",
+  "media": "Investing.com",
+  "titre": "Bitcoin stalls at $47k as rates, security jitters persist",
+  "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5034375",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bitcoin freins : taux et chiffrement",
+  "valeur": "rising interest rates",
+  "extrait": "concerns over rising interest rates and AI-driven breakthroughs in encryption dented appetite for cryptocurrencies",
+  "media": "Investing.com",
+  "titre": "Bitcoin stalls at $47k as rates, security jitters persist",
+  "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5034375",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nikkei lundi",
+  "valeur": "1,9%",
+  "extrait": "le Nikkei .N225 ayant progressé de 1,9%, après avoir perdu près de 4% la semaine dernière",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Futures S&P lundi",
+  "valeur": "0,6%",
+  "extrait": "À Wall Street, les contrats à terme sur le S&P 500 ESc1 ont progressé de 0,6%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Trois hausses attendues BCE BoJ BoE 25 pb",
+  "valeur": "25 points de base",
+  "extrait": "La Banque centrale européenne , la Banque du Japon et la Banque d'Angleterre devraient relever leurs taux de 25 points de base, même si la décision de la Banque d'Angleterre est considérée comme plus incertaine que celles des deux premières.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Suède et Norvège statu quo",
+  "valeur": "inchangés",
+  "extrait": "Les banques centrales de Suède et de Norvège devraient maintenir leurs taux inchangés.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Kasman JPMorgan six ans",
+  "valeur": "six ans",
+  "extrait": "\"Après six ans d'inflation nettement supérieure à l'objectif, il devient de plus en plus urgent de mener cette tâche à bien, sous peine de perdre toute crédibilité et de voir les anticipations se désancrer\", a déclaré Bruce Kasman, économiste en chef chez JPMorgan.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Kasman 60 pb fin T1",
+  "valeur": "60 points de base",
+  "extrait": "\"Selon nos prévisions, les taux directeurs des marchés développés devraient augmenter de 60 points de base d'ici la fin du premier trimestre\", a-t-il ajouté.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Treasury 10 ans lundi",
+  "valeur": "4,903%",
+  "extrait": "Les rendements des bons du Trésor à 10 ans US10YT=RR se sont maintenus à 4,903% après avoir reculé de 14 points de base la semaine dernière",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Dollar-yen",
+  "valeur": "161,40",
+  "extrait": "La perspective d'une hausse des taux a permis au dollar de se maintenir à 161,40 yens",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nvidia 2 800 milliards perdus",
+  "valeur": "2.800 milliards",
+  "extrait": "Le géant des puces électroniques a vu sa valeur presque divisée par deux depuis son pic d'octobre, perdant 2.800 milliards de dollars de capitalisation boursière",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Audition Lutnick jeudi",
+  "valeur": "Lutnick",
+  "extrait": "entame un nouveau chapitre avec la déposition du secrétaire américain au Commerce Howard Lutnick devant le Congrès jeudi",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Tankan grands industriels +27 contre +24",
+  "valeur": "+27",
+  "extrait": "The headline index measuring big manufacturers' business sentiment improved to +27 in December from +24 in September",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan septembre",
+  "valeur": "+24",
+  "extrait": "improved to +27 in December from +24 in September",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan consensus +26",
+  "valeur": "+26",
+  "extrait": "It compared with a median market forecast of +26.",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan plus haut depuis mai 1991",
+  "valeur": "May 1991",
+  "extrait": "the highest level since May 1991",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan 1991 (Reuters FR)",
+  "valeur": "1991",
+  "extrait": "le moral des grands industriels avait atteint son plus haut niveau depuis 1991",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Tankan non-manufacturiers +36",
+  "valeur": "+36",
+  "extrait": "An index measuring big non-manufacturers' sentiment rose to +36 from +35 in September",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan investissements +11,4 %",
+  "valeur": "11.4%",
+  "extrait": "Big firms expect to increase capital expenditure by 11.4% in the current fiscal year ending in March 2027",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "BoJ hausse attendue à 1,5 %",
+  "valeur": "1.5%",
+  "extrait": "is expected to raise its policy rate to a three-decade high of 1.5%",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Tankan : dégradation attendue début 2027",
+  "valeur": "early 2027",
+  "extrait": "both manufacturers and non-manufacturers expect business conditions to worsen in early 2027",
+  "media": "Investing.com (Reuters)",
+  "titre": "Japan business mood improves, BOJ tankan shows",
+  "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Pour rappel taux de dépôt BCE 2,50 %",
+  "valeur": "2,50 %",
+  "extrait": "resteront inchangés, à respectivement 2,50 %, 2,65 % et 2,90 %",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.fr.html",
+  "date": "2026-10-29"
+ },
+ {
+  "affirmation": "Pour rappel Lane : 2,75 % le 17 décembre",
+  "valeur": "2,75%",
+  "extrait": "lors de la prochaine réunion, le 17 décembre, passant de 2,50% à 2,75%",
+  "media": "BCE",
+  "titre": "Interview de Philip R. Lane",
+  "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html",
+  "date": "2026-12-08"
+ },
+ {
+  "affirmation": "Agenda BCE jeudi 14h15 et conférence 14h45",
+  "valeur": "14h15",
+  "extrait": "décision de la BCE (14h15), suivie de la conférence de presse de Christine Lagarde (14h45)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda conférence 14h45",
+  "valeur": "14h45",
+  "extrait": "conférence de presse de Christine Lagarde (14h45)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda BoE jeudi 13h",
+  "valeur": "13h00",
+  "extrait": "décision de la BoE (13h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda inflation zone euro jeudi 11h",
+  "valeur": "11h00",
+  "extrait": "inflation définitive de la zone euro pour novembre (11h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda BoJ vendredi 4h",
+  "valeur": "4h00",
+  "extrait": "décision de politique monétaire de la BoJ (4h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda lundi : G20, Abivax et Oracle après Wall Street",
+  "valeur": "Oracle",
+  "extrait": "Lundi 14 décembre : sommet du G20 à Miami ; après Wall Street : Abivax (résultats T3) et Oracle (résultats T2 de l'exercice 2026/2027)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda mardi ZEW 11h, PPI US 14h30",
+  "valeur": "14h30",
+  "extrait": "indice ZEW allemand (11h00) ; production industrielle de la zone euro d'octobre (11h00) ; prix à la production américains de novembre (14h30)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda mercredi PMI et note Insee 17h",
+  "valeur": "17h00",
+  "extrait": "PMI flash de décembre pour la France (9h15) ; ventes de détail américaines de novembre (14h30) ; note de conjoncture de l'Insee (17h00)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Agenda PMI France 9h15",
+  "valeur": "9h15",
+  "extrait": "PMI flash de décembre pour la France (9h15)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène",
+  "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Motions PLFSS : vote lundi 14 décembre à 9 heures",
+  "valeur": "9 heures",
+  "extrait": "La discussion et le vote sur ces motions auront lieu le lundi 14 décembre , à 9 heures.",
+  "media": "Assemblée nationale",
+  "titre": "Examen de deux motions de censure suite à l'engagement de la responsabilité du Gouvernement (49 al.3) sur la 2ème partie et l'article liminaire (coordination) du projet de loi de financement de la sécurité sociale pour 2027 (nouvelle lecture)",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-deux-motions-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-2eme-partie-et-l-article-liminaire-coo",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Motions PLF : deux motions déposées par 116 et 61 députés",
+  "valeur": "116",
+  "extrait": "Une motion de censure a été déposée, en application de l'article 49, alinéa 3 de la Constitution, le vendredi 11 décembre 2026 par 116 députés .",
+  "media": "Assemblée nationale",
+  "titre": "Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/Engagement_responsabilite_Gouvernement_premiere_partie_PLF_2027",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Motion PLF 61 députés",
+  "valeur": "61",
+  "extrait": "le vendredi 11 décembre 2026 par 61 députés",
+  "media": "Assemblée nationale",
+  "titre": "Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/Engagement_responsabilite_Gouvernement_premiere_partie_PLF_2027",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Seuil 288 (pour rappel)",
+  "valeur": "288",
+  "extrait": "Le seuil requis était de 288, l'Assemblée comptant actuellement 574 sièges pourvus sur 577.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Lecornu en passe de survivre aux censures sur les budgets 2027",
+  "url": "https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "RN 120 députés, ne votera pas (pour rappel)",
+  "valeur": "120",
+  "extrait": "Le RN, qui compte 120 députés, a fait savoir qu'il ne voterait pas la censure sur le budget de la \"Sécu\" ni sur le PLF.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Lecornu en passe de survivre aux censures sur les budgets 2027",
+  "url": "https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Motions peu de chances, RN",
+  "valeur": "peu de chances",
+  "extrait": "La partie recette du budget de l'État reste suspendue aux votes de motions de censure prévus lundi. Ces dernières ont néanmoins peu de chances d'être adoptées, le gouvernement ayant obtenu la clémence du Rassemblement national, qui ne devrait pas voter la censure.",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Abattement retraités 1 000 € contre 4 439 €",
+  "valeur": "4.439",
+  "extrait": "abaisser à 1.000 euros le plafond de l'abattement fiscal de 10 % dont bénéficient les retraités, contre 4.439 euros actuellement",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Plafond 1 000 €",
+  "valeur": "1.000",
+  "extrait": "abaisser à 1.000 euros le plafond de l'abattement fiscal de 10 %",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Abattement 10 %",
+  "valeur": "10 %",
+  "extrait": "l'abattement fiscal de 10 % dont bénéficient les retraités",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "660 000 retraités, 100 millions",
+  "valeur": "660 000",
+  "extrait": "« Aucun des 660 000 retraités concernés ne rentrera dans l'impôt, pour un coût limité de 100 millions d'euros », a détaillé Roland Lescure au Parisien samedi",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Coût 100 millions",
+  "valeur": "100 millions",
+  "extrait": "pour un coût limité de 100 millions d'euros",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Taxe grandes entreprises +700 M",
+  "valeur": "700 millions",
+  "extrait": "en augmentant encore par exemple de 700 millions sa propre taxe sur les bénéfices des grandes entreprises, qui resterait toutefois inférieure à l'an passé",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Avoirs en déshérence 3,3 Md€",
+  "valeur": "3,3 milliards",
+  "extrait": "« Nous n'excluons pas de reprendre la proposition du Sénat en allant plus loin sur le prélèvement des avoirs en déshérence gérés par la Caisse des dépôts en le portant à 3,3 milliards d'euros »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Contrats EnR 1 Md€",
+  "valeur": "1 milliard",
+  "extrait": "« Nous allons aussi revoir les dépenses sur les contrats d'énergies renouvelables pour récupérer 1 milliard d'euros »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Effort 4 Md€",
+  "valeur": "4 milliards",
+  "extrait": "Sébastien Lecornu a annoncé ces 4 milliards d'euros d'efforts supplémentaires",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Déficit 5 % 2027",
+  "valeur": "5 %",
+  "extrait": "l'exécutif maintient fermement sa cible d'un déficit public à 5 % du PIB en 2027",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Deux nouveaux 49.3, adoption espérée 18 décembre",
+  "valeur": "18 décembre",
+  "extrait": "Si les motions échouent bien, le Premier ministre devrait invoquer deux nouveaux 49.3 pour faire adopter les « dépenses », dans une course vers l'adoption définitive des budgets, espérée le 18 décembre.",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "49.3",
+  "valeur": "49.3",
+  "extrait": "deux nouveaux 49.3 pour faire adopter les « dépenses »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Retaite : « Le choix du compromis », ce que change la copie finale du gouvernement pour le budget 2027",
+  "url": "https://www.moneyvox.fr/retraite/actualites/111695/retaite-le-choix-du-compromis-ce-que-change-la-copie-finale-du-gouvernement-pour-le-budget-2027",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Cyberattaque Trésor, faille Microsoft nuit du 9 au 10",
+  "valeur": "9 au 10 décembre",
+  "extrait": "Les pirates ont, « dans la nuit du 9 au 10 décembre », exploité « une récente faille critique liée » à un logiciel Microsoft, selon le communiqué de Bercy daté du 11 décembre mais paru samedi",
+  "media": "MoneyVox (AFP)",
+  "titre": "Nouvelle cyberattaque contre Bercy, après la mise en demeure de la DGFiP : ce que l'on sait",
+  "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-on-sait",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Cyberattaque : services du Trésor hors ligne, pas de vol identifié",
+  "valeur": "hors ligne",
+  "extrait": "« des services » du système informatique de la direction du Trésor avaient été « mis hors ligne de manière préventive pour la durée des investigations » ; « À ce stade, on n'a pas identifié de vols de données »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Nouvelle cyberattaque contre Bercy, après la mise en demeure de la DGFiP : ce que l'on sait",
+  "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-on-sait",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Trois ministères touchés",
+  "valeur": "Trois ministères",
+  "extrait": "Trois ministères, dont ceux de la Santé et du Travail, ont admis samedi avoir été victimes ces derniers jours de cyberattaques",
+  "media": "MoneyVox (AFP)",
+  "titre": "Nouvelle cyberattaque contre Bercy, après la mise en demeure de la DGFiP : ce que l'on sait",
+  "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-on-sait",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Cnil mise en demeure DGFiP",
+  "valeur": "Cnil",
+  "extrait": "jeudi, le gendarme de la protection des données personnelles (Cnil) a mis en demeure la Direction générale des finances publiques pour « de nombreux manquements »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Nouvelle cyberattaque contre Bercy, après la mise en demeure de la DGFiP : ce que l'on sait",
+  "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-on-sait",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Iran : cinq pétroliers sur des mines selon IRGC Navy",
+  "valeur": "five oil tankers",
+  "extrait": "Iran's Islamic Revolutionary Guard Corps Navy said five oil tankers struck mines and caught fire in the Strait of Hormuz",
+  "media": "CNBC",
+  "titre": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Démenti Centcom",
+  "valeur": "NO ships",
+  "extrait": "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz.",
+  "media": "CNBC",
+  "titre": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Iran affirme avoir abattu un drone MQ-9",
+  "valeur": "MQ-9",
+  "extrait": "Iran also said it downed a U.S. military MQ-9 reconnaissance and combat drone.",
+  "media": "CNBC",
+  "titre": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "Cinq pétroliers (Reuters FR)",
+  "valeur": "cinq pétroliers",
+  "extrait": "Téhéran a affirmé que cinq pétroliers avaient heurté des mines navales et pris feu dans le détroit d'Ormuz dimanche, bien que le Commandement central américain ait déclaré qu'aucun navire n'avait été touché.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "G20 lundi à Doral, jusqu'à mardi",
+  "valeur": "jusqu'à mardi",
+  "extrait": "le président américain accueille lundi un sommet du G20 dans son golf de Floride ; Les forces de l'ordre sont déployées en masse autour du golf appartenant à la famille Trump à Doral, près de Miami, où se tient le sommet jusqu'à mardi.",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Poutine représenté par Lavrov, visio selon Trump",
+  "valeur": "Lavrov",
+  "extrait": "Le président russe sera représenté par son ministre des Affaires étrangères Sergueï Lavrov, mais participera, selon Donald Trump, par visioconférence.",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Burnham dénoncera l'invasion",
+  "valeur": "Burnham",
+  "extrait": "Le Premier ministre britannique Andy Burnham avait auparavant annoncé qu'il comptait interpeller Poutine",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Macron entretien Trump dimanche Ukraine",
+  "valeur": "soutien à apporter à l'Ukraine",
+  "extrait": "Emmanuel Macron a lui affirmé avoir insisté dimanche auprès de Donald Trump lors d'un entretien sur le \"soutien à apporter à l'Ukraine\".",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Xi : la Chine pas la source des problèmes de l'UE",
+  "valeur": "la source des problèmes",
+  "extrait": "Le président chinois leur a dit que son pays n'était pas \"la source des problèmes\" de l'UE et préconisé \"le dialogue et les consultations\" pour résoudre les différends commerciaux, ont rapporté les médias d'Etat lundi.",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Xi rencontre UE dimanche soir, von der Leyen",
+  "valeur": "von der Leyen",
+  "extrait": "Dimanche soir, en prélude au sommet, Xi Jinping, a rencontré les responsables de l'Union européenne, dont la présidente de la Commission européenne Ursula von der Leyen, venus lui reparler de \"conditions de concurrence équitables\".",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Chine discrète sur la trêve qui expire en janvier",
+  "valeur": "expire en janvier",
+  "extrait": "La Chine est restée discrète concernant une éventuelle prolongation de la trêve commerciale avec les Etats-Unis, qui expire en janvier",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Dîner Trump-Xi mardi, quatrième rencontre",
+  "valeur": "quatrième rencontre",
+  "extrait": "Des responsables américains ont eux minimisé les chances de parvenir à des avancées concrètes lors du \"petit dîner bilatéral\" prévu mardi entre Donald Trump et son homologue chinois. Ce sera leur quatrième rencontre de l'année.",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "MBS annule, attaques houthies",
+  "valeur": "Mohammed ben Salmane",
+  "extrait": "Le prince héritier saoudien Mohammed ben Salmane, dont le pays est membre du G20, a annulé sa venue. L'Arabie saoudite fait face à des attaques quasi quotidiennes menées par les Houthis du Yémen, soutenus par l'Iran.",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Inde bonnes chances accord",
+  "valeur": "bonnes chances",
+  "extrait": "Un responsable américain a par ailleurs évoqué de \"bonnes chances\" d'un accord commercial avec l'Inde",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Zelensky pas invité",
+  "valeur": "n'a pas été invité",
+  "extrait": "Mais le président ukrainien Volodymyr Zelensky n'a pas été invité",
+  "media": "Boursorama (AFP)",
+  "titre": "Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Poutine",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine-32aced58bbe3b95ef4addd76358c2114",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Dividendes : PFU par défaut, IR 12,8 %",
+  "valeur": "12,8 %",
+  "extrait": "Si vous ne spécifiez pas votre choix, vos revenus sont soumis au PFU. Le prélèvement forfaitaire unique est constitué de l'impôt sur le revenu ( 12,8 % ) et des prélèvements sociaux .",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Prélèvements sociaux 18,6 % depuis le 1er janvier 2026",
+  "valeur": "18,6 %",
+  "extrait": "Le taux des prélèvements sociaux sur les revenus de placements passe à 18,6 % à compter du 1 er janvier 2026.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "PFU : pas d'abattement de 40 % ni de CSG déductible",
+  "valeur": "Abattement de 40 %",
+  "extrait": "Si vous optez pour le PFU, vous ne pouvez pas bénéficier des avantages suivants : Abattement de 40 % sur les dividendes ; Déductibilité d'une partie de la CSG ; Déductibilité des frais et charges.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Option : ensemble des revenus mobiliers et plus-values",
+  "valeur": "ensemble",
+  "extrait": "L'option s'applique à l'ensemble de vos revenus mobiliers et de vos plus-values de cessions de valeurs mobilières .",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Repère 11 % / 30 %",
+  "valeur": "11 %",
+  "extrait": "Si vous êtes non imposable ou imposé à 11 % , ce taux est plus favorable que le taux du PFU à 12,8 % . Si vous êtes imposé à 30 % ou plus, le taux du PFU à 12,8 % est plus favorable.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "TMI 30 %",
+  "valeur": "30 %",
+  "extrait": "Si vous êtes imposé à 30 % ou plus, le taux du PFU à 12,8 % est plus favorable.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Renonciation à l'option pour les revenus 2026",
+  "valeur": "renoncer",
+  "extrait": "Pour vos revenus de 2026 (à déclarer en 2027) et ceux des années suivantes, vous pourrez renoncer à votre option pour le barème progressif (dans le délai de réclamation ou en cours de contrôle), si celle-ci vous est finalement défavorable.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Revenus 2026 déclarés en 2027",
+  "valeur": "2027",
+  "extrait": "Pour vos revenus de 2026 (à déclarer en 2027)",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Art. 200 A : taux 12,8 %",
+  "valeur": "12,8 %",
+  "extrait": "Le taux forfaitaire mentionné au premier alinéa du présent 1 est fixé à 12,8 %",
+  "media": "Légifrance",
+  "titre": "Article 200 A - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "Art. 200 A, 2 : option globale et expresse lors de la déclaration",
+  "valeur": "option globale",
+  "extrait": "sur option expresse du contribuable ; Cette option globale est exercée lors du dépôt de la déclaration prévue à l'article 170",
+  "media": "Légifrance",
+  "titre": "Article 200 A - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896",
+  "date": "2026-02-21"
+ },
+ {
+  "affirmation": "Art. 200 A, 2",
+  "valeur": "200 A",
+  "extrait": "dans les conditions prévues au 2 de l' article 200 A du CGI",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-RCM-20-10-30-10 : conditions d'éligibilité à l'abattement de 40 % des revenus distribués par les sociétés",
+  "url": "https://bofip.impots.gouv.fr/bofip/2218-PGP.html/identifiant=BOI-RPPM-RCM-20-10-30-10-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Art. 158, 3-2° : abattement 40 % du montant brut, conditions",
+  "valeur": "40 %",
+  "extrait": "les revenus distribués par les sociétés passibles de l'impôt sur les sociétés ou d'un impôt équivalent ou soumises sur option à cet impôt, ayant leur siège dans un État de l'Union européenne ou dans un État ou territoire ayant conclu avec la France une convention fiscale en vue d'éviter les doubles impositions en matière d'impôt sur les revenus et résultant d'une décision régulière des organes compétents, sont réduits d'un abattement égal à 40 % de leur montant brut perçu lorsque ces revenus sont retenus dans l'assiette du revenu net global soumis au barème progressif de l'impôt sur le revenu.",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-RCM-20-10-30-10 : conditions d'éligibilité à l'abattement de 40 % des revenus distribués par les sociétés",
+  "url": "https://bofip.impots.gouv.fr/bofip/2218-PGP.html/identifiant=BOI-RPPM-RCM-20-10-30-10-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Abattement seulement au barème (2° du 3 de l'art. 158)",
+  "valeur": "158",
+  "extrait": "l'abattement de 40 % prévu au 2° du 3 de l' article 158 du code général des impôts (CGI) ne s'applique qu'aux revenus distribués qui sont pris en compte dans le revenu net global soumis au barème progressif",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-RCM-20-10-30-10 : conditions d'éligibilité à l'abattement de 40 % des revenus distribués par les sociétés",
+  "url": "https://bofip.impots.gouv.fr/bofip/2218-PGP.html/identifiant=BOI-RPPM-RCM-20-10-30-10-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Frais déduits après l'abattement",
+  "valeur": "après l'application",
+  "extrait": "Les frais et charges afférents aux revenus distribués doivent être déduits après l'application, le cas échéant, de l'abattement de 40 %.",
+  "media": "BOFiP",
+  "titre": "BOI-RPPM-RCM-20-10-30-20 : détermination du revenu net imposable au barème et liquidation de l'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/1562-PGP.html/identifiant=BOI-RPPM-RCM-20-10-30-20-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "CSG déductible 6,8 %",
+  "valeur": "6,8 %",
+  "extrait": "Cette part déductible est de 6,8 % .",
+  "media": "Service-public.fr",
+  "titre": "Prélèvements sociaux (CSG, CRDS...) sur les revenus du patrimoine et de placements",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
+  "date": "2026-06-30"
+ },
+ {
+  "affirmation": "CSG 10,6 %",
+  "valeur": "10,6 %",
+  "extrait": "une part de la CSG versée au taux de 10,6 % (ou de 9,2 % ) est déductible de vos revenus.",
+  "media": "Service-public.fr",
+  "titre": "Prélèvements sociaux (CSG, CRDS...) sur les revenus du patrimoine et de placements",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
+  "date": "2026-06-30"
+ },
+ {
+  "affirmation": "CSG déductible seulement si barème",
+  "valeur": "barème progressif",
+  "extrait": "Pour bénéficier d'une CSG déductible, vous devez avoir choisi l'imposition au barème progressif pour vos revenus du patrimoine et de placements.",
+  "media": "Service-public.fr",
+  "titre": "Prélèvements sociaux (CSG, CRDS...) sur les revenus du patrimoine et de placements",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
+  "date": "2026-06-30"
+ },
+ {
+  "affirmation": "CSG déductible l'année du paiement",
+  "valeur": "l'année du paiement",
+  "extrait": "La déduction se fait sur les revenus du patrimoine de l'année du paiement de la CSG.",
+  "media": "Service-public.fr",
+  "titre": "Prélèvements sociaux (CSG, CRDS...) sur les revenus du patrimoine et de placements",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
+  "date": "2026-06-30"
+ },
+ {
+  "affirmation": "Focus hypothèse dividendes",
+  "valeur": "10 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus PFU IR 10 000 × 12,8 %",
+  "valeur": "1 280",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus PS 10 000 × 18,6 %",
+  "valeur": "1 860",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus base 10 000 × 60 %",
+  "valeur": "6 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus 60 %",
+  "valeur": "60 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus CSG déductible 10 000 × 6,8 %",
+  "valeur": "680",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus net 6 000 − 680",
+  "valeur": "5 320",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus IR à 11 % 5 320 × 0,11",
+  "valeur": "585,20",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus IR à 30 % 5 320 × 0,30",
+  "valeur": "1 596",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus gain à 11 % 1 280 − 585,20",
+  "valeur": "694,80",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus perte à 30 % 1 596 − 1 280",
+  "valeur": "316",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus seuil 1 280 / 5 320",
+  "valeur": "24,06",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question dividendes 4 000",
+  "valeur": "4 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question intérêts 2 000",
+  "valeur": "2 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse PFU 6 000 × 12,8 %",
+  "valeur": "768",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse 4 000 × 60 %",
+  "valeur": "2 400",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse CSG 6 000 × 6,8 %",
+  "valeur": "408",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse base 2 400 + 2 000 − 408",
+  "valeur": "3 992",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse IR 3 992 × 11 %",
+  "valeur": "439,12",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Réponse écart 768 − 439,12",
+  "valeur": "328,88",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Heures NY : 16 h NY = 22 h Paris (clôture Wall Street)",
+  "valeur": "22 h 00",
+  "extrait": "16 h 00 à New York = 22 h 00 à Paris",
+  "media": "outils.py variables (HEURES_NY)",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Fed hausse mercredi 9 décembre (pour rappel)",
+  "valeur": "1/4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Objectif d'inflation 2 %",
+  "valeur": "2 percent",
+  "extrait": "Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal.",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Dollar soutenu par les hausses de la Fed (pour rappel)",
+  "valeur": "Fed",
+  "extrait": "Le dollar perd 0,20% face à un panier de devises de référence après avoir atteint son plus haut niveau depuis 21 mois lors de la séance précédente, aidé par sa réputation d'actif refuge et par les anticipations de nouvelles hausses de taux par la Fed.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le rouge, forte baisse des prix du pétrole",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Pétrole : apaisement avec l'Iran",
+  "valeur": "apaisement",
+  "extrait": "Les cours du pétrole sont restés stables après avoir reculé vendredi, les développements politiques en Israël et à Washington ayant laissé entrevoir un apaisement des tensions avec l'Iran.",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les marchés boursiers asiatiques rebondissent à l'approche des décisions sur les taux d'intérêt et du test de Nvidia",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Plafond actuel abattement pensions 4 439 €",
+  "valeur": "4 439",
+  "extrait": "– dépasser 4 439 € par foyer.",
+  "media": "impots.gouv.fr",
+  "titre": "Pensions, Retraites",
+  "url": "https://www.impots.gouv.fr/particulier/pensions-retraites",
+  "date": "2026-11-30"
+ },
+ {
+  "affirmation": "Or règlement officiel contrat février 2027",
+  "valeur": "3743.7",
+  "extrait": "Feb 2027 12/11/26 3743.7s -2.1 3,662.35 3,763.02",
+  "media": "Investing.com",
+  "titre": "Gold Futures Futures Contracts (GC1!) - Investing.com UK",
+  "url": "https://uk.investing.com/commodities/gold-contracts",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Or règlement (Investing historique)",
+  "valeur": "3,743.70",
+  "extrait": "Dec 11, 2026 3,743.70 3,704.90 3,763.10 3,662.30 -0.06%",
+  "media": "Investing.com",
+  "titre": "Gold Futures Historical Data",
+  "url": "https://www.investing.com/commodities/gold-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Treasury 10 ans vendredi 4,881 %",
+  "valeur": "4,881",
+  "extrait": "a reculé de 4,8 points de base à 4,881% après avoir touché 4,853%, son plus bas niveau depuis le 25 novembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Lane : nouveau resserrement en décembre possible",
+  "valeur": "resserrement en décembre",
+  "extrait": "Si nous procédons à un nouveau resserrement en décembre",
+  "media": "BCE",
+  "titre": "Interview de Philip R. Lane",
+  "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html",
+  "date": "2026-12-08"
+ },
+ {
+  "affirmation": "Renonciation dans le délai de réclamation",
+  "valeur": "délai de réclamation",
+  "extrait": "vous pourrez renoncer à votre option pour le barème progressif (dans le délai de réclamation ou en cours de contrôle)",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7",
+  "date": "2026-04-15"
+ }
+]
