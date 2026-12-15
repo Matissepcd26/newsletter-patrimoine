@@ -1,0 +1,866 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 216,08",
+  "extrait": "CAC 40 ; 8 216,08 pts ; -0,17 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "-0,17",
+  "extrait": "CAC 40 ; 8 216,08 pts ; -0,17 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "6 984,58",
+  "extrait": "S&P 500 ; 6 984,58 pts ; -1,15 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-1,15",
+  "extrait": "S&P 500 ; 6 984,58 pts ; -1,15 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "23 308,75",
+  "extrait": "Nasdaq Composite ; 23 308,75 pts ; -1,18 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-1,18",
+  "extrait": "Nasdaq Composite ; 23 308,75 pts ; -1,18 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 075,15",
+  "extrait": "Euro Stoxx 50 ; 6 075,15 pts ; 0,00 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "0,00",
+  "extrait": "Euro Stoxx 50 ; 6 075,15 pts ; 0,00 % sur la séance ; clôture du 14/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0754",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0754 ; -0,61 % sur la séance ; taux du 14/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,61",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0754 ; -0,61 % sur la séance ; taux du 14/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3,689.60",
+  "extrait": "US gold futures for February delivery fell 1.5% to settle at $3,689.60 per ounce.",
+  "media": "CNBC",
+  "titre": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+  "url": "https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Or règlement en notation française",
+  "valeur": "3 689,60",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "1.5",
+  "extrait": "US gold futures for February delivery fell 1.5% to settle at $3,689.60 per ounce.",
+  "media": "CNBC",
+  "titre": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+  "url": "https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Brent",
+  "valeur": "84,74",
+  "extrait": "Brent (contrat févr. 2027) ; 84,74 $/baril ; -0,08 % sur la séance ; cours du 14/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "-0,08",
+  "extrait": "Brent (contrat févr. 2027) ; 84,74 $/baril ; -0,08 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "45 702,90",
+  "extrait": "Bitcoin ; 45 702,90 $ ; -3,92 % sur la séance ; clôture du 14/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-3,92",
+  "extrait": "Bitcoin ; 45 702,90 $ ; -3,92 % sur la séance ; clôture du 14/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture",
+  "valeur": "4.410",
+  "extrait": "Dec 14, 2026 / 4.410 / 4.401 / 4.428 / 4.396 / -0.16% ; Dec 11, 2026 / 4.417",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "OAT arrondi deux décimales",
+  "valeur": "4,41",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "OAT variation (4,410-4,417)",
+  "valeur": "-0,7",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3.1017",
+  "extrait": "Dec 14, 2026 / 3.1017 / 3.1244 / 3.1262 / 3.0974 / -0.71% ; Dec 11, 2026 / 3.1239",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bund arrondi deux décimales",
+  "valeur": "3,10",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Bund variation (3,1017-3,1239)",
+  "valeur": "-2,2",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Spread OAT-Bund (4,410-3,1017)",
+  "valeur": "131",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "4,849",
+  "extrait": "also dropped more than 3 basis points to 4.849%",
+  "media": "CNBC",
+  "titre": "Treasury yields slide as equities fall again to start the week",
+  "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Treasury baisse pb",
+  "valeur": "3",
+  "extrait": "also dropped more than 3 basis points to 4.849%",
+  "media": "CNBC",
+  "titre": "Treasury yields slide as equities fall again to start the week",
+  "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Stellantis recul",
+  "valeur": "5,82",
+  "extrait": "le constructeur automobile décroche de 5,82% à la Bourse de Paris, à 2,92 euros seulement.",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Stellantis usines",
+  "valeur": "neuf",
+  "extrait": "une réduction de sa production dans neuf usines nord-américaines au premier trimestre 2027",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Boeing",
+  "valeur": "4",
+  "extrait": "shares fell 4% on Monday, dragging down the Dow",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Musalem hausses",
+  "valeur": "2",
+  "extrait": "additional hikes will be needed to bring inflation back to the central bank's 2% target",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Fed décision 9 décembre (pour rappel)",
+  "valeur": "4 to 4-1/4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed vote (pour rappel)",
+  "valeur": "12-0",
+  "extrait": "by a 12-0 vote",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "BCE taux dépôt attendu",
+  "valeur": "2.75",
+  "extrait": "Markets see Thursday's ECB move, which would lift the deposit rate to 2.75% in its third hike of the year.",
+  "media": "Investing.com",
+  "titre": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
+  "url": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "BCE hausse attendue",
+  "valeur": "0,25",
+  "extrait": "En zone euro, une hausse de 0,25 point est attendue.",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "BoJ attendue",
+  "valeur": "1.5",
+  "extrait": "The same goes for Friday's expected BOJ increase to 1.5%.",
+  "media": "Investing.com",
+  "titre": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
+  "url": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre (pour rappel)",
+  "valeur": "3.7",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Inflation octobre (pour rappel)",
+  "valeur": "4.0",
+  "extrait": "Euro area annual inflation is expected to be 3.7% in November 2026, down from 4.0% in October",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Énergie novembre (pour rappel)",
+  "valeur": "18.1",
+  "extrait": "energy is expected to have the highest annual rate in November (18.1%, compared with 21.0% in October)",
+  "media": "Eurostat",
+  "titre": "Euro area annual inflation down to 3.7%",
+  "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+  "date": "2026-12-01"
+ },
+ {
+  "affirmation": "Livret A (pour rappel)",
+  "valeur": "1,7",
+  "extrait": "Depuis le 1er août, le Livret A vous rapporte 1,7%, rendement totalement défiscalisé.",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Livret A projection (pour rappel)",
+  "valeur": "2,6",
+  "extrait": "Au 1er février 2027, le taux du Livret A devrait connaître une nouvelle hausse, au-dessus de 2,5%, voire jusqu'à 2,6%.",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Livret A projection bas (pour rappel)",
+  "valeur": "2,5",
+  "extrait": "Au 1er février 2027, le taux du Livret A devrait connaître une nouvelle hausse, au-dessus de 2,5%, voire jusqu'à 2,6%.",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Motions de censure",
+  "valeur": "quatre",
+  "extrait": "quatre motions de censure en cinq heures",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Motions heures",
+  "valeur": "cinq",
+  "extrait": "quatre motions de censure en cinq heures",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Voix manquantes",
+  "valeur": "centaine",
+  "extrait": "Avec à chaque fois une centaine de voix manquantes pour atteindre la majorité absolue nécessaire.",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Recettes adoptées",
+  "valeur": "recettes",
+  "extrait": "les recettes des budgets de l'État et de la Sécurité sociale pour 2027 sont désormais adoptées",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Motions mercredi",
+  "valeur": "mercredi",
+  "extrait": "l'examen est prévu mercredi matin",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Adoption définitive visée",
+  "valeur": "18 décembre",
+  "extrait": "Adoption définitive visée le 18 décembre, après un aller-retour au Sénat",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Effort entreprises",
+  "valeur": "7 milliards",
+  "extrait": "7 milliards d'euros sur les entreprises",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Effort retraités",
+  "valeur": "5,4 milliards",
+  "extrait": "5,4 milliards d'euros sur les retraités",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Taxe grandes entreprises",
+  "valeur": "700 millions",
+  "extrait": "hausse de 700 millions d'euros de la taxe sur les bénéfices des grandes entreprises",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Cible déficit",
+  "valeur": "5",
+  "extrait": "tenir sa cible de 5 % de déficit public en 2027",
+  "media": "AFP via Boursorama",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "49.3 seconde partie AN",
+  "valeur": "49, alinéa 3",
+  "extrait": "Lundi 14 décembre : Le Gouvernement engage sa responsabilité sur la seconde partie (article 49, alinéa 3)",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "G20 Xi",
+  "valeur": "protectionism",
+  "extrait": "Protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive",
+  "media": "Yahoo Finance",
+  "titre": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+  "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "G20 Trump",
+  "valeur": "trade, war, and peace",
+  "extrait": "We'll be discussing many, many different things: trade, war, and peace, mostly peace",
+  "media": "Yahoo Finance",
+  "titre": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+  "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Trêve expire",
+  "valeur": "10",
+  "extrait": "The US-China truce is set to expire on Jan. 10",
+  "media": "Yahoo Finance",
+  "titre": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+  "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Dîner mardi soir",
+  "valeur": "Tuesday evening",
+  "extrait": "Trump will host Xi for dinner Tuesday evening",
+  "media": "Yahoo Finance",
+  "titre": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+  "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle chiffre d'affaires",
+  "valeur": "22.1",
+  "extrait": "Revenue: $22.1 billion, versus $21.32 billion expected (LSEG consensus)",
+  "media": "CNBC",
+  "titre": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle attendu",
+  "valeur": "21.32",
+  "extrait": "Revenue: $22.1 billion, versus $21.32 billion expected (LSEG consensus)",
+  "media": "CNBC",
+  "titre": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle cloud infra",
+  "valeur": "146",
+  "extrait": "Cloud infrastructure growth: 146% year over year",
+  "media": "CNBC",
+  "titre": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle FCF",
+  "valeur": "24.4",
+  "extrait": "Free cash flow was negative $24.4 billion on $30.8 billion of capex",
+  "media": "Yahoo Finance",
+  "titre": "Oracle beats on earnings and revenue",
+  "url": "https://finance.yahoo.com/markets/article/oracle-beats-on-earnings-and-revenue-210729373.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle capex",
+  "valeur": "30.8",
+  "extrait": "Free cash flow was negative $24.4 billion on $30.8 billion of capex",
+  "media": "Yahoo Finance",
+  "titre": "Oracle beats on earnings and revenue",
+  "url": "https://finance.yahoo.com/markets/article/oracle-beats-on-earnings-and-revenue-210729373.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Oracle gain Ampere",
+  "valeur": "2.7",
+  "extrait": "The adjusted figure includes a $2.7 billion pre-tax gain from selling Oracle's Ampere stake to SoftBank",
+  "media": "CNBC",
+  "titre": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Production industrielle zone euro",
+  "valeur": "11h",
+  "extrait": "les chiffres de la production industrielle de la zone euro seront publiés à 11h",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "PPI heure",
+  "valeur": "14h30",
+  "extrait": "les prix à la production américains, attendus à 14h30",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "PPI consensus",
+  "valeur": "0.2",
+  "extrait": "Tuesday's U.S. producer price index, with economists polled by Dow Jones forecasting a 0.2% monthly decline in November",
+  "media": "CNBC",
+  "titre": "Treasury yields slide as equities fall again to start the week",
+  "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Lutnick audition",
+  "valeur": "jeudi 17 décembre",
+  "extrait": "l'audition du secrétaire américain au Commerce, Howard Lutnick, prévue jeudi 17 décembre",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, sortie de route de Stellantis... Le Journal de la bourse du lundi 14 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "IS taux réduit 15 % (art. 219, I-b)",
+  "valeur": "15",
+  "extrait": "Les dispositions du b du I de l' article 219 du code général des impôts prévoient que les petites et moyennes entreprises assujetties à l'impôt sur les sociétés bénéficient de plein droit d'un taux réduit d'impôt sur les sociétés de 15 % sur la fraction des bénéfices n'excédant pas 42 500 €.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20 IS - Liquidation et taux - Taux réduit applicable au bénéfice des petites et moyennes entreprises",
+  "url": "https://bofip.impots.gouv.fr/bofip/2063-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS plafond",
+  "valeur": "42 500",
+  "extrait": "bénéficient de plein droit d'un taux réduit d'impôt sur les sociétés de 15 % sur la fraction des bénéfices n'excédant pas 42 500 €. La limite de 42 500 € s'applique au titre des exercices clos à compter du 31 décembre 2022.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/2063-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS conditions capital et CA",
+  "valeur": "10 000 000",
+  "extrait": "Ce régime est réservé aux entreprises dont le capital, intégralement libéré, est détenu pour 75 % au moins, directement ou indirectement, par des personnes physiques et qui ont réalisé un chiffre d'affaires au titre de l'exercice d'application du taux réduit : [...] inférieur ou égal à 10 000 000 € pour les exercices ouverts à compter du 1 er janvier 2021.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/2063-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS condition 75 %",
+  "valeur": "75",
+  "extrait": "le capital, intégralement libéré, est détenu pour 75 % au moins, directement ou indirectement, par des personnes physiques",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/2063-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS état annexe",
+  "valeur": "état spécifique",
+  "extrait": "Les sociétés doivent annexer à leur déclaration de résultat un état spécifique de répartition de leur capital social.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/2063-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS prorata temporis",
+  "valeur": "12",
+  "extrait": "la limite de 42 500 € fait, le cas échéant, l'objet d'un ajustement prorata temporis lorsque la durée de l'exercice n'est pas de douze mois. En pratique, le montant maximal [...] est obtenu en affectant le montant de 42 500 € d'un coefficient égal au rapport existant entre le nombre de mois compris dans cet exercice et 12.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20-20 IS - Liquidation et taux - Taux réduit applicable au bénéfice des PME - Modalités d'application",
+  "url": "https://bofip.impots.gouv.fr/bofip/2065-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS période douze mois",
+  "valeur": "42 500",
+  "extrait": "le b du I de l'article 219 du CGI fixe le taux de l'impôt sur les sociétés applicable aux redevables éligibles, dans la limite de 42 500 € de bénéfice par période de douze mois, à 15 %.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/2065-PGP.html",
+  "date": "2023-06-21"
+ },
+ {
+  "affirmation": "IS taux normal 25 %",
+  "valeur": "25",
+  "extrait": "Le taux de l'impôt sur les sociétés est de 25 % à compter des exercices ouverts à compter du 1 er janvier 2022",
+  "media": "impots.gouv.fr",
+  "titre": "Impôt sur les sociétés",
+  "url": "https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "IS CA > 10 M€ tout à 25 %",
+  "valeur": "10 M€",
+  "extrait": "Bénéfices compris Chiffre d'affaires < ou égal à 10 M€ Chiffre d'affaires > à 10 M€ Entre 0 € et 42 500 € (1) 15 % 25 % Au delà de 42 500 € 25 % 25 %",
+  "media": "impots.gouv.fr",
+  "titre": "Impôt sur les sociétés",
+  "url": "https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple bénéfice",
+  "valeur": "120 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple 15 %",
+  "valeur": "6 375",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple reste",
+  "valeur": "77 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple 25 %",
+  "valeur": "19 375",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple total",
+  "valeur": "25 750",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple plein 25 %",
+  "valeur": "30 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple économie",
+  "valeur": "4 250",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple taux effectif",
+  "valeur": "21,46",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Exemple CA",
+  "valeur": "3",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question exercice",
+  "valeur": "18",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question bénéfice",
+  "valeur": "90 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question plafond prorata",
+  "valeur": "63 750",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question 15 %",
+  "valeur": "9 562,50",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question reste",
+  "valeur": "26 250",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question 25 %",
+  "valeur": "6 562,50",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question total",
+  "valeur": "16 125",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Question sans prorata",
+  "valeur": "18 250",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "BoE jeudi",
+  "valeur": "Thursday",
+  "extrait": "The Bank of England's decision on Thursday is harder to call.",
+  "media": "Investing.com",
+  "titre": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
+  "url": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Trêve prolongation Trump",
+  "valeur": "extend",
+  "extrait": "Trump said late last week that an extension was likely: \"We'll extend it, yeah.\" China has not echoed this optimism",
+  "media": "Yahoo Finance",
+  "titre": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+  "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Fed borne haute (4-1/4 = 4,25)",
+  "valeur": "4,25",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Bitcoin Fed",
+  "valeur": "Federal Reserve",
+  "extrait": "investors priced in further Federal Reserve interest rate tightening next year",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+  "date": "2026-12-14"
+ }
+]
