@@ -1,0 +1,1163 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 124,02",
+  "extrait": "CAC 40 ; 8 124,02 pts ; -1,12 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "-1,12",
+  "extrait": "CAC 40 ; 8 124,02 pts ; -1,12 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "6 893,46",
+  "extrait": "S&P 500 ; 6 893,46 pts ; -1,30 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-1,30",
+  "extrait": "S&P 500 ; 6 893,46 pts ; -1,30 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "23 106,43",
+  "extrait": "Nasdaq Composite ; 23 106,43 pts ; -0,87 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-0,87",
+  "extrait": "Nasdaq Composite ; 23 106,43 pts ; -0,87 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 008,30",
+  "extrait": "Euro Stoxx 50 ; 6 008,30 pts ; -1,10 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "-1,10",
+  "extrait": "Euro Stoxx 50 ; 6 008,30 pts ; -1,10 % sur la séance ; clôture du 15/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 737,60",
+  "extrait": "Or (contrat févr. 2027) ; 3 737,60 $/once ; +1,31 % sur la séance ; cours du 15/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "+1,31",
+  "extrait": "Or (contrat févr. 2027) ; 3 737,60 $/once ; +1,31 % sur la séance ; cours du 15/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "83,17",
+  "extrait": "Brent (contrat févr. 2027) ; 83,17 $/baril ; -1,85 % sur la séance ; cours du 15/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "-1,85",
+  "extrait": "Brent (contrat févr. 2027) ; 83,17 $/baril ; -1,85 % sur la séance ; cours du 15/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "44 235,06",
+  "extrait": "Bitcoin ; 44 235,06 $ ; -3,21 % sur la séance ; clôture du 15/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-3,21",
+  "extrait": "Bitcoin ; 44 235,06 $ ; -3,21 % sur la séance ; clôture du 15/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "EUR/USD référence BCE",
+  "valeur": "1,0733",
+  "extrait": "15 Dec 2026 1.0733",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar des États-Unis (USD)",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,20",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0733 ; -0,20 % sur la séance ; taux du 15/12/2026",
+  "media": "BCE via routine/marches.py",
+  "titre": "Taux de change de référence",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 15/12",
+  "valeur": "4.416",
+  "extrait": "Dec 15, 2026 4.416 +0.13% ; Dec 14, 2026 4.410",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "OAT 10 ans arrondi",
+  "valeur": "4,42",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 4,416",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "OAT variation pb (4,416 - 4,410)",
+  "valeur": "+0,6",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,416 - 4,410 = 0,006 point = 0,6 pb",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture 15/12",
+  "valeur": "3.1087",
+  "extrait": "Dec 15, 2026 3.1087 +0.23% ; Dec 14, 2026 3.1017",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bund 10 ans arrondi",
+  "valeur": "3,11",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 3,1087",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bund variation pb (3,1087 - 3,1017)",
+  "valeur": "+0,7",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,1087 - 3,1017 = 0,007 point = 0,7 pb",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Spread OAT-Bund pb",
+  "valeur": "131",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(4,416 - 3,1087) x 100 = 130,73 pb",
+  "url": "calcul",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "OAT 2e source (Idéal Investisseur, 15/12)",
+  "valeur": "4.40",
+  "extrait": "Dec 15, 2026 ; 10Y OAT 4.40% ; 10Y Bund 3.10% ; spread 129.6 bps",
+  "media": "Idéal Investisseur",
+  "titre": "OAT / Bund spread",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "CAC 40 clôture concordante",
+  "valeur": "8 124,02",
+  "extrait": "Le CAC 40 a fini sur un recul de 1,12% à 8 124,02 points",
+  "media": "BFM Bourse",
+  "titre": "Plombé par le recul des valeurs du luxe et de Totalenergies, le CAC 40 termine en repli de 1,1%",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nexity a chuté de 7,5 % mardi",
+  "valeur": "7,5",
+  "extrait": "Nexity a chuté de 7,5% après avoir annoncé une nouvelle procédure de sauvegarde de l'emploi",
+  "media": "BFM Bourse",
+  "titre": "Plombé par le recul des valeurs du luxe et de Totalenergies, le CAC 40 termine en repli de 1,1%",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nexity 475 postes, 27 % des effectifs promotion et aménagement",
+  "valeur": "475",
+  "extrait": "Celui-ci prévoit la suppression de 475 postes, soit 27% des effectifs des activités de promotion et d'aménagement.",
+  "media": "BFM Bourse",
+  "titre": "Face à la « plus grave crise depuis la fin de la Seconde Guerre mondiale », le promoteur immobilier Nexity joue sa survie sans garantie d'éviter une recapitalisation",
+  "url": "https://www.tradingsat.com/nexity-FR0010112524/actualites/nexity-face-a-la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-le-promoteur-immobilier-nexity-joue-sa-survie-sans-garantie-d-eviter-une-recapitalisation-1175636.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nexity 27 %",
+  "valeur": "27",
+  "extrait": "soit 27% des effectifs des activités de promotion et d'aménagement",
+  "media": "BFM Bourse",
+  "titre": "Face à la « plus grave crise... »",
+  "url": "https://www.tradingsat.com/nexity-FR0010112524/actualites/nexity-face-a-la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-le-promoteur-immobilier-nexity-joue-sa-survie-sans-garantie-d-eviter-une-recapitalisation-1175636.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Bédague : crise plus grave depuis la fin de la Seconde Guerre mondiale ; taux vont continuer à monter",
+  "valeur": "plus grave",
+  "extrait": "plus grave depuis la fin de la Seconde Guerre mondiale ; les « taux d'intérêt vont continuer à monter »",
+  "media": "BFM Bourse",
+  "titre": "Face à la « plus grave crise... »",
+  "url": "https://www.tradingsat.com/nexity-FR0010112524/actualites/nexity-face-a-la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-le-promoteur-immobilier-nexity-joue-sa-survie-sans-garantie-d-eviter-une-recapitalisation-1175636.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nexity 60 M€ d'économies en année pleine à partir de 2028",
+  "valeur": "60",
+  "extrait": "Cette mesure permettrait jusqu'à 60 millions d'euros d'économies de coûts fixes en année pleine à partir de 2028.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Nexity va supprimer 475 postes avec la crise du secteur immobilier",
+  "url": "https://www.boursorama.com/bourse/actualites/nexity-va-supprimer-475-postes-avec-la-crise-du-secteur-immobilier-12d56e5b6fa840278cbb85c1bfa1d775",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nexity consultation à partir du 5 janvier 2027",
+  "valeur": "2027",
+  "extrait": "la procédure d'information-consultation commencera le 5 janvier 2027",
+  "media": "Reuters (Boursorama)",
+  "titre": "Nexity va supprimer 475 postes avec la crise du secteur immobilier",
+  "url": "https://www.boursorama.com/bourse/actualites/nexity-va-supprimer-475-postes-avec-la-crise-du-secteur-immobilier-12d56e5b6fa840278cbb85c1bfa1d775",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Nexity date 5 janvier",
+  "valeur": "5",
+  "extrait": "commencera le 5 janvier 2027",
+  "media": "Reuters (Boursorama)",
+  "titre": "Nexity va supprimer 475 postes avec la crise du secteur immobilier",
+  "url": "https://www.boursorama.com/bourse/actualites/nexity-va-supprimer-475-postes-avec-la-crise-du-secteur-immobilier-12d56e5b6fa840278cbb85c1bfa1d775",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Williams : nouveau resserrement probablement approprié l'an prochain",
+  "valeur": "likely",
+  "extrait": "some further tightening of the stance of policy will likely be appropriate next year",
+  "media": "CNBC",
+  "titre": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Williams : inflation beaucoup trop élevée ; IA moteur persistant",
+  "valeur": "much too high",
+  "extrait": "Simply put, inflation is much too high, ; pricing pressures resulting from the AI boom have now clearly become a persistent driver of inflation",
+  "media": "CNBC",
+  "titre": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Fed funds 4 % à 4,25 %",
+  "valeur": "4.25",
+  "extrait": "4% to 4.25%, the target for the key overnight borrowing rate",
+  "media": "CNBC",
+  "titre": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "FedWatch : forte probabilité de hausse les 26-27 janvier",
+  "valeur": "26-27",
+  "extrait": "markets are pricing in a high probability of another quarter-point hike at the Jan. 26-27 meeting (CME FedWatch Tool)",
+  "media": "CNBC",
+  "titre": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "BCE : marché a intégré hausse à 2,75 % jeudi",
+  "valeur": "2,75",
+  "extrait": "Le marché a déjà intégré une hausse de 0,25 point du taux de dépôt, jeudi, à 2,75%",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses, la BCE concentre les regards",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Courte majorité d'économistes : nouvelle hausse en mars",
+  "valeur": "mars",
+  "extrait": "Une courte majorité d'économistes anticipe une nouvelle hausse en mars",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses, la BCE concentre les regards",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "ZEW décembre 24, contre 35,6 et 30,8 attendu",
+  "valeur": "24",
+  "extrait": "ZEW (Allemagne) : 24 en décembre, contre 35,6 en novembre et 30,8 attendu",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses, la BCE concentre les regards",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "ZEW novembre",
+  "valeur": "35,6",
+  "extrait": "24 en décembre, contre 35,6 en novembre et 30,8 attendu",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "ZEW consensus",
+  "valeur": "30,8",
+  "extrait": "contre 35,6 en novembre et 30,8 attendu",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE 2,50 % depuis le 16 septembre (pour rappel)",
+  "valeur": "2.50",
+  "extrait": "2026, 16 Sep. ; Deposit facility 2.50 ; MRO 2.65 ; Marginal lending 2.90",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "BCE taux de dépôt date 16 septembre",
+  "valeur": "16",
+  "extrait": "2026, 16 Sep. ; 2.50",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "PPI demande finale novembre -0,1 %",
+  "valeur": "0.1",
+  "extrait": "The Producer Price Index for final demand fell 0.1 percent in November, seasonally adjusted",
+  "media": "BLS",
+  "titre": "Producer Price Index News Release summary - 2026 M11 Results",
+  "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "PPI hors alimentation et énergie +0,4 %, deux fois l'attendu",
+  "valeur": "0.4",
+  "extrait": "Core producer prices, excluding food and energy, increased 0.4%, twice the rate economists had anticipated.",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Dow Jones -1,62 %, efface ses gains de 2026",
+  "valeur": "1.62",
+  "extrait": "The Dow fell 786.04 points, or 1.62% ; erasing gains for 2026",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia -3,56 % à 119,22 $, plus bas depuis mai 2025",
+  "valeur": "3.56",
+  "extrait": "Nvidia shares fell 3.56% to $119.22, their lowest level since May 2025.",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia cours",
+  "valeur": "119.22",
+  "extrait": "Nvidia shares fell 3.56% to $119.22, their lowest level since May 2025.",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia plus bas depuis mai 2025",
+  "valeur": "2025",
+  "extrait": "their lowest level since May 2025",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia -50 %, 2,9 billions de dollars depuis début octobre",
+  "valeur": "2.9",
+  "extrait": "The chipmaker has lost approximately $2.9 trillion in market value since its shares peaked in early October, falling 50%",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia -50 %",
+  "valeur": "50",
+  "extrait": "falling 50%",
+  "media": "UPI (Yahoo Finance)",
+  "titre": "Dow plunges nearly 800 points, erasing gains for 2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "10 ans américain +1 pb à 4,84 %",
+  "valeur": "4.84",
+  "extrait": "the 10-Year Treasury yield rose 1 basis point to 4.84%",
+  "media": "The Motley Fool (Yahoo Finance)",
+  "titre": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "10 ans américain +1 pb",
+  "valeur": "1",
+  "extrait": "the 10-Year Treasury yield rose 1 basis point to 4.84%",
+  "media": "The Motley Fool (Yahoo Finance)",
+  "titre": "Stock Market Today, Dec. 15",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Brent plus bas de quatre mois, craintes sur croissance et demande",
+  "valeur": "four-month",
+  "extrait": "Oil prices fall to four-month low ; worries about economic growth and lower energy demand offset threats to shipping in the Middle East",
+  "media": "Reuters (Investing.com)",
+  "titre": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Or : +1 % la veille, repli du pétrole apaise l'inflation ; dollar près d'un plus haut de 21 mois",
+  "valeur": "21",
+  "extrait": "The yellow metal climbed more than 1% in the previous session as lower oil prices alleviated some inflation concerns. The dollar remained near a 21-month high",
+  "media": "Investing.com",
+  "titre": "Gold prices slip as dollar strengthens on Fed hike expectations",
+  "url": "https://ng.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-2862919",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Bitcoin : dollar fort et anticipations de hausse des taux",
+  "valeur": "106",
+  "extrait": "the index rose to above 106 for the first time since March 2025",
+  "media": "CoinDesk",
+  "titre": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+  "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Luxe et TotalEnergies en repli (LVMH -2,7 %, TotalEnergies -2,75 %)",
+  "valeur": "2.75",
+  "extrait": "LVMH fell 2.7%, Kering 2.4% and Hermès 2.1% ; TotalEnergies fell 2.75% as oil prices declined",
+  "media": "BFM Bourse",
+  "titre": "Plombé par le recul des valeurs du luxe et de Totalenergies, le CAC 40 termine en repli de 1,1%",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Semi-conducteurs sous pression en Europe",
+  "valeur": "-1,54",
+  "extrait": "STMicroelectronics : -1,54% ; ASM International : -2,33%",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Le CAC 40 aligne quatre baisses, la BCE concentre les regards",
+  "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Motions déposées : Chatelain, Panot, Peu et 115 députés ; Vallaud et 60 députés ; discussion mercredi 16 décembre à partir de 9h",
+  "valeur": "115",
+  "extrait": "Cyrielle Chatelain, Mathilde Panot, Stéphane Peu et 115 députés ; Boris Vallaud et 60 députés ; mercredi 16 décembre, à partir de 9h",
+  "media": "Assemblée nationale",
+  "titre": "Dépôt de 2 motions de censure après engagement de la responsabilité du Gouvernement (49 al.3) sur la seconde partie et l'ensemble du projet de loi de finances pour 2027 (nouvelle lecture)",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Motion Vallaud et 60 députés",
+  "valeur": "60",
+  "extrait": "Boris Vallaud et 60 députés",
+  "media": "Assemblée nationale",
+  "titre": "Dépôt de 2 motions de censure",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Discussion à partir de 9h",
+  "valeur": "9",
+  "extrait": "mercredi 16 décembre, à partir de 9h",
+  "media": "Assemblée nationale",
+  "titre": "Dépôt de 2 motions de censure",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Budget 2027 / projet de loi de finances pour 2027",
+  "valeur": "2027",
+  "extrait": "projet de loi de finances pour 2027 (nouvelle lecture)",
+  "media": "Assemblée nationale",
+  "titre": "Dépôt de 2 motions de censure",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "49.3",
+  "valeur": "49.3",
+  "extrait": "engagement de la responsabilité du Gouvernement (49 al.3) ; Lecornu dégaine un 49.3",
+  "media": "Assemblée nationale",
+  "titre": "Dépôt de 2 motions de censure",
+  "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Lundi, sans le soutien du RN, quatre motions rejetées",
+  "valeur": "quatre",
+  "extrait": "sans le soutien du RN, les députés ont largement rejeté quatre motions de censure en cinq heures",
+  "media": "AFP (MoneyVox)",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Adoption définitive visée le 18 décembre",
+  "valeur": "18",
+  "extrait": "une adoption définitive des budgets le 18 décembre",
+  "media": "AFP (MoneyVox)",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Effort 7 Md€ entreprises",
+  "valeur": "7",
+  "extrait": "7 milliards d'euros sur les entreprises",
+  "media": "AFP (MoneyVox)",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Effort 5,4 Md€ retraités",
+  "valeur": "5,4",
+  "extrait": "5,4 milliards d'euros sur les retraités",
+  "media": "AFP (MoneyVox)",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Réindexation des pensions sur l'inflation",
+  "valeur": "réindexation",
+  "extrait": "la réindexation des pensions de retraite sur l'inflation",
+  "media": "AFP (MoneyVox)",
+  "titre": "Budgets : les motions de censure s'enchaînent sans succès",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Sénat : taux global de 20 % après deux ans, cessions à compter du 1er janvier 2028, abrogation de 1609 nonies G (pour rappel)",
+  "valeur": "20",
+  "extrait": "diminuer le taux proportionnel de 36,2 % à 20 % ; L'article 1609 nonies G est abrogé. ; Le présent article s'applique aux cessions intervenant à compter du 1er janvier 2028.",
+  "media": "Sénat",
+  "titre": "Amendement n° I-294 rect. au projet de loi de finances pour 2027",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-294.html",
+  "date": "2026-11-21"
+ },
+ {
+  "affirmation": "Sénat : 2028",
+  "valeur": "2028",
+  "extrait": "Le présent article s'applique aux cessions intervenant à compter du 1er janvier 2028.",
+  "media": "Sénat",
+  "titre": "Amendement n° I-294 rect.",
+  "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-294.html",
+  "date": "2026-11-21"
+ },
+ {
+  "affirmation": "Gouvernement a supprimé l'article (pour rappel)",
+  "valeur": "supprimé",
+  "extrait": "le gouvernement a supprimé l'article correspondant dans le projet de loi de finances",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : finalement, pas de nouvelles règles pour l'imposition des plus-values immobilières",
+  "url": "https://www.moneyvox.fr/impot/actualites/111405/budget-2027-finalement-pas-de-nouvelles-regles-pour-imposition-des-plus-values-immobilieres",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Meilleurtaux : bon taux 4,07 % sur 25 ans",
+  "valeur": "4,07",
+  "extrait": "Le baromètre Meilleurtaux affiche un bon taux de 3,85% sur 15 ans, 3,95% sur 20 ans et 4,07% sur 25 ans.",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Meilleurtaux : 25 ans",
+  "valeur": "25",
+  "extrait": "4,07% sur 25 ans",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux poursuivent leur hausse",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html",
+  "date": "2026-12-02"
+ },
+ {
+  "affirmation": "Iran : cinq pétroliers en feu lundi, mines, médias d'État",
+  "valeur": "five",
+  "extrait": "Iran's navy said five tankers caught fire in the Strait of Hormuz on Monday",
+  "media": "CNBC",
+  "titre": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+  "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Iran : ordre de frapper les navires américains trop proches",
+  "valeur": "strike",
+  "extrait": "Tehran has told its armed forces to strike US ships if they come closer than a certain distance",
+  "media": "CNBC",
+  "titre": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+  "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Dîner Trump-Xi : environ deux heures et demie, selon la Maison-Blanche ; pas d'accord formel",
+  "valeur": "two and a half",
+  "extrait": "Their dinner and discussions Tuesday night lasted about two and a half hours, according to the White House. ; no formal agreements",
+  "media": "AP (Yahoo)",
+  "titre": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+  "url": "https://www.yahoo.com/news/politics/articles/trump-gives-xi-vip-treatment-211914989.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "CCTV : puces, Japon, Corée du Nord, Taïwan",
+  "valeur": "chips",
+  "extrait": "According to CCTV, the two leaders discussed chips, Japan, North Korea, and Taiwan",
+  "media": "AP (Yahoo)",
+  "titre": "Trump gives Xi the VIP treatment at G20",
+  "url": "https://www.yahoo.com/news/politics/articles/trump-gives-xi-vip-treatment-211914989.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Trêve commerciale expire le 10 janvier ; Greer préfère une prolongation courte",
+  "valeur": "10",
+  "extrait": "before it expires on January 10 ; shorter rather than longer is often the way we think about it",
+  "media": "Reuters (Investing.com)",
+  "titre": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+  "url": "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia suspend livraisons Chine : quatre produits dont L20 ; deux sources ; pas de commentaire",
+  "valeur": "four",
+  "extrait": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D ; two people familiar with the matter ; Nvidia did not respond immediately to a request for comment",
+  "media": "CNBC (Reuters)",
+  "titre": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+  "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Nvidia L20",
+  "valeur": "L20",
+  "extrait": "including the L20",
+  "media": "CNBC (Reuters)",
+  "titre": "Nvidia halts China shipments",
+  "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda PMI flash France 9h15",
+  "valeur": "9h15",
+  "extrait": "09h15 : Indice PMI composite flash (France)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda PMI flash Allemagne 9h30",
+  "valeur": "9h30",
+  "extrait": "09h30 : Indice PMI composite flash (Allemagne)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda PMI flash zone euro 10h",
+  "valeur": "10h00",
+  "extrait": "10h00 : Indice PMI composite flash (Zone Euro)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda ventes au détail US 14h30",
+  "valeur": "14h30",
+  "extrait": "14h30 : Ventes au détail (mensuel) (États-Unis)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda production industrielle US 15h15",
+  "valeur": "15h15",
+  "extrait": "15h15 : Production industrielle (mensuel) (États-Unis)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda PMI flash US 15h45",
+  "valeur": "15h45",
+  "extrait": "15h45 : Indice PMI composite flash (États-Unis)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Agenda stocks de brut EIA 16h30",
+  "valeur": "16h30",
+  "extrait": "16h30 : Changement des stocks de pétrole brut EIA (États-Unis)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : le 16 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-le-16-decembre-2026-19df44768241ff12a4164d5880ecd4bb",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Ventes au détail novembre attendues stables ; Bowman à New York",
+  "valeur": "stable",
+  "extrait": "les ventes au détail de novembre, attendues stables après +0,2% en octobre ; Michelle Bowman, vice-présidente de la Fed chargée de la supervision, intervient au Yale CEO Summit à New York",
+  "media": "Reuters (Boursorama)",
+  "titre": "À suivre - mercredi 16 décembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-suivre-mercredi-16-decembre-5f5af2600915be7f110ee238be262771",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Taxe due si plus-value imposable > 50 000 €",
+  "valeur": "50 000",
+  "extrait": "La taxe est due par le cédant dès lors que le montant de la plus-value imposable réalisée est supérieur à 50 000 €.",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Seuil après abattement pour durée de détention",
+  "valeur": "50 000",
+  "extrait": "Le seuil de 50 000 € s'apprécie après prise en compte de l'abattement pour durée de détention",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Taux dès le premier euro",
+  "valeur": "premier euro",
+  "extrait": "dès le premier euro de plus-value imposable réalisée par le cédant",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 2 % de 60 001 à 100 000",
+  "valeur": "60 001",
+  "extrait": "De 60 001 à 100 000 € ; 2 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 100 000",
+  "valeur": "100 000",
+  "extrait": "De 60 001 à 100 000 € ; 2 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 3 % de 110 001 à 150 000",
+  "valeur": "110 001",
+  "extrait": "De 110 001 à 150 000 € ; 3 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 150 000",
+  "valeur": "150 000",
+  "extrait": "De 110 001 à 150 000 € ; 3 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 4 % de 160 001 à 200 000",
+  "valeur": "160 001",
+  "extrait": "De 160 001 à 200 000 € ; 4 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 200 000",
+  "valeur": "200 000",
+  "extrait": "De 160 001 à 200 000 € ; 4 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 5 % de 210 001 à 250 000",
+  "valeur": "210 001",
+  "extrait": "De 210 001 à 250 000 € ; 5 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 250 000",
+  "valeur": "250 000",
+  "extrait": "De 210 001 à 250 000 € ; 5 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Barème 6 % au-delà de 260 000",
+  "valeur": "260 000",
+  "extrait": "Supérieur à 260 000 € ; 6 % PV",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Décote tranche 100 001-110 000 : 3 % PV - (110 000 - PV) x 1/10",
+  "valeur": "110 000",
+  "extrait": "De 100 001 à 110 000 € ; 3 % PV - (110 000 - PV) x 1/10",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Décote tranche 50 001-60 000 : 2 % PV - (60 000 - PV) x 1/20",
+  "valeur": "60 000",
+  "extrait": "De 50 001 à 60 000 € ; 2 % PV - (60 000 - PV) x 1/20",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Tranche 50 001",
+  "valeur": "50 001",
+  "extrait": "De 50 001 à 60 000 € ; 2 % PV - (60 000 - PV) x 1/20",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Concubins et indivisaires : seuil sur la quote-part",
+  "valeur": "quote-part",
+  "extrait": "Les concubins, tout comme les indivisaires, constituent chacun un cédant unique ; l'appréciation du seuil de 50 000 € s'effectue individuellement au niveau de la quote-part de plus-value",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Époux co-cédants, seuil apprécié comme en indivision (tolérance)",
+  "valeur": "co-cédants",
+  "extrait": "les époux sont considérés comme des co-cédants. Toutefois, il est admis d'apprécier le seuil de 50 000 € comme en matière d'indivision",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Champ : particuliers patrimoine privé, sociétés art. 8 à 8 ter, non-résidents 244 bis A",
+  "valeur": "8 ter",
+  "extrait": "réalisées par les particuliers dans le cadre de la gestion de leur patrimoine privé ; sociétés ou groupements qui relèvent des articles 8 à 8 ter du CGI ; contribuables non domiciliés fiscalement en France soumis au prélèvement de l'article 244 bis A",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8494-PGP.html/identifiant=BOI-RFPI-TPVIE-10-20180509",
+  "date": "2018-05-09"
+ },
+ {
+  "affirmation": "Champ : articles 8",
+  "valeur": "8",
+  "extrait": "sociétés ou groupements qui relèvent des articles 8 à 8 ter du CGI",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8494-PGP.html/identifiant=BOI-RFPI-TPVIE-10-20180509",
+  "date": "2018-05-09"
+ },
+ {
+  "affirmation": "Exclusion terrains à bâtir ; exonérations dont résidence principale",
+  "valeur": "terrains à bâtir",
+  "extrait": "La taxe ne s'applique pas aux plus-values réalisées lors de la cession de terrains à bâtir ; exonérations, telles que la cession de la résidence principale (§ IV-A-1)",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8494-PGP.html/identifiant=BOI-RFPI-TPVIE-10-20180509",
+  "date": "2018-05-09"
+ },
+ {
+  "affirmation": "Abattement IR 6 % par année au-delà de la cinquième jusqu'à la vingt-et-unième",
+  "valeur": "6",
+  "extrait": "6 % pour chaque année de détention au-delà de la cinquième et jusqu'à la vingt-et-unième ;",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Abattement IR 4 % la vingt-deuxième",
+  "valeur": "4",
+  "extrait": "4 % au terme de la vingt-deuxième année de détention.",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "1609 nonies G (référence)",
+  "valeur": "1609",
+  "extrait": "Article 1609 nonies G - taxe sur les plus-values immobilières élevées ; L'article 1609 nonies G est abrogé (amendement Sénat)",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant=BOI-RFPI-TPVIE-20-20230718",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Exemple : plus-value brute hypothèse",
+  "valeur": "180 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "hypothèse de l'exemple",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple : 10 ans de détention, 5 années x 6 % = 30 %",
+  "valeur": "30",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "5 x 6 % = 30 %",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple : abattement 54 000",
+  "valeur": "54 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "180 000 x 30 % = 54 000",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple : plus-value nette 126 000",
+  "valeur": "126 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "180 000 - 54 000 = 126 000",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple : taxe 3 780",
+  "valeur": "3 780",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 % x 126 000 = 3 780",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple lissage : PV nette 105 000",
+  "valeur": "105 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "hypothèse",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple lissage : 3 150",
+  "valeur": "3 150",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 % x 105 000 = 3 150",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple lissage : décote 500",
+  "valeur": "500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(110 000 - 105 000) x 1/10 = 500",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Exemple lissage : taxe 2 650",
+  "valeur": "2 650",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 150 - 500 = 2 650",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : quote-part 55 000",
+  "valeur": "55 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "110 000 / 2 = 55 000",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : 1 100",
+  "valeur": "1 100",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "2 % x 55 000 = 1 100",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : décote 250",
+  "valeur": "250",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "(60 000 - 55 000) x 1/20 = 250",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : 850 par époux",
+  "valeur": "850",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 100 - 250 = 850",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : 1 700 couple",
+  "valeur": "1 700",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "850 x 2 = 1 700",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : cédant seul 3 300",
+  "valeur": "3 300",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3 % x 110 000 = 3 300",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Réponse : diviseur 2 et 1/20",
+  "valeur": "2",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "110 000 / 2 ; x 1/20",
+  "url": "calcul",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Brent variation selon Reuters -1,9 %",
+  "valeur": "1.9",
+  "extrait": "Brent futures fell $1.61, or 1.9%, to settle at $83.17 a barrel",
+  "media": "Reuters (Investing.com)",
+  "titre": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Non-résidents art. 244 bis A",
+  "valeur": "244",
+  "extrait": "contribuables non domiciliés fiscalement en France soumis au prélèvement de l'article 244 bis A",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-TPVIE-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8494-PGP.html/identifiant=BOI-RFPI-TPVIE-10-20180509",
+  "date": "2018-05-09"
+ }
+]
