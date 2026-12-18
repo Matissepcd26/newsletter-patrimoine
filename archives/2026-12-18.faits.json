@@ -1,0 +1,1028 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 074,45",
+  "extrait": "CAC 40 ; 8 074,45 pts ; +0,77 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "0,77",
+  "extrait": "À Paris, le CAC 40 a pris 0,77% à 8.074,45 points.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 196,60",
+  "extrait": "S&P 500 ; 7 196,60 pts ; +3,19 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "3,19",
+  "extrait": "S&P 500 ; 7 196,60 pts ; +3,19 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 420,18",
+  "extrait": "Nasdaq Composite ; 24 420,18 pts ; +4,14 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "4,14",
+  "extrait": "Nasdaq Composite ; 24 420,18 pts ; +4,14 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 051,28",
+  "extrait": "Euro Stoxx 50 ; 6 051,28 pts ; +1,72 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "1,72",
+  "extrait": "Euro Stoxx 50 ; 6 051,28 pts ; +1,72 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Tech Stoxx 600",
+  "valeur": "3,98",
+  "extrait": "Le compartiment technologique du Stoxx 600 s'est distingué (+3,98%)",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0711",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0711 ; +0,07 % sur la séance ; taux du 17/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "0,07",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0711 ; +0,07 % sur la séance ; taux du 17/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Euro après BCE et paris de hausse en mars",
+  "valeur": "mars",
+  "extrait": "L'euro gagne 0,4% à 1,0709 dollar après la décision de la BCE et les paris d'une nouvelle hausse en mars, tandis que le dollar perd 0,39% face à un panier de devises de référence.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Dollar recule",
+  "valeur": "0,39",
+  "extrait": "tandis que le dollar perd 0,39% face à un panier de devises de référence.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "OAT 10 ans",
+  "valeur": "4,5304",
+  "extrait": "En France, le rendement de l'OAT à dix ans a avancé de 8,1 points de base à 4,5304%.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "OAT arrondi",
+  "valeur": "4,53",
+  "extrait": "calcul : 4,5304 arrondi à deux décimales = 4,53",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT variation",
+  "valeur": "8,1",
+  "extrait": "le rendement de l'OAT à dix ans a avancé de 8,1 points de base",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Bund 10 ans",
+  "valeur": "3,1827",
+  "extrait": "le rendement du Bund allemand à dix ans a pris 8,2 points de base à 3,1827% après les annonces de la BCE",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,18",
+  "extrait": "calcul : 3,1827 arrondi à deux décimales = 3,18",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "8,2",
+  "extrait": "a pris 8,2 points de base à 3,1827%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "134,8",
+  "extrait": "As of Dec 17, 2026, the OAT / Bund spread stands at 134.8 basis points, up 3 bps from the previous session.",
+  "media": "Idéal Investisseur",
+  "titre": "OAT / Bund spread today: 134.8 bps as of Dec 17, 2026",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Spread calcul Reuters",
+  "valeur": "135",
+  "extrait": "calcul : 4,5304 - 3,1827 = 1,3477 point, soit 135 pb arrondi",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 732,50",
+  "extrait": "Or (contrat févr. 2027) ; 3 732,50 $/once ; +2,58 % sur la séance ; cours du 17/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "2,58",
+  "extrait": "Or (contrat févr. 2027) ; 3 732,50 $/once ; +2,58 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "89,65",
+  "extrait": "Brent (contrat févr. 2027) ; 89,65 $/baril ; +4,00 % sur la séance ; cours du 17/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "4,00",
+  "extrait": "Brent (contrat févr. 2027) ; 89,65 $/baril ; +4,00 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "44 771,14",
+  "extrait": "Bitcoin ; 44 771,14 $ ; +1,79 % sur la séance ; clôture du 17/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "1,79",
+  "extrait": "Bitcoin ; 44 771,14 $ ; +1,79 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Heures règlement",
+  "valeur": "13 h 30",
+  "extrait": "cours du 17/12/2026 à 13 h 30 heure de New York (règlement) ; Brent cours du 17/12/2026 à 14 h 30 heure de New York",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Heure Brent",
+  "valeur": "14 h 30",
+  "extrait": "cours du 17/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Bitcoin heure",
+  "valeur": "24 h",
+  "extrait": "clôture du 17/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "S&P deuxième meilleure séance de l'année, à moins de 8 % du record",
+  "valeur": "8%",
+  "extrait": "The S&P 500 jumped 3.2% Thursday for its second-best day of the year, and the index at the center of many 401(k) accounts pulled back within 8% of its all-time high.",
+  "media": "AP (Yahoo Finance)",
+  "titre": "How major US stock indexes fared Thursday 12/17/2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Nvidia moteur du S&P",
+  "valeur": "Nvidia",
+  "extrait": "Nvidia was the strongest force lifting the S&P 500, while Micron Technology jumped ahead of its latest profit report.",
+  "media": "AP (Yahoo Finance)",
+  "titre": "How major US stock indexes fared Thursday 12/17/2026",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "CAC fin de série baissière, tech et semi-conducteurs",
+  "valeur": "semi-conducteurs",
+  "extrait": "L'appétit pour le risque a été soutenu par un regain d'intérêt pour la tech et les semi-conducteurs lui-même alimenté notamment par les annonces d'Anthropic.",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Anthropic 17 milliards",
+  "valeur": "17 milliards",
+  "extrait": "Les discussions engagées par la jeune pousse d'IA \"pour lever quelque 17 milliards de dollars afin d'acquérir des puces Nvidia, ainsi que le rapprochement sino-américain dans le domaine des semi-conducteurs, contribuent à rassurer les investisseurs\", note John Plassard, de Cité Gestion.",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Samsung 133 milliards",
+  "valeur": "133 milliards",
+  "extrait": "Samsung a de son côté annoncé qu'il investirait jusqu'à 133 milliards de dollars dans ses capacités de production de puces aux États-Unis.",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Aubay OPA CGI 80 euros",
+  "valeur": "80 euros",
+  "extrait": "ayant formulé une offre publique d'achat à 80 euros par action. ; AUBAY : Après Umanis en 2022, le canadien CGI lance une offre amicale sur Aubay",
+  "media": "BFM Bourse",
+  "titre": "Cac 40 : Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
+  "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Lutnick Nvidia contrebande Chine",
+  "valeur": "Lutnick",
+  "extrait": "Les sénateurs américains continuaient d'interroger jeudi le secrétaire au Commerce, Howard Lutnick, sur l'inaction présumée de son ministère face à la contrebande de puces d'IA de Nvidia vers la Chine, ce qui n'empêche pas le titre de grimper de 10%, dans la lignée de la reprise observée dans le reste du secteur.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE hausse de 25 pb",
+  "valeur": "25 basis points",
+  "extrait": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Taux BCE",
+  "valeur": "2.75%",
+  "extrait": "the interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will be increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Taux refi",
+  "valeur": "2.90%",
+  "extrait": "increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Taux prêt marginal",
+  "valeur": "3.15%",
+  "extrait": "increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Troisième hausse de l'année",
+  "valeur": "troisième hausse",
+  "extrait": "L'actualité du jour sur les marchés, à savoir la troisième hausse des taux de la BCE cette année, était largement attendue",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Choc énergétique depuis mars",
+  "valeur": "March",
+  "extrait": "The energy shock that started in March has proved more persistent over recent months.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Projections inflation",
+  "valeur": "3.1%",
+  "extrait": "The new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Projection inflation 2028",
+  "valeur": "2.3%",
+  "extrait": "headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Projection inflation 2029",
+  "valeur": "2.0%",
+  "extrait": "2.3% in 2028 and 2.0% in 2029",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Projections croissance",
+  "valeur": "1.1%",
+  "extrait": "Staff project the economy to grow by 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Croissance 2027-2029",
+  "valeur": "1.4%",
+  "extrait": "by 1.4% in 2027, 2028 and 2029 respectively",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Inflation novembre",
+  "valeur": "3.7",
+  "extrait": "Inflation declined to 3.7 per cent in November, from 4.0 per cent in October.",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Inflation octobre",
+  "valeur": "4.0",
+  "extrait": "from 4.0 per cent in October",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE pas d'engagement",
+  "valeur": "not pre-committing",
+  "extrait": "We are not pre-committing to a particular rate path.",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Quatrième hausse dès mars selon sources",
+  "valeur": "quatrième hausse",
+  "extrait": "Une majorité des responsables de la banque centrale estime qu'une quatrième hausse des coûts d'emprunt pourrait intervenir dès le mois de mars prochain si l'inflation évolue comme prévu, ont dit des sources à Reuters.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Veit PIMCO zone restrictive",
+  "valeur": "2,75",
+  "extrait": "\"La hausse de décembre à 2,75% fait sortir le taux directeur de la fourchette neutre que la BCE s'est elle-même fixée, pour le faire entrer dans une zone légèrement restrictive\", souligne Konstantin Veit, gestionnaire de portefeuille chez PIMCO",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BoE inchangée",
+  "valeur": "Banque d'Angleterre",
+  "extrait": "La surprise est plutôt venue de la Banque d'Angleterre (BoE), qui a déjoué les pronostics en laissant ses taux inchangés jeudi",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Inscriptions chômage US",
+  "valeur": "181.000",
+  "extrait": "les inscriptions au chômage ont décéléré de manière inattendue, s'établissant à 181.000 lors de la semaine au 12 décembre, a annoncé jeudi le département du Travail.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Philly Fed détérioré",
+  "valeur": "Philadelphie",
+  "extrait": "Les conditions d'activité dans la région de Philadelphie se sont détériorées en décembre, contre toute attente",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BoJ 1,5 % 7 contre 2",
+  "valeur": "1,5",
+  "extrait": "la banque centrale nippone a relevé son taux directeur de 25 points de base, le portant à 1,5%, par un vote de 7 voix contre 2.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "BoJ vote",
+  "valeur": "7 voix contre 2",
+  "extrait": "le portant à 1,5%, par un vote de 7 voix contre 2.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "BoJ 31 ans objectif 2 %",
+  "valeur": "31 ans",
+  "extrait": "La Banque du Japon (BoJ) a relevé vendredi ses taux d'intérêt à un niveau jamais atteint depuis 31 ans, une mesure largement attendue pour prévenir le risque que l'inflation dépasse son objectif de 2%.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Ueda conférence",
+  "valeur": "15h30",
+  "extrait": "Le gouverneur de la BoJ, Kazuo Ueda, devrait tenir une conférence de presse à 15h30 (06h30 GMT) pour expliquer la décision de la banque.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Ueda heure Paris",
+  "valeur": "7 h 30",
+  "extrait": "calcul : 06h30 GMT + 1 h (heure de Paris en hiver) = 7 h 30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Taux crédits immobiliers zone euro",
+  "valeur": "3.7",
+  "extrait": "Mortgage rates also rose, to 3.7 per cent in October, from 3.6 per cent in August and September, while mortgage lending growth remained at 3.0 per cent.",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Taux crédits immobiliers août-sept",
+  "valeur": "3.6",
+  "extrait": "from 3.6 per cent in August and September",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Lagarde France cotisations sociales",
+  "valeur": "France",
+  "extrait": "In France, for instance, under the new budget, there is a hike or an increase of social security contributions. Now, this is not just a natural sort of flow of prices getting into inflation, but it has an impact directly.",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE risques Moyen-Orient Ukraine énergie",
+  "valeur": "Middle East",
+  "extrait": "The Middle East conflict and Russia's unjustified war against Ukraine could disrupt energy supplies further, keeping energy prices higher and for longer than expected",
+  "media": "BCE",
+  "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+  "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "PLF 2027 49.3 lecture définitive",
+  "valeur": "49.3",
+  "extrait": "Engagement de responsabilité du Gouvernement (Art.49.3) sur le vote en lecture définitive du projet de loi de finances pour 2027 ; Mise en ligne : jeudi 17 décembre 2026 à 19h05",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "PLF mise en ligne 19 h 05",
+  "valeur": "19h05",
+  "extrait": "Mise en ligne : jeudi 17 décembre 2026 à 19h05",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Motion de censure déposée 16 décembre",
+  "valeur": "16 décembre",
+  "extrait": "Une motion de censure a été déposée, en application de l'article 49, alinéa 3 de la Constitution, le mercredi 16 décembre 2026",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Adoption définitive espérée le 18 décembre (pour rappel)",
+  "valeur": "18 décembre",
+  "extrait": "Si le gouvernement espère une adoption définitive des budgets le 18 décembre après un aller-retour au Sénat et d'ultimes 49.3 mercredi à l'Assemblée nationale",
+  "media": "Moneyvox",
+  "titre": "Budget 2027 : les motions de censure rejetées, Lecornu peaufine sa copie",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111701/budget-2027-les-motions-de-censure-rejetees-lecornu-peaufine-sa-copie",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Michigan attendu",
+  "valeur": "55,7",
+  "extrait": "l'université du Michigan doit publier les résultats de son enquête auprès des consommateurs; l'indice devrait afficher une valeur définitive de 55,7 pour décembre.",
+  "media": "Reuters (Boursorama)",
+  "titre": "À suivre au cours de la journée de vendredi 18 décembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-suivre-au-cours-de-la-journee-de-vendredi-18-decembre-6b1ff810b144bcf460b2050caf1f5b18",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Michigan heure",
+  "valeur": "16 h 00",
+  "extrait": "10 h 00 à New York = 16 h 00 à Paris (HEURES_NY de la routine)",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Balance courante US",
+  "valeur": "320 milliards",
+  "extrait": "qui devrait s'être creusé pour atteindre un déficit de 320 milliards de dollars",
+  "media": "Reuters (Boursorama)",
+  "titre": "À suivre au cours de la journée de vendredi 18 décembre",
+  "url": "https://www.boursorama.com/bourse/actualites/a-suivre-au-cours-de-la-journee-de-vendredi-18-decembre-6b1ff810b144bcf460b2050caf1f5b18",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "757 B : produits hors succession en principe",
+  "valeur": "ne font pas partie de la succession",
+  "extrait": "En principe, les sommes stipulées payables lors du décès de l'assuré à un bénéficiaire déterminé, autre que l'assuré lui-même ou à ses héritiers, ne font pas partie de la succession du souscripteur.",
+  "media": "impots.gouv.fr",
+  "titre": "Je suis bénéficiaire d'une assurance-vie, comment sont imposées les primes ?",
+  "url": "https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees",
+  "date": "2022-07-04"
+ },
+ {
+  "affirmation": "757 B : seuil 30 500 €",
+  "valeur": "30 500",
+  "extrait": "Droits de mutation par décès sur la fraction des primes qui excède 30 500 € (art. 757 B du CGI) calculés en fonction du lien de parenté.",
+  "media": "impots.gouv.fr",
+  "titre": "Je suis bénéficiaire d'une assurance-vie, comment sont imposées les primes ?",
+  "url": "https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees",
+  "date": "2022-07-04"
+ },
+ {
+  "affirmation": "757 B : primes après 70 ans, contrats depuis le 20 novembre 1991",
+  "valeur": "20 novembre 1991",
+  "extrait": "toutes les primes versées (sans déduction des frais de gestion) après le soixante-dixième anniversaire de l'assuré entrent dans le champ d'application des droits de mutation par décès dès lors que le contrat a été souscrit à compter du 20 novembre 1991.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : âge de l'assuré",
+  "valeur": "âge de l'assuré",
+  "extrait": "il convient de retenir l'âge de l'assuré sur la tête duquel le contrat en cause est souscrit et non l'âge du souscripteur qui peut être une personne différente de l'assuré.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : produits exonérés",
+  "valeur": "produits attachés au contrat",
+  "extrait": "aux produits attachés au contrat (intérêts, attributions ou participations aux bénéfices, etc.) y compris ceux afférents aux primes versées après le soixante-dixième anniversaire de l'assuré.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : abattement global",
+  "valeur": "global",
+  "extrait": "au-delà duquel les sommes, rentes ou valeurs définies ci-avant sont taxables, est global, quel que soit le nombre de contrats et de bénéficiaires de ce ou ces contrats.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : prorata",
+  "valeur": "prorata",
+  "extrait": "En cas de pluralité de bénéficiaires, l'abattement est réparti entre les bénéficiaires concernés au prorata de la part leur revenant dans les primes taxables aux termes du ou des contrats.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : exonérés hors répartition",
+  "valeur": "exonérées",
+  "extrait": "Les personnes exonérées de droits de mutation par décès (conjoint survivant, partenaire lié au défunt par un pacte civil de solidarité et, sous certaines conditions, les frères et sœurs vivant ensemble), sont également exonérées de droits de mutation par décès sur les sommes, rentes ou valeurs quelconques dues directement ou indirectement par un assureur, à raison du décès de l'assuré. Il en résulte qu'en cas de pluralité de bénéficiaires, il n'est pas tenu compte de la part revenant aux personnes exonérées de droits de mutation par décès pour répartir l'abattement",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : abattements personnels ensuite",
+  "valeur": "abattements personnels de droit commun",
+  "extrait": "La base soumise aux DMTG, avant l'abattement visé à l'article 757 B du CGI et, le cas échéant, des abattements personnels de droit commun",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "757 B : PER exception",
+  "valeur": "soixante-dix ans",
+  "extrait": "l'intégralité des sommes, rentes ou valeurs dues par l'assureur à raison du décès de l'adhérent après l'âge de soixante-dix ans, à savoir tant les primes que les produits, est incluse dans l'assiette des droits de mutation par décès.",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "990 I abattement 152 500 € par bénéficiaire",
+  "valeur": "152 500",
+  "extrait": "de 152 500 €/bénéficiaire puis prélèvement** au taux de 20 % jusqu'à 700 000 € ou 31,25 %",
+  "media": "impots.gouv.fr",
+  "titre": "Je suis bénéficiaire d'une assurance-vie, comment sont imposées les primes ?",
+  "url": "https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees",
+  "date": "2022-07-04"
+ },
+ {
+  "affirmation": "Abattement enfant 100 000 €",
+  "valeur": "100 000",
+  "extrait": "Abattement selon votre lien de parenté 100 000 € L'abattement s'applique au décès de chacun des 2 parents, pour chaque enfant.",
+  "media": "Service-public.fr",
+  "titre": "Droits de succession - Évaluation de la succession et calcul des droits",
+  "url": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+  "date": "2026-02-09"
+ },
+ {
+  "affirmation": "Barème ligne directe",
+  "valeur": "8 072",
+  "extrait": "Jusqu'à 8 072 € 5 % De 8 073 € à 12 109 € 10 % De 12 110 € à 15 932 € 15 % De 15 933 € à 552 324 € 20 %",
+  "media": "Service-public.fr",
+  "titre": "Droits de succession - Évaluation de la succession et calcul des droits",
+  "url": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+  "date": "2026-02-09"
+ },
+ {
+  "affirmation": "Barème tranche 10 %",
+  "valeur": "12 109",
+  "extrait": "De 8 073 € à 12 109 € 10 %",
+  "media": "Service-public.fr",
+  "titre": "Droits de succession - Évaluation de la succession et calcul des droits",
+  "url": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+  "date": "2026-02-09"
+ },
+ {
+  "affirmation": "Barème tranche 15 %",
+  "valeur": "15 932",
+  "extrait": "De 12 110 € à 15 932 € 15 %",
+  "media": "Service-public.fr",
+  "titre": "Droits de succession - Évaluation de la succession et calcul des droits",
+  "url": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+  "date": "2026-02-09"
+ },
+ {
+  "affirmation": "Barème tranche 20 %",
+  "valeur": "552 324",
+  "extrait": "De 15 933 € à 552 324 € 20 %",
+  "media": "Service-public.fr",
+  "titre": "Droits de succession - Évaluation de la succession et calcul des droits",
+  "url": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+  "date": "2026-02-09"
+ },
+ {
+  "affirmation": "Exemple : primes après 70 ans",
+  "valeur": "120 000",
+  "extrait": "calcul : hypothèse 120 000 € de primes après 70 ans, capital 150 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : capital",
+  "valeur": "150 000",
+  "extrait": "calcul : capital 150 000 € ; produits 150 000 - 120 000 = 30 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : produits",
+  "valeur": "30 000",
+  "extrait": "calcul : 150 000 - 120 000 = 30 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : base",
+  "valeur": "89 500",
+  "extrait": "calcul : 120 000 - 30 500 = 89 500",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : part",
+  "valeur": "44 750",
+  "extrait": "calcul : 89 500 / 2 = 44 750",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : tranche 5",
+  "valeur": "403,60",
+  "extrait": "calcul : 8 072 x 5 % = 403,60",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : tranche 10",
+  "valeur": "403,70",
+  "extrait": "calcul : (12 109 - 8 072) = 4 037 ; 4 037 x 10 % = 403,70",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 4 037",
+  "valeur": "4 037",
+  "extrait": "calcul : 12 109 - 8 072 = 4 037",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : tranche 15",
+  "valeur": "573,45",
+  "extrait": "calcul : (15 932 - 12 109) = 3 823 ; 3 823 x 15 % = 573,45",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 3 823",
+  "valeur": "3 823",
+  "extrait": "calcul : 15 932 - 12 109 = 3 823",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : tranche 20",
+  "valeur": "5 763,60",
+  "extrait": "calcul : (44 750 - 15 932) = 28 818 ; 28 818 x 20 % = 5 763,60",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 28 818",
+  "valeur": "28 818",
+  "extrait": "calcul : 44 750 - 15 932 = 28 818",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : droits par enfant",
+  "valeur": "7 144,35",
+  "extrait": "calcul : 403,60 + 403,70 + 573,45 + 5 763,60 = 7 144,35",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 990 I comparaison",
+  "valeur": "75 000",
+  "extrait": "calcul : 150 000 / 2 = 75 000 < 152 500",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : âge",
+  "valeur": "74 ans",
+  "extrait": "calcul : hypothèse assurée de 74 ans ; contrat souscrit en 2015",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : primes 50 000",
+  "valeur": "50 000",
+  "extrait": "calcul : hypothèse 50 000 € versés à 76 ans, moitié épouse, moitié fille",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : 76 ans",
+  "valeur": "76",
+  "extrait": "calcul : hypothèse assuré de 76 ans",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : part fille",
+  "valeur": "25 000",
+  "extrait": "calcul : 50 000 / 2 = 25 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : base fille",
+  "valeur": "0",
+  "extrait": "calcul : 25 000 - 30 500 < 0, base taxable 0 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : abattement inutilisé",
+  "valeur": "5 500",
+  "extrait": "calcul : 30 500 - 25 000 = 5 500",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "RM Le Nay",
+  "valeur": "18066",
+  "extrait": "RM Le Nay, n° 18066, JO AN du 8 juillet 2008, p. 5948",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-10-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/3456-PGP.html/identifiant=BOI-ENR-DMTG-10-10-20-20-20230330",
+  "date": "2023-03-30"
+ },
+ {
+  "affirmation": "Inscriptions chômage US (format français)",
+  "valeur": "181 000",
+  "extrait": "s'établissant à 181 000 (181.000) lors de la semaine au 12 décembre",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Article 990 I",
+  "valeur": "990 I",
+  "extrait": "de 20 % jusqu'à 700 000 € et 31,25 % au-delà de cette somme (art. 990 I CGI)",
+  "media": "impots.gouv.fr",
+  "titre": "Je suis bénéficiaire d'une assurance-vie, comment sont imposées les primes ?",
+  "url": "https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees",
+  "date": "2022-07-04"
+ },
+ {
+  "affirmation": "Brent : attaques de pétroliers au Moyen-Orient",
+  "valeur": "Moyen-Orient",
+  "extrait": "Les cours du pétrole prolongent la hausse enregistrée la veille, les attaques contre des pétroliers au Moyen-Orient ayant ravivé les craintes d'une perturbation de l'approvisionnement.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Deux motions de censure déposées le 16 décembre (pour rappel)",
+  "valeur": "16 décembre 2026",
+  "extrait": "Une motion de censure a été déposée, en application de l'article 49, alinéa 3 de la Constitution, le mercredi 16 décembre 2026 par [...] Une motion de censure a été déposée, en application de l'article 49, alinéa 3 de la Constitution, le mercredi 16 décembre 2026 par",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs - 17e législature - Assemblée nationale",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Question : contrat souscrit en 2010",
+  "valeur": "2010",
+  "extrait": "calcul : hypothèse contrat souscrit en 2010, seul contrat de l'assuré",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ }
+]
