@@ -1,0 +1,947 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 154,31",
+  "extrait": "CAC 40 ; 8 154,31 pts ; -0,92 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "CAC 40 semaine",
+  "valeur": "0,92",
+  "extrait": "Sur la semaine, le CAC 40 a abandonné 0,92%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "CAC 40 vendredi",
+  "valeur": "0,99",
+  "extrait": "le CAC 40 a gagné 0,99% à 8.154,31 points",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Stellantis semaine",
+  "valeur": "14,53",
+  "extrait": "les arrêts de production du constructeur automobile ont suscité l'inquiétude cette semaine ; le titre perd 14,53% sur la semaine",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 vendredi",
+  "valeur": "1,21",
+  "extrait": "L'indice EuroStoxx 50 a progressé de 1,21%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 301,33",
+  "extrait": "S&P 500 ; 7 301,33 pts ; +3,33 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "S&P 500 semaine",
+  "valeur": "3,33",
+  "extrait": "S&P 500 ; 7 301,33 pts ; +3,33 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "S&P 500 jeudi (pour rappel)",
+  "valeur": "3,19",
+  "extrait": "S&P 500 ; 7 196,60 pts ; +3,19 % sur la séance ; clôture du 17/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 888,18",
+  "extrait": "Nasdaq Composite ; 24 888,18 pts ; +5,51 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Nasdaq semaine",
+  "valeur": "5,51",
+  "extrait": "Nasdaq Composite ; 24 888,18 pts ; +5,51 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 120,59",
+  "extrait": "Euro Stoxx 50 ; 6 120,59 pts ; +0,74 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 semaine",
+  "valeur": "0,74",
+  "extrait": "Euro Stoxx 50 ; 6 120,59 pts ; +0,74 % sur la semaine ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0704",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0704 ; -1,07 % sur la semaine ; taux du 18/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "EUR/USD semaine",
+  "valeur": "1,07",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0704 ; -1,07 % sur la semaine ; taux du 18/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Dollar près de son plus haut de 21 mois (pour rappel)",
+  "valeur": "21",
+  "extrait": "The dollar remained near a 21-month high",
+  "media": "Investing.com",
+  "titre": "Gold prices slip as dollar strengthens on Fed hike expectations",
+  "url": "https://ng.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-2862919",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 18/12",
+  "valeur": "4,524",
+  "extrait": "18/12/2026 4,524 4,525 4,545 4,494 -0.31%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "OAT 10 ans Reuters",
+  "valeur": "4,5225",
+  "extrait": "Le rendement de l'OAT à dix ans a abandonné 0,1 point de base à 4,5225%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "OAT arrondi",
+  "valeur": "4,52",
+  "extrait": "calcul : 4,524 et 4,5225 arrondis à deux décimales = 4,52",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT 11/12 (pour rappel)",
+  "valeur": "4,417",
+  "extrait": "11/12/2026 4,417 4,452 4,465 4,407 -0.79%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "OAT semaine pb",
+  "valeur": "11",
+  "extrait": "calcul : 4,524 - 4,417 = 0,107 point, soit +10,7 pb, arrondi +11 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund clôture 18/12",
+  "valeur": "3,1774",
+  "extrait": "18/12/2026 3,1774 3,1845 3,1976 3,1700 -0.17%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Bund Reuters",
+  "valeur": "3,1747",
+  "extrait": "Le rendement du Bund allemand à dix ans a cédé 0,4 point de base à 3,1747%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,18",
+  "extrait": "calcul : 3,1774 (3,1747 selon Reuters) arrondi à deux décimales = 3,18",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund 11/12 (pour rappel)",
+  "valeur": "3,1239",
+  "extrait": "11/12/2026 3,1239 3,1302 3,1412 3,1106 -0.75%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Bund semaine pb",
+  "valeur": "5",
+  "extrait": "calcul : 3,1774 - 3,1239 = 0,0535 point, soit +5,35 pb, arrondi +5 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "135",
+  "extrait": "calcul : 4,524 - 3,1774 = 1,3466 point, soit 134,66 pb, arrondi 135 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "4,97",
+  "extrait": "The 10-year Treasury yield rose to 4.97% (4,97 %)",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Or ligne script",
+  "valeur": "3 677,70",
+  "extrait": "Or (contrat févr. 2027) ; 3 677,70 $/once ; -1,75 % sur la semaine ; cours du 18/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Or semaine",
+  "valeur": "1,75",
+  "extrait": "Or (contrat févr. 2027) ; 3 677,70 $/once ; -1,75 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Or deuxième baisse hebdo Fed",
+  "valeur": "second weekly fall",
+  "extrait": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+  "media": "CNBC",
+  "titre": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+  "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "FedWatch janvier",
+  "valeur": "85",
+  "extrait": "Traders see an 85% chance of a rate hike in January, according to CME's FedWatch Tool.",
+  "media": "CNBC",
+  "titre": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+  "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Hammack hausses 2027",
+  "valeur": "2027",
+  "extrait": "I expect the Committee will need to raise rates a few more times in 2027. ; Cleveland Fed President Beth Hammack shared thoughts on LinkedIn yesterday",
+  "media": "Yahoo Finance",
+  "titre": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27",
+  "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-18-2026-gold-prices-fall-in-early-trading-after-feds-hammack-believes-more-rate-hikes-are-needed-in-27-121617049.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Brent ligne script",
+  "valeur": "89,97",
+  "extrait": "Brent (contrat févr. 2027) ; 89,97 $/baril ; +6,08 % sur la semaine ; cours du 18/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Brent règlement officiel",
+  "valeur": "90.02",
+  "extrait": "International benchmark Brent crude futures rose 36 cents to close at $90.02 per barrel. (90,02)",
+  "media": "CNBC",
+  "titre": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Brent règlement 11/12 (pour rappel)",
+  "valeur": "84,77",
+  "extrait": "Le Brent a chuté à 84,77 dollars le baril, en baisse de 5,41 dollars, soit 6%.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les actions américaines finissent majoritairement en hausse et les obligations progressent alors que le pétrole recule",
+  "url": "https://www.boursorama.com/bourse/actualites/les-actions-americaines-finissent-majoritairement-en-hausse-et-les-obligations-progressent-alors-que-le-petrole-recule-8593cd386f0cffe35b194570467a9924",
+  "date": "2026-12-12"
+ },
+ {
+  "affirmation": "Brent semaine",
+  "valeur": "6,19",
+  "extrait": "calcul : 90,02 / 84,77 - 1 = +6,19 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "45 699,07",
+  "extrait": "Bitcoin ; 45 699,07 $ ; -2,63 % sur la semaine ; clôture du 18/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Bitcoin semaine",
+  "valeur": "2,63",
+  "extrait": "Bitcoin ; 45 699,07 $ ; -2,63 % sur la semaine",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Bitcoin sous 45 000 vendredi",
+  "valeur": "45,000",
+  "extrait": "Crypto stocks fell Friday as bitcoin slipped back below $45,000 (45 000)",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Iran huit pétroliers 24 h",
+  "valeur": "eight",
+  "extrait": "Iran hit at least eight oil tankers in incidents across the Middle East over a 24-hour period (huit, 24)",
+  "media": "CNBC",
+  "titre": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Verisk Maplecroft hors détroit",
+  "valeur": "over half",
+  "extrait": "Since the beginning of December, over half of recorded attacks have been on vessels outside the Strait of Hormuz",
+  "media": "CNBC",
+  "titre": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Kinnear coût",
+  "valeur": "raise the cost",
+  "extrait": "Hamish Kinnear, principal Middle East and North Africa analyst at Verisk Maplecroft: By maintaining the intensity of its attacks and expanding their geographical range, Iran is seeking to raise the cost",
+  "media": "CNBC",
+  "titre": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+  "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Iran blocus (pour rappel)",
+  "valeur": "US naval blockade",
+  "extrait": "Tehran says it will not reopen the waterway unless its demands, including an end to a US naval blockade, are met by Washington.",
+  "media": "Reuters via Yahoo News",
+  "titre": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+  "url": "https://uk.news.yahoo.com/iran-says-two-tankers-hit-113359011.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Doral Declaration Brésil",
+  "valeur": "Brazil",
+  "extrait": "The document was published as the Doral Declaration ; It could not be issued as an official G20 declaration because Brazil refused to endorse the text, dpa has learned.",
+  "media": "dpa (Yahoo News)",
+  "titre": "Climate change omitted from G20 summit text for first time",
+  "url": "https://www.yahoo.com/news/us/articles/climate-change-omitted-g20-summit-203344108.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Doral climat Ukraine",
+  "valeur": "climate change",
+  "extrait": "For the first time in the history of G20 summits, the declaration made no mention of climate change ; makes no explicit reference to Russia's war against Ukraine",
+  "media": "dpa (Yahoo News)",
+  "titre": "Climate change omitted from G20 summit text for first time",
+  "url": "https://www.yahoo.com/news/us/articles/climate-change-omitted-g20-summit-203344108.html",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "Trêve 10 janvier",
+  "valeur": "10",
+  "extrait": "before it expires on January 10",
+  "media": "Reuters (Investing.com)",
+  "titre": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+  "url": "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340",
+  "date": "2026-12-15"
+ },
+ {
+  "affirmation": "BCE taux",
+  "valeur": "2,75",
+  "extrait": "les taux d'intérêt de la facilité de dépôt, des opérations principales de refinancement et de la facilité de prêt marginal seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE refi",
+  "valeur": "2,90",
+  "extrait": "seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE prêt marginal",
+  "valeur": "3,15",
+  "extrait": "seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE hausse 25 pb",
+  "valeur": "0,25",
+  "extrait": "l'institution devrait relever jeudi ses taux de 0,25 point de pourcentage, portant son taux de dépôt à 2,75 % (25 points de base)",
+  "media": "AFP via Boursorama",
+  "titre": "BCE : probable dernier tour de vis monétaire sous la présidence Lagarde",
+  "url": "https://boursorama.com/bourse/actualites/bce-probable-dernier-tour-de-vis-monetaire-sous-la-presidence-lagarde-3ed461fb947f8ca041eb6399650f9e1d",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE projection inflation",
+  "valeur": "3,1",
+  "extrait": "l'inflation totale devrait s'établir en moyenne à 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE projection 2029",
+  "valeur": "2,0",
+  "extrait": "2,3 % en 2028 et 2,0 % en 2029.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE quatrième hausse mars",
+  "valeur": "quatrième hausse",
+  "extrait": "Une majorité des responsables de la banque centrale estime qu'une quatrième hausse des coûts d'emprunt pourrait intervenir dès le mois de mars prochain si l'inflation évolue comme prévu, ont dit des sources à Reuters.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit en nette progression avec la \"tech\", la BCE vers une nouvelle hausse en 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-progression-avec-la-tech-la-bce-vers-une-nouvelle-hausse-en-2027-79b5e8f931c2a34cfb54b5f131ca69eb",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BoJ 1,5 % 7 contre 2",
+  "valeur": "1,5",
+  "extrait": "la banque centrale nippone a relevé son taux directeur de 25 points de base, le portant à 1,5%, par un vote de 7 voix contre 2.",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "BoJ 31 ans",
+  "valeur": "31 ans",
+  "extrait": "La Banque du Japon (BoJ) a relevé vendredi ses taux d'intérêt à un niveau jamais atteint depuis 31 ans",
+  "media": "Reuters (Boursorama)",
+  "titre": "Japon-La BoJ relève ses taux d'intérêt à leur plus haut niveau en 31 ans",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "BoE 4 %",
+  "valeur": "4 %",
+  "extrait": "La Banque d'Angleterre a de son côté créé la surprise en laissant jeudi son taux directeur inchangé à 4 %, après un vote serré",
+  "media": "AFP via Boursorama",
+  "titre": "BCE : probable dernier tour de vis monétaire sous la présidence Lagarde",
+  "url": "https://boursorama.com/bourse/actualites/bce-probable-dernier-tour-de-vis-monetaire-sous-la-presidence-lagarde-3ed461fb947f8ca041eb6399650f9e1d",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BoE février",
+  "valeur": "février",
+  "extrait": "Son gouverneur, Andrew Bailey, a toutefois évoqué la possibilité d'une hausse en février.",
+  "media": "AFP via Boursorama",
+  "titre": "BCE : probable dernier tour de vis monétaire sous la présidence Lagarde",
+  "url": "https://boursorama.com/bourse/actualites/bce-probable-dernier-tour-de-vis-monetaire-sous-la-presidence-lagarde-3ed461fb947f8ca041eb6399650f9e1d",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Budget adopté",
+  "valeur": "définitivement adoptés",
+  "extrait": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Motion PLFSS LFI",
+  "valeur": "119",
+  "extrait": "a obtenu 119 voix pour",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Motion PLFSS PS",
+  "valeur": "149",
+  "extrait": "en a engrangé 149",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Motions PLF",
+  "valeur": "120",
+  "extrait": "a obtenu 120 voix, celle du PS 142",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Motion PLF PS",
+  "valeur": "142",
+  "extrait": "a obtenu 120 voix, celle du PS 142",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Majorité requise",
+  "valeur": "288",
+  "extrait": "une majorité requise de 288 députés",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "14 motions depuis le 11 décembre",
+  "valeur": "14",
+  "extrait": "14 motions de censure auront été votées en vain par la gauche (depuis le 11 décembre)",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "RN ne censure pas",
+  "valeur": "Rassemblement national",
+  "extrait": "le groupe Rassemblement national (RN) ayant fait savoir qu'il ne censurerait pas l'exécutif",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Déficit 5 %",
+  "valeur": "5",
+  "extrait": "un déficit public à 5% du produit intérieur brut",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Croissance 0,5 %",
+  "valeur": "0,5",
+  "extrait": "taux de croissance de 0,5%",
+  "media": "Reuters (Boursorama)",
+  "titre": "Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Saisine Conseil constitutionnel",
+  "valeur": "Conseil constitutionnel",
+  "extrait": "Les députés insoumis et socialistes comptent saisir le Conseil constitutionnel, notamment sur le délai de carence d'un an pour l'accès d'étrangers aux prestations familiales",
+  "media": "AFP (Boursorama)",
+  "titre": "Budgets : Lecornu défend une copie \"sincère\", la gauche l'accuse de préparer l'\"austérité\"",
+  "url": "https://www.boursorama.com/bourse/actualites/budgets-lecornu-defend-une-copie-sincere-la-gauche-l-accuse-de-preparer-l-austerite-3d1ff839edce1900472228e463e33780",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Insee croissance 2026",
+  "valeur": "0,2",
+  "extrait": "L'Insee a abaissé mercredi sa prévision de croissance économique pour 2026 à 0,2 %",
+  "media": "AFP (MoneyVox)",
+  "titre": "L'Insee prévoit une « morosité persistante » de l'économie française début 2027",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Insee inflation novembre",
+  "valeur": "2,8",
+  "extrait": "2,8 % en novembre",
+  "media": "AFP (MoneyVox)",
+  "titre": "L'Insee prévoit une « morosité persistante » de l'économie française début 2027",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Insee inflation juin 2027",
+  "valeur": "2,5",
+  "extrait": "refluerait à 2,5 % sur un an en juin 2027",
+  "media": "AFP (MoneyVox)",
+  "titre": "L'Insee prévoit une « morosité persistante » de l'économie française début 2027",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Insee chômage",
+  "valeur": "8,5",
+  "extrait": "monterait à 8,5 % d'ici juin",
+  "media": "AFP (MoneyVox)",
+  "titre": "L'Insee prévoit une « morosité persistante » de l'économie française début 2027",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "SeLoger taux 20 ans début 2027",
+  "valeur": "4,25",
+  "extrait": "une nouvelle hausse progressive des taux immobiliers, de 4% à 4,25% début 2027 ; 4,5% au printemps si une nouvelle hausse intervient en mars",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : la troisième hausse de la BCE en 2026 va amplifier l'envolée des taux",
+  "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "SeLoger 4 %",
+  "valeur": "4",
+  "extrait": "de 4% à 4,25% début 2027",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : la troisième hausse de la BCE en 2026 va amplifier l'envolée des taux",
+  "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "SeLoger printemps",
+  "valeur": "4,5",
+  "extrait": "4,5% au printemps si une nouvelle hausse intervient en mars",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : la troisième hausse de la BCE en 2026 va amplifier l'envolée des taux",
+  "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Pretto 25 ans (pour rappel)",
+  "valeur": "3,91",
+  "extrait": "ils s'établissent en moyenne à 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans",
+  "media": "Pretto",
+  "titre": "Taux immobilier décembre 2026 : encore en hausse",
+  "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/",
+  "date": "2026-12-13"
+ },
+ {
+  "affirmation": "IRA plafond",
+  "valeur": "6 mois",
+  "extrait": "leur montant ne peut pas dépasser : Le montant de 6 mois d'intérêts sur le capital remboursé par anticipation au taux moyen du prêt Et 3 % du capital restant dû avant le remboursement anticipé.",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "IRA 3 %",
+  "valeur": "3 %",
+  "extrait": "Et 3 % du capital restant dû avant le remboursement anticipé.",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "IRA exonérations",
+  "valeur": "Décès",
+  "extrait": "ces indemnités ne sont pas dues lorsque le remboursement anticipé fait suite à la vente de votre logement, en raison d'au moins un des évènements suivants : Changement de votre lieu de travail ou de celui de votre conjoint Cessation forcée de votre activité professionnelle (licenciement notamment) ou de celle de votre conjoint Décès (le vôtre ou celui de votre conjoint).",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Minimum 10 %",
+  "valeur": "10 %",
+  "extrait": "Votre contrat de prêt peut vous imposer que le montant du remboursement anticipé représente plus de 10 % du montant initial du prêt. Mais ce montant minimum ne s'applique pas si vous remboursez de façon anticipée le solde de votre prêt",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Taux variable intérêts compensateurs",
+  "valeur": "intérêts compensateurs",
+  "extrait": "Dans le cas d'un prêt à taux variable, ces indemnités peuvent être majorées par des intérêts compensateurs",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Références articles",
+  "valeur": "L313-47",
+  "extrait": "Code de la consommation : articles L313-47 à L313-49 Remboursement anticipé : règles générales Code de la consommation : article R313-25 Pénalités",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "Référence R313-25",
+  "valeur": "R313-25",
+  "extrait": "Code de la consommation : article R313-25 Pénalités",
+  "media": "Service-public.fr",
+  "titre": "Peut-on rembourser son crédit immobilier par anticipation ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1669",
+  "date": "2026-09-16"
+ },
+ {
+  "affirmation": "PFU 31,4 %",
+  "valeur": "31,4",
+  "extrait": "La plus-value réalisée est soumise au prélèvement forfaitaire unique au taux de 31,4 % ( 12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux ). Cependant, vous pouvez choisir le barème progressif",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-values sur valeurs mobilières",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21618",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "PFU 12,8 %",
+  "valeur": "12,8",
+  "extrait": "Le taux forfaitaire d'imposition à l'impôt sur le revenu des gains nets, profits, distributions, plus-values et créances mentionnés au 2° du A du 1 de l'article 200 A du CGI est fixé à 12,8 % (CGI, art. 200 A, 1-B-1°). En outre, sont dus les prélèvements sociaux sur les revenus du patrimoine.",
+  "media": "BOFiP",
+  "titre": "RPPM - Plus-values sur biens meubles incorporels - Modalités d'imposition - Règles d'imposition à l'impôt sur le revenu",
+  "url": "https://bofip.impots.gouv.fr/bofip/3623-PGP.html/identifiant=BOI-RPPM-PVBMI-30-20-20250818",
+  "date": "2025-08-18"
+ },
+ {
+  "affirmation": "Prélèvements sociaux 18,6 %",
+  "valeur": "18,6",
+  "extrait": "12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-values sur valeurs mobilières",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21618",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Livret A (pour rappel)",
+  "valeur": "1,7",
+  "extrait": "Depuis le 1er août, le Livret A vous rapporte 1,7%, rendement totalement défiscalisé.",
+  "media": "MoneyVox",
+  "titre": "Livret A, assurance vie, LEP... Le baromètre de décembre 2026 avant le gros rebond des taux début 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027",
+  "date": "2026-12-03"
+ },
+ {
+  "affirmation": "Focus : 10 % de 200 000",
+  "valeur": "20 000",
+  "extrait": "calcul : 200 000 × 10 % = 20 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : six mois d'intérêts",
+  "valeur": "225",
+  "extrait": "calcul : 30 000 × 1,5 % × 6/12 = 225",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : plafond 3 %",
+  "valeur": "3 600",
+  "extrait": "calcul : 120 000 × 3 % = 3 600",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : intérêts évités 1 an",
+  "valeur": "450",
+  "extrait": "calcul : 30 000 × 1,5 % = 450",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : gain brut placement",
+  "valeur": "825",
+  "extrait": "calcul : 30 000 × 2,75 % = 825",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : PFU",
+  "valeur": "259,05",
+  "extrait": "calcul : 825 × 31,4 % = 259,05",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : net placement",
+  "valeur": "565,95",
+  "extrait": "calcul : 825 - 259,05 = 565,95",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : taux net placement",
+  "valeur": "1,89",
+  "extrait": "calcul : 2,75 % × (1 - 31,4 %) = 1,8865 %, arrondi 1,89 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : six mois à 3,91 %",
+  "valeur": "586,50",
+  "extrait": "calcul : 30 000 × 3,91 % × 6/12 = 586,50",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : intérêts évités 3,91 %",
+  "valeur": "1 173",
+  "extrait": "calcul : 30 000 × 3,91 % = 1 173",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Focus : données de l'exemple (hypothèses : prêt 200 000 € à 1,5 %, CRD 120 000 €, remboursement 30 000 €, rendement 2,75 %)",
+  "valeur": "200 000 120 000 30 000 1,5 2,75",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : six mois d'intérêts",
+  "valeur": "400",
+  "extrait": "calcul : 40 000 × 2 % × 6/12 = 400",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : plafond 3 %",
+  "valeur": "3 000",
+  "extrait": "calcul : 100 000 × 3 % = 3 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : part du CRD",
+  "valeur": "40",
+  "extrait": "calcul : 40 000 / 100 000 = 40 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : données (hypothèses : prêt à 2 %, CRD 100 000 €, remboursement 40 000 €)",
+  "valeur": "100 000 40 000 2",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "PCE 23 décembre 14 h 30",
+  "valeur": "14h30",
+  "extrait": "Mercredi 23 décembre 2026 : 14h30 : Indice des prix PCE (Mensuel) (États-Unis) ; 14h30 : Croissance du PIB (Trimestriel) final (États-Unis) ; 14h30 : Commandes de biens durables (Mensuel) (États-Unis)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : semaine du 21 au 25 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-21-au-25-decembre-2026-47c0409c803de9277c4ef45abd33af46",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Confiance consommateurs zone euro lundi 16 h",
+  "valeur": "16h00",
+  "extrait": "Lundi 21 décembre 2026 : 16h00 : Confiance des consommateurs flash (Zone Euro)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : semaine du 21 au 25 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-21-au-25-decembre-2026-47c0409c803de9277c4ef45abd33af46",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Paris ferme 24 décembre 14 h",
+  "valeur": "14h00",
+  "extrait": "La Bourse de Paris fermera jeudi 24 décembre à 14h00 et Wall Street se contentera également d'une demi-séance ; Marchés fermés en Europe et aux Etats-Unis (25 décembre)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 21 AU 25 DECEMBRE: Le PCE américain, dernier grand rendez-vous économique avant Noël",
+  "url": "https://www.abcbourse.com/marches/newsContent/707904",
+  "date": "2026-12-18"
+ }
+]
