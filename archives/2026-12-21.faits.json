@@ -1,0 +1,1262 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 221,56",
+  "extrait": "CAC 40 ; 8 221,56 pts ; +0,82 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "0,82",
+  "extrait": "CAC 40 ; 8 221,56 pts ; +0,82 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "CAC 40 Reuters",
+  "valeur": "8.221,56",
+  "extrait": "À Paris, le CAC 40 a gagné 0,82% à 8.221,56 points.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 301,33",
+  "extrait": "S&P 500 ; 7 301,33 pts ; +1,46 % sur la séance ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "1,46",
+  "extrait": "S&P 500 ; 7 301,33 pts ; +1,46 % sur la séance ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 888,18",
+  "extrait": "Nasdaq Composite ; 24 888,18 pts ; +1,92 % sur la séance ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "1,92",
+  "extrait": "Nasdaq Composite ; 24 888,18 pts ; +1,92 % sur la séance ; clôture du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "S&P 3 séances 5,9",
+  "valeur": "5,9",
+  "extrait": "Le S&P a grimpé de 5,9% au cours des trois dernières séances tandis que le Nasdaq a progressé de 7,7%",
+  "media": "Reuters (Boursorama)",
+  "titre": "Wall Street termine en hausse pour la troisième séance consécutive",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-pour-la-troisieme-seance-consecutive-ef8aa7c369c1522efa60eadcdbcb7252",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Nasdaq 3 séances 7,7",
+  "valeur": "7,7",
+  "extrait": "Le S&P a grimpé de 5,9% au cours des trois dernières séances tandis que le Nasdaq a progressé de 7,7%",
+  "media": "Reuters (Boursorama)",
+  "titre": "Wall Street termine en hausse pour la troisième séance consécutive",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-pour-la-troisieme-seance-consecutive-ef8aa7c369c1522efa60eadcdbcb7252",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 160,26",
+  "extrait": "Euro Stoxx 50 ; 6 160,26 pts ; +0,65 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "0,65",
+  "extrait": "Euro Stoxx 50 ; 6 160,26 pts ; +0,65 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Défense Stoxx",
+  "valeur": "3,61",
+  "extrait": "des pertes toutefois compensées par les bonnes performances de la défense (+3,61%) et de l'automobile (+2,1%)",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Dax 1,26",
+  "valeur": "1,26",
+  "extrait": "À Francfort, le Dax a pris 1,26%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0707",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0707 ; +0,03 % sur la séance ; taux du 21/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "0,03",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0707 ; +0,03 % sur la séance ; taux du 21/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Dollar recule",
+  "valeur": "0,14",
+  "extrait": "Le dollar perd 0,14% face à un panier de devises de référence",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture",
+  "valeur": "4,568",
+  "extrait": "21/12/2026 ; 4,568 ; +0.97% ; 18/12/2026 ; 4,524 ; -0.31%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "OAT 10 ans arrondi",
+  "valeur": "4,57",
+  "extrait": "21/12/2026 ; 4,568 (4,57) ; +0.97%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "OAT 18/12",
+  "valeur": "4,524",
+  "extrait": "18/12/2026 ; 4,524 ; -0.31%",
+  "media": "Investing.com",
+  "titre": "France 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "OAT variation pb",
+  "valeur": "4",
+  "extrait": "calcul : 4,568 - 4,524 = 0,044 point, soit +4 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3,2013",
+  "extrait": "21/12/2026 ; 3,2013 ; +0.75% ; 18/12/2026 ; 3,1774 ; -0.17%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,20",
+  "extrait": "21/12/2026 ; 3,2013 (3,20) ; +0.75%",
+  "media": "Investing.com",
+  "titre": "Allemagne 10 ans Données Historiques sur les Obligations",
+  "url": "https://fr.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund variation pb",
+  "valeur": "2",
+  "extrait": "calcul : 3,2013 - 3,1774 = 0,0239 point, soit +2 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund Reuters",
+  "valeur": "2,6",
+  "extrait": "le rendement du Bund allemand à dix ans a pris 2,6 points de base à 3,2046%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "137",
+  "extrait": "calcul : 4,568 - 3,2013 = 1,3667 point, soit 137 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "5,0115",
+  "extrait": "le rendement des Treasuries à dix ans avance de 3,3 points de base à 5,0115%",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Treasury arrondi 5,01",
+  "valeur": "5,01",
+  "extrait": "calcul : 5,0115 arrondi à 5,01",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or",
+  "valeur": "3 677,70",
+  "extrait": "Or (contrat févr. 2027) ; 3 677,70 $/once ; -1,47 % sur la séance ; cours du 18/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "1,47",
+  "extrait": "Or (contrat févr. 2027) ; 3 677,70 $/once ; -1,47 % sur la séance ; cours du 18/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Or lundi futures",
+  "valeur": "3,642.10",
+  "extrait": "U.S. gold futures dropped 1.0% to $3,642.10 an ounce.",
+  "media": "Investing.com",
+  "titre": "Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus",
+  "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent",
+  "valeur": "89,97",
+  "extrait": "Brent (contrat févr. 2027) ; 89,97 $/baril ; +0,36 % sur la séance ; cours du 18/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "0,36",
+  "extrait": "Brent (contrat févr. 2027) ; 89,97 $/baril ; +0,36 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Brent lundi 89,87",
+  "valeur": "89,87",
+  "extrait": "Le Brent perd 0,17% à 89,87 dollars le baril",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "46 403,84",
+  "extrait": "Bitcoin ; 46 403,84 $ ; -1,36 % sur la séance ; clôture du 20/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "1,36",
+  "extrait": "Bitcoin ; 46 403,84 $ ; -1,36 % sur la séance ; clôture du 20/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Vinci -3,7 % loi de finances",
+  "valeur": "3,7",
+  "extrait": "À Paris, Vinci a perdu 3,7% après la révision à la baisse de ses perspectives 2026 suite à l'adoption de la loi de finances française pour 2027",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci article 22 460 MEUR",
+  "valeur": "460",
+  "extrait": "l'article 22 du projet de loi de finances, qui instaure un \"renforcement de la taxe sur l'exploitation des infrastructures de transport de longue distance pour les exploitants les plus rentables\", représente une charge supplémentaire estimée à environ 460 MEUR sur ses résultats, qui sera décaissée au cours de l'exercice 2027",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci article 15 365 MEUR",
+  "valeur": "365",
+  "extrait": "l'article 15 reconduit, une nouvelle fois, la \"contribution exceptionnelle\" sur les bénéfices des grandes entreprises en 2027. Calculée sur la base des estimations de résultats pour 2026 et 2027, cette contribution s'élève, en première approche, à 365 MEUR, dont une charge d'impôt supplémentaire de 180 MEUR pour 2026",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci 180 MEUR 2026",
+  "valeur": "180",
+  "extrait": "dont une charge d'impôt supplémentaire de 180 MEUR pour 2026, qui sera décaissée en 2027",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci cash-flow 6 Mds",
+  "valeur": "6",
+  "extrait": "un cash-flow libre qui pourrait atteindre 6 MdsEUR, l'alourdissement de la fiscalité étant sans effet sur la trésorerie cette année",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci droits à compensation",
+  "valeur": "compensation",
+  "extrait": "déterminés à faire respecter par l'Etat ses engagements contractuels et à faire valoir leurs droits à compensation",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "EPR2 Penly Gravelines Bugey",
+  "valeur": "trois paires",
+  "extrait": "ont signé le contrat de réalisation des travaux de génie civil principal de trois paires de réacteurs EPR2 en France, à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain)",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/plombe-par-le-fisc-vinci-attend-desormais-une-baisse-de-ses-resultats-en-2026-efab577ac9e6c27036a003d85ffeadbe",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "TEITLD 12,2 %",
+  "valeur": "12,2",
+  "extrait": "L'adoption de la loi de finances pour 2027, qui porte à 12,2% du chiffre d'affaires la taxe sur les infrastructures de transport de longue distance (TEITLD) applicable aux concessions autoroutières et prolonge la surtaxe sur les bénéfices des grandes entreprises",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Les analystes refroidis par les nouvelles perspectives de Vinci",
+  "url": "https://www.boursorama.com/bourse/actualites/les-analystes-refroidis-par-les-nouvelles-perspectives-de-vinci-b173c819551789a762494525a2a5a52b",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Eiffage -0,9",
+  "valeur": "0,9",
+  "extrait": "pèse sur les perspectives de Vinci comme sur celles d'Eiffage, qui abandonne 0,9% ce lundi matin",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Les analystes refroidis par les nouvelles perspectives de Vinci",
+  "url": "https://www.boursorama.com/bourse/actualites/les-analystes-refroidis-par-les-nouvelles-perspectives-de-vinci-b173c819551789a762494525a2a5a52b",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Jefferies BPA -18 % objectif 134",
+  "valeur": "134",
+  "extrait": "Jefferies abaisse de 18% sa prévision de bénéfice par action 2026 pour Vinci et de 13% celle pour Eiffage. Ses objectifs de cours sont ramenés respectivement de 4% à 134 euros et de 3% à 158 euros",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Les analystes refroidis par les nouvelles perspectives de Vinci",
+  "url": "https://www.boursorama.com/bourse/actualites/les-analystes-refroidis-par-les-nouvelles-perspectives-de-vinci-b173c819551789a762494525a2a5a52b",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Jefferies BPA 18",
+  "valeur": "18",
+  "extrait": "Jefferies abaisse de 18% sa prévision de bénéfice par action 2026 pour Vinci",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Les analystes refroidis par les nouvelles perspectives de Vinci",
+  "url": "https://www.boursorama.com/bourse/actualites/les-analystes-refroidis-par-les-nouvelles-perspectives-de-vinci-b173c819551789a762494525a2a5a52b",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Citi Neutre",
+  "valeur": "Neutre",
+  "extrait": "Citi maintient sa recommandation à Neutre sur Vinci",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Les analystes refroidis par les nouvelles perspectives de Vinci",
+  "url": "https://www.boursorama.com/bourse/actualites/les-analystes-refroidis-par-les-nouvelles-perspectives-de-vinci-b173c819551789a762494525a2a5a52b",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "LF 2027 adoptée vendredi 49.3",
+  "valeur": "vendredi",
+  "extrait": "Ce dernier a été définitivement adopté vendredi, après le rejet des deux motions de censure déposées à la suite du recours au 49.3.",
+  "media": "Cryptoast (Boursorama)",
+  "titre": "La taxe sur les conversions en stablecoins disparaît du budget 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "LF 2027 18 décembre AN",
+  "valeur": "18 décembre",
+  "extrait": "vendredi 18 décembre 2026 : Adoption du PLF 2027 après le rejet de deux motions de censure déposées suite à l'engagement de la responsabilité du Gouvernement (49 al.3), en lecture définitive",
+  "media": "Assemblée nationale",
+  "titre": "Assemblée nationale ~ Les députés, le vote de la loi, le Parlement français",
+  "url": "https://www.assemblee-nationale.fr/",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Stablecoins sursis 150 VH bis",
+  "valeur": "150 VH bis",
+  "extrait": "c'est l'article 150 VH bis du code général des impôts qui continuera de s'appliquer pour les particuliers fiscalement domiciliés en France. Selon celui-ci, un échange entre deux cryptoactifs bénéficie d'un sursis d'imposition lorsqu'il est réalisé sans soulte",
+  "media": "Cryptoast (Boursorama)",
+  "titre": "La taxe sur les conversions en stablecoins disparaît du budget 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Stablecoins Sansu proposition de loi",
+  "valeur": "Nicolas Sansu",
+  "extrait": "La taxation des plus-values lors d'un échange vers des tokens comme l'USDC ou l'EURC pourrait toutefois revenir à l'occasion d'une proposition de loi déposée par le député Nicolas Sansu.",
+  "media": "Cryptoast (Boursorama)",
+  "titre": "La taxe sur les conversions en stablecoins disparaît du budget 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Portefeuilles auto-hébergés 100 000",
+  "valeur": "100 000",
+  "extrait": "Le budget 2027 écarte aussi l'obligation de déclarer les portefeuilles auto-hébergés, comme Ledger ou MetaMask, lorsque la valeur cumulée des cryptos qui y sont détenues atteint au moins 100 000",
+  "media": "Cryptoast (Boursorama)",
+  "titre": "La taxe sur les conversions en stablecoins disparaît du budget 2027",
+  "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "PTZ jusqu'à fin 2030",
+  "valeur": "2030",
+  "extrait": "Hexaom salue notamment la prolongation du prêt à taux zéro (PTZ) jusqu'à fin 2030 et la création du \" PTZ parentalité \", qui élargit l'accès au dispositif aux familles.",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Hexaom salue la prolongation du prêt à taux zéro jusqu'en 2030",
+  "url": "https://www.boursorama.com/bourse/actualites/hexaom-salue-la-prolongation-du-pret-a-taux-zero-jusqu-en-2030-d48d9fe9ecf138717f8b2d8ca4d1d0ef",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Hexaom primo-accédants 63 %",
+  "valeur": "63",
+  "extrait": "une hausse de la part des primo-accédants parmi ses clients, passée de 55 % en 2024 à 63 % en 2025",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Hexaom salue la prolongation du prêt à taux zéro jusqu'en 2030",
+  "url": "https://www.boursorama.com/bourse/actualites/hexaom-salue-la-prolongation-du-pret-a-taux-zero-jusqu-en-2030-d48d9fe9ecf138717f8b2d8ca4d1d0ef",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Hexaom 55 %",
+  "valeur": "55",
+  "extrait": "passée de 55 % en 2024 à 63 % en 2025",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Hexaom salue la prolongation du prêt à taux zéro jusqu'en 2030",
+  "url": "https://www.boursorama.com/bourse/actualites/hexaom-salue-la-prolongation-du-pret-a-taux-zero-jusqu-en-2030-d48d9fe9ecf138717f8b2d8ca4d1d0ef",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Tuominen espèces",
+  "valeur": "Anneli Tuominen",
+  "extrait": "Les citoyens de la zone euro devraient conserver une réserve d'argent liquide à domicile pour faire face à d'éventuelles cyberattaques bancaires dopées à l'intelligence artificielle, estime Anneli Tuominen, membre du conseil de surveillance prudentielle de la BCE, dans un entretien au Handelsblatt",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "La BCE recommande de conserver des espèces face aux risques de cyberattaques",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bce-recommande-de-conserver-des-especes-face-aux-risques-de-cyberattaques-a2b9299b72055dc9e067b882f7493f12",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Incidents 45 à 90",
+  "valeur": "90",
+  "extrait": "Le nombre d'incidents informatiques signalés par les banques a doublé en 2026, passant de 45 à 90.",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "La BCE recommande de conserver des espèces face aux risques de cyberattaques",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bce-recommande-de-conserver-des-especes-face-aux-risques-de-cyberattaques-a2b9299b72055dc9e067b882f7493f12",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Incidents 45",
+  "valeur": "45",
+  "extrait": "passant de 45 à 90",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "La BCE recommande de conserver des espèces face aux risques de cyberattaques",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bce-recommande-de-conserver-des-especes-face-aux-risques-de-cyberattaques-a2b9299b72055dc9e067b882f7493f12",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Caixa Geral cyberattaque",
+  "valeur": "Caixa Geral de Depositos",
+  "extrait": "la banque portugaise Caixa Geral de Depositos a annoncé lundi avoir été ciblée par une cyberattaque utilisant l'IA",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "La BCE recommande de conserver des espèces face aux risques de cyberattaques",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bce-recommande-de-conserver-des-especes-face-aux-risques-de-cyberattaques-a2b9299b72055dc9e067b882f7493f12",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Santos Pereira second tour",
+  "valeur": "Alvaro Santos Pereira",
+  "extrait": "Alvaro Santos Pereira, membre du Conseil des gouverneurs de la Banque centrale européenne (BCE), a toutefois déclaré lundi qu'il n'y avait pas eu d'effets de second tour significatifs.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "BCE quatrième hausse mars",
+  "valeur": "quatrième hausse",
+  "extrait": "Le resserrement monétaire devrait se poursuivre également dans la zone euro l'année prochaine avec une quatrième hausse des coûts d'emprunt en mars.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Fed 85 % 27 janvier",
+  "valeur": "85",
+  "extrait": "Les marchés tablent sur une probabilité de 85% que la Fed relève à nouveau ses taux lors de sa prochaine réunion, le 27 janvier, et ont déjà entièrement intégré une nouvelle hausse de 25 points de base d'ici juin.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Fed réunion 27 janvier",
+  "valeur": "27 janvier",
+  "extrait": "lors de sa prochaine réunion, le 27 janvier",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Fed 25 pb d'ici juin",
+  "valeur": "25",
+  "extrait": "ont déjà entièrement intégré une nouvelle hausse de 25 points de base d'ici juin",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Confiance consommateurs zone euro -16,1",
+  "valeur": "-16.1",
+  "extrait": "At -15.6 (EU) and -16.1 points (euro area), consumer confidence remains well below its long-term average.",
+  "media": "Commission européenne",
+  "titre": "Latest business and consumer surveys",
+  "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Confiance +0,8 point",
+  "valeur": "0.8",
+  "extrait": "In December 2026, DG ECFIN's flash estimate of the consumer confidence indicator improved by 0.9 percentage points in the EU and by 0.8 percentage points in the euro area.",
+  "media": "Commission européenne",
+  "titre": "Latest business and consumer surveys",
+  "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "BCE taux 23 décembre (pour rappel)",
+  "valeur": "2,75",
+  "extrait": "seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE refi (pour rappel)",
+  "valeur": "2,90",
+  "extrait": "seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026.",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE 17 décembre (pour rappel)",
+  "valeur": "17 décembre",
+  "extrait": "La Banque centrale européenne (BCE) a relevé ses taux directeurs d'un quart de point ce jeudi 17 décembre 2026",
+  "media": "Boursorama",
+  "titre": "Immobilier : comment la hausse des taux de la BCE menace-t-elle la capacité d'emprunt des futurs acheteurs ?",
+  "url": "https://www.boursorama.com/immobilier/actualites/immobilier-comment-la-hausse-des-taux-de-la-bce-menace-t-elle-la-capacite-d-emprunt-des-futurs-acheteurs-ea27d8a00019cb17478b0fd040026e3e",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Fed fourchette (pour rappel)",
+  "valeur": "4 to 4-1/4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent (4 % à 4,25 %)",
+  "media": "Réserve fédérale",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed 9 décembre (pour rappel)",
+  "valeur": "9 décembre",
+  "extrait": "son taux d'intérêt directeur a été accru le 9 décembre à la fourchette 4 % - 4,25 %",
+  "media": "Boursorama",
+  "titre": "Politique monétaire américaine : Kevin Warsh en fait-il trop, pas assez ou juste ce qu'il faut ?",
+  "url": "https://www.boursorama.com/bourse/actualites/politique-monetaire-americaine-kevin-warsh-en-fait-il-trop-pas-assez-ou-juste-ce-qu-il-faut-b49c4720fd3dbc35ddce665592003584",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Fed 4,25",
+  "valeur": "4,25",
+  "extrait": "son taux d'intérêt directeur a été accru le 9 décembre à la fourchette 4 % - 4,25 %",
+  "media": "Boursorama",
+  "titre": "Politique monétaire américaine : Kevin Warsh en fait-il trop, pas assez ou juste ce qu'il faut ?",
+  "url": "https://www.boursorama.com/bourse/actualites/politique-monetaire-americaine-kevin-warsh-en-fait-il-trop-pas-assez-ou-juste-ce-qu-il-faut-b49c4720fd3dbc35ddce665592003584",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Warsh président Fed",
+  "valeur": "Kevin Warsh",
+  "extrait": "une Réserve fédérale américaine (Fed) plus restrictive que prévu sous la présidence de Kevin Warsh",
+  "media": "Allianz GI (Boursorama)",
+  "titre": "Or : des vents contraires à court terme, mais des fondamentaux toujours solides",
+  "url": "https://www.boursorama.com/bourse/actualites/or-des-vents-contraires-a-court-terme-mais-des-fondamentaux-toujours-solides-0ea2cc09ce13dd10afc9ec9cc209272f",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or achats banques centrales 42 %",
+  "valeur": "42",
+  "extrait": "Au troisième trimestre 2026, les achats d'or des banques centrales, déclarés et estimés, ont augmenté de 42 % sur un an",
+  "media": "Allianz GI (Boursorama)",
+  "titre": "Or : des vents contraires à court terme, mais des fondamentaux toujours solides",
+  "url": "https://www.boursorama.com/bourse/actualites/or-des-vents-contraires-a-court-terme-mais-des-fondamentaux-toujours-solides-0ea2cc09ce13dd10afc9ec9cc209272f",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Fischer Allianz GI",
+  "valeur": "Frederik Fischer",
+  "extrait": "Par Frederik Fischer, Gérant senior chez Allianz Global Investors",
+  "media": "Allianz GI (Boursorama)",
+  "titre": "Or : des vents contraires à court terme, mais des fondamentaux toujours solides",
+  "url": "https://www.boursorama.com/bourse/actualites/or-des-vents-contraires-a-court-terme-mais-des-fondamentaux-toujours-solides-0ea2cc09ce13dd10afc9ec9cc209272f",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "PCE mercredi 14h30",
+  "valeur": "14h30",
+  "extrait": "les investisseurs attendront mercredi 14h30 pour prendre connaissance des statistiques clés de l'économie américaine. Les États-Unis publieront l'indice PCE de novembre, la jauge d'inflation privilégiée par la Fed, ainsi que les données sur les dépenses de consommation et la croissance du PIB du troisième trimestre.",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Wall Street confiant avant l'inflation",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-confiant-avant-l-inflation-bfc37f1935b7319e34343ad36062e540",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "UKMTO deux incidents",
+  "valeur": "deux incidents",
+  "extrait": "L'agence britannique de sécurité maritime UKMTO a signalé deux incidents dans le détroit d'Ormuz dans la nuit de dimanche à lundi.",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Wall Street confiant avant l'inflation",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-confiant-avant-l-inflation-bfc37f1935b7319e34343ad36062e540",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "UKMTO pétrolier sans victime",
+  "valeur": "ni victime",
+  "extrait": "Ce second incident n'aurait causé ni victime ni impact à l'environnement, selon l'UKMTO.",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Wall Street confiant avant l'inflation",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-confiant-avant-l-inflation-bfc37f1935b7319e34343ad36062e540",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Neuf mois de conflit",
+  "valeur": "neuf mois",
+  "extrait": "les combats ne faiblissent pas après plus de neuf mois de conflit ouvert entre les Etats-Unis et l'Iran",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Wall Street confiant avant l'inflation",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-confiant-avant-l-inflation-bfc37f1935b7319e34343ad36062e540",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Gardiens deux pétroliers mines",
+  "valeur": "two",
+  "extrait": "Iran's Revolutionary Guard claimed two \"non-compliant\" oil tankers suffered explosions and severe fires after striking naval mines on Sunday",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Rubio non",
+  "valeur": "no",
+  "extrait": "Rubio, in a Fox News interview that aired Saturday, said \"no\" when asked whether the U.S. was any closer to resolving the conflict.",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "UKMTO 100 transits 72 heures",
+  "valeur": "100",
+  "extrait": "the U.S. facilitated \"more than 100 transits in the Strait of Hormuz over the past 72 hours\"",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Moyenne 138 navires",
+  "valeur": "138",
+  "extrait": "historical average of about 138 vessels a day",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Houthis Jeddah Khazeen",
+  "valeur": "Khazeen",
+  "extrait": "The Saudi-led Coalition to Support Legitimacy in Yemen said in an X post that a drone \"attacked\" the Khazeen gas company in Jeddah.",
+  "media": "CNBC",
+  "titre": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+  "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Saree menace ports",
+  "valeur": "Yahya Saree",
+  "extrait": "Houthi military spokesperson Yahya Saree said in a Telegram post that Jeddah and other Saudi Red Sea ports \"will be targets for our forces\"",
+  "media": "CNBC",
+  "titre": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+  "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Bovard ministre pétrole 80 % 48 h",
+  "valeur": "80",
+  "extrait": "Iran's parliament approved Hamid Bovard as oil minister. Per the Islamic Republic News Agency, he said more than 80% of damaged refinery capacity would be back on track within 48 hours.",
+  "media": "CNBC",
+  "titre": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+  "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Bovard 48",
+  "valeur": "48",
+  "extrait": "more than 80% of damaged refinery capacity would be back on track within 48 hours",
+  "media": "CNBC",
+  "titre": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+  "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+  "date": "2026-12-20"
+ },
+ {
+  "affirmation": "Pétrole excédent 2027",
+  "valeur": "excédent",
+  "extrait": "Les cours du pétrole évoluent sur de faibles variations, les investisseurs pariant sur un éventuel excédent d'offre l'année prochaine, alors même que les attaques contre des pétroliers se multiplient au Moyen-Orient.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Anthropic Nasdaq 100",
+  "valeur": "11",
+  "extrait": "L'action d'Anthropic a chuté de plus de 11% lundi, lors de son premier jour dans l'indice Nasdaq 100",
+  "media": "Reuters (Boursorama)",
+  "titre": "Anthropic s'effondre lors de son premier jour au Nasdaq 100, alors que le soutien lié à l'indice est mis à l'épreuve",
+  "url": "https://www.boursorama.com/bourse/actualites/anthropic-s-effondre-lors-de-son-premier-jour-au-nasdaq-100-alors-que-le-soutien-lie-a-l-indice-est-mis-a-l-epreuve-b058e99b5c7ac67a0a7b8d51554ecc2f",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Anthropic 12,8 Mds demande passive",
+  "valeur": "12,8",
+  "extrait": "son intégration pourrait ouvrir la voie à environ 12,8 milliards de dollars de demande passive, selon J.P. Morgan",
+  "media": "Reuters (Boursorama)",
+  "titre": "Anthropic s'effondre lors de son premier jour au Nasdaq 100, alors que le soutien lié à l'indice est mis à l'épreuve",
+  "url": "https://www.boursorama.com/bourse/actualites/anthropic-s-effondre-lors-de-son-premier-jour-au-nasdaq-100-alors-que-le-soutien-lie-a-l-indice-est-mis-a-l-epreuve-b058e99b5c7ac67a0a7b8d51554ecc2f",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Semi-conducteurs -2,3",
+  "valeur": "2,3",
+  "extrait": "Aux Etats-Unis, l'indice des semiconducteurs de Philadelphie cède 2,3%.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Kering +2,9",
+  "valeur": "2,9",
+  "extrait": "Dans le luxe, Kering a pris 2,9% malgré l'annonce par le géant français du luxe d'une dépréciation de sa participation dans Valentino.",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Paris ferme 24 décembre 14 h (agenda)",
+  "valeur": "14h00",
+  "extrait": "La Bourse de Paris fermera jeudi 24 décembre à 14h00 et Wall Street se contentera également d'une demi-séance ; Marchés fermés en Europe et aux Etats-Unis (25 décembre)",
+  "media": "ABC Bourse",
+  "titre": "AGENDA DU 21 AU 25 DECEMBRE: Le PCE américain, dernier grand rendez-vous économique avant Noël",
+  "url": "https://www.abcbourse.com/marches/newsContent/707904",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Agenda PCE PIB biens durables",
+  "valeur": "14h30",
+  "extrait": "Mercredi 23 décembre 2026 : 14h30 : Indice des prix PCE (Mensuel) (États-Unis) ; 14h30 : Croissance du PIB (Trimestriel) final (États-Unis) ; 14h30 : Commandes de biens durables (Mensuel) (États-Unis)",
+  "media": "AOF (Boursorama)",
+  "titre": "Agenda Macro Zonebourse : semaine du 21 au 25 décembre 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-21-au-25-decembre-2026-47c0409c803de9277c4ef45abd33af46",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Core PCE attendu 3,3",
+  "valeur": "3.3",
+  "extrait": "In next week's release, PCE is expected to rise by 3.3% for the 12 months through November, on a core basis (3,3)",
+  "media": "Reuters (Investing.com)",
+  "titre": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+  "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Plafonnement 1 807 € par demi-part",
+  "valeur": "1 807",
+  "extrait": "Son montant est fixé à 1 807 € par demi-part supplémentaire à compter de l'imposition des revenus de l'année 2025. Ce montant est divisé par deux pour les enfants dont la charge est également partagée entre les parents divorcés, séparés de droit ou de fait ou mariés soumis à imposition distincte",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Plafonnement art 197 I-2",
+  "valeur": "2 du I de l'article 197",
+  "extrait": "L'avantage maximum en impôt résultant de l'application du quotient familial attribué au titre des enfants à charge principale ou exclusive, qui s'ajoute à une part pour les contribuables célibataires, divorcés ou veufs, et à deux parts pour les contribuables soumis à imposition commune est mentionné au premier alinéa du 2 du I de l'article 197 du CGI",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Double liquidation",
+  "valeur": "premier terme",
+  "extrait": "une double liquidation de l'impôt est opérée : premier terme : impôt calculé dans les conditions de droit commun, en retenant le nombre de parts correspondant à la situation et aux charges de famille du contribuable ; second terme : impôt calculé sur une part si le contribuable est célibataire, divorcé, séparé ou veuf (conjoint ou partenaire décédé avant le 1er janvier de l'année d'imposition), ou sur deux parts s'il est marié, lié par un PACS ou veuf (conjoint ou partenaire décédé au cours de l'année d'imposition) et soumis à imposition commune. Le montant ainsi obtenu est ensuite diminué de la somme des plafonds en impôt résultant des demi-parts ou quarts de part additionnelles. Si le premier terme est inférieur au second, le plafonnement est applicable et l'impôt à retenir correspond donc au second terme.",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Parent isolé 4 262 €",
+  "valeur": "4 262",
+  "extrait": "L'avantage maximal en impôt procuré par cette part de quotient familial attachée au premier enfant à charge est mentionné au deuxième alinéa du 2 du I de l'article 197 du CGI. Son montant est fixé à 4 262 € à compter de l'imposition des revenus de l'année 2025.",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Parent isolé part entière art 194 II",
+  "valeur": "part entière",
+  "extrait": "Les contribuables qui vivent seuls et supportent [...] bénéficient d'une part entière de quotient familial pour le premier d'entre eux, conformément au II de l'article 194 du CGI",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Garde alternée 2 131 €",
+  "valeur": "2 131",
+  "extrait": "L'avantage maximum en impôt accordé à chacune de ces demi-parts est égal à la moitié de l'avantage maximal en impôt procuré par la part attachée au premier enfant à charge, soit 2 131 € (4 262 € / 2).",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Demi-part vivant seul 1 079 €",
+  "valeur": "1 079",
+  "extrait": "L'avantage maximal en impôt procuré par la demi-part supplémentaire aux contribuables mentionnés au III-B-2 § 90 est fixé à 1 079 € au titre de l'imposition des revenus de l'année 2025 (CGI, art. 197, I-2-al. 3).",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "BOFiP 07/04/2026",
+  "valeur": "07/04/2026",
+  "extrait": "Date de début de publication du BOI : 07/04/2026 Identifiant juridique : BOI-IR-LIQ-20-20-20",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Corrections affectant le montant de l'impôt brut - Plafonnement des effets du quotient familial",
+  "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Service-public 1 807",
+  "valeur": "1 807",
+  "extrait": "L'avantage maximal accordé pour chaque demi-part supplémentaire est limité à 1 807 €.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Quotient familial d'un couple marié ou pacsé",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2705",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Barème revenus 2025",
+  "valeur": "11 600",
+  "extrait": "Barème pour l'imposition sur les revenus 2025 : N'excédant pas 11 600 € 0 % ; Supérieure à 11 600 € et inférieure ou égale à 29 579 € 11 % ; Supérieure à 29 579 € et inférieure ou égale à 84 577 € 30 % ; Supérieure à 84 577 € et inférieure ou égale à 181 917 € 41 % ; Supérieure à 181 917 € 45 %",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Détermination de l'impôt brut",
+  "url": "https://bofip.impots.gouv.fr/bofip/2491-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Barème 29 579",
+  "valeur": "29 579",
+  "extrait": "Supérieure à 11 600 € et inférieure ou égale à 29 579 € 11 % ; Supérieure à 29 579 € et inférieure ou égale à 84 577 € 30 %",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Détermination de l'impôt brut",
+  "url": "https://bofip.impots.gouv.fr/bofip/2491-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Barème 84 577",
+  "valeur": "84 577",
+  "extrait": "Supérieure à 29 579 € et inférieure ou égale à 84 577 € 30 % ; Supérieure à 84 577 € et inférieure ou égale à 181 917 € 41 % ; Supérieure à 181 917 € 45 %",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Détermination de l'impôt brut",
+  "url": "https://bofip.impots.gouv.fr/bofip/2491-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Barème indexation 0,9 % LF 2026 art 4",
+  "valeur": "0,9",
+  "extrait": "L'article 4 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 indexe les limites des tranches de revenus du barème de l'impôt sur le revenu sur l'évolution de l'IPC hors tabac de 2025 par rapport à 2024, soit 0,9 %.",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Détermination de l'impôt brut",
+  "url": "https://bofip.impots.gouv.fr/bofip/2491-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "LF 2026 19 février",
+  "valeur": "19 février 2026",
+  "extrait": "loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+  "media": "BOFiP",
+  "titre": "IR - Liquidation - Calcul de l'impôt - Détermination de l'impôt brut",
+  "url": "https://bofip.impots.gouv.fr/bofip/2491-PGP.html",
+  "date": "2026-04-07"
+ },
+ {
+  "affirmation": "Calcul tranche 11 %",
+  "valeur": "1 977,69",
+  "extrait": "calcul : (29 579 - 11 600) x 0,11 = 17 979 x 0,11 = 1 977,69",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul QF 50 000",
+  "valeur": "50 000",
+  "extrait": "calcul : 150 000 / 3 = 50 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul 30 % sur 20 421",
+  "valeur": "6 126,30",
+  "extrait": "calcul : (50 000 - 29 579) x 0,30 = 20 421 x 0,30 = 6 126,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul impôt par part 8 103,99",
+  "valeur": "8 103,99",
+  "extrait": "calcul : 1 977,69 + 6 126,30 = 8 103,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul premier terme 24 311,97",
+  "valeur": "24 311,97",
+  "extrait": "calcul : 8 103,99 x 3 = 24 311,97",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul QF 75 000",
+  "valeur": "75 000",
+  "extrait": "calcul : 150 000 / 2 = 75 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul 30 % sur 45 421",
+  "valeur": "13 626,30",
+  "extrait": "calcul : (75 000 - 29 579) x 0,30 = 45 421 x 0,30 = 13 626,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul par part 15 603,99",
+  "valeur": "15 603,99",
+  "extrait": "calcul : 1 977,69 + 13 626,30 = 15 603,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul 2 parts 31 207,98",
+  "valeur": "31 207,98",
+  "extrait": "calcul : 15 603,99 x 2 = 31 207,98",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul plafond 3 614",
+  "valeur": "3 614",
+  "extrait": "calcul : 2 x 1 807 = 3 614",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul second terme 27 593,98",
+  "valeur": "27 593,98",
+  "extrait": "calcul : 31 207,98 - 3 614 = 27 593,98",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul avantage brut 6 896,01",
+  "valeur": "6 896,01",
+  "extrait": "calcul : 31 207,98 - 24 311,97 = 6 896,01",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul surcoût 3 282,01",
+  "valeur": "3 282,01",
+  "extrait": "calcul : 27 593,98 - 24 311,97 = 3 282,01",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Calcul seuil approx 71 500",
+  "valeur": "71 500",
+  "extrait": "calcul : le plafonnement s'applique à partir d'environ 71 500 € de revenu net imposable (71 463 €) pour un couple avec deux enfants",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question QF 30 000",
+  "valeur": "30 000",
+  "extrait": "calcul : 60 000 / 2 = 30 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question 30 % sur 421",
+  "valeur": "126,30",
+  "extrait": "calcul : (30 000 - 29 579) x 0,30 = 421 x 0,30 = 126,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question premier terme 4 207,98",
+  "valeur": "4 207,98",
+  "extrait": "calcul : (1 977,69 + 126,30) x 2 = 2 103,99 x 2 = 4 207,98",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question par part 2 103,99",
+  "valeur": "2 103,99",
+  "extrait": "calcul : 1 977,69 + 126,30 = 2 103,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question 1 part 11 103,99",
+  "valeur": "11 103,99",
+  "extrait": "calcul : 1 977,69 + (60 000 - 29 579) x 0,30 = 1 977,69 + 9 126,30 = 11 103,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question 9 126,30",
+  "valeur": "9 126,30",
+  "extrait": "calcul : 30 421 x 0,30 = 9 126,30",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question second terme 6 841,99",
+  "valeur": "6 841,99",
+  "extrait": "calcul : 11 103,99 - 4 262 = 6 841,99",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Question surcoût 2 634,01",
+  "valeur": "2 634,01",
+  "extrait": "calcul : 6 841,99 - 4 207,98 = 2 634,01",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Press TV source Gardiens",
+  "valeur": "Press TV",
+  "extrait": "CNBC cites Iranian state media Press TV for this (Revolutionary Guard claim of two tankers hitting naval mines on Sunday)",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "UKMTO vraquier et pétrolier",
+  "valeur": "vraquier",
+  "extrait": "Le capitaine d'un vraquier a signalé que son navire avait été touché à l'arrière-tribord par un projectile non identifié provoquant un départ de feu ; le signalement du capitaine d'un pétrolier, touché à l'avant par un projectile inconnu",
+  "media": "Zonebourse (Boursorama)",
+  "titre": "Wall Street confiant avant l'inflation",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-confiant-avant-l-inflation-bfc37f1935b7319e34343ad36062e540",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Mêmes navires incertain",
+  "valeur": "unclear",
+  "extrait": "CNBC says it is unclear whether these are the same vessels the Revolutionary Guard referred to",
+  "media": "CNBC",
+  "titre": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Chambre vote puces",
+  "valeur": "Chambre des représentants",
+  "extrait": "La Chambre des représentants devrait se prononcer lundi sur un vaste projet de loi relatif au contrôle des exportations de puces",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bourse 23 décembre taux BCE en vigueur",
+  "valeur": "23 décembre",
+  "extrait": "à compter du 23 décembre 2026",
+  "media": "BCE",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Tech S&P plus de 1 %",
+  "valeur": "1%",
+  "extrait": "le compartiment des technologies de l'information du S&P 500 a gagné plus de 1%, grâce aux gains de Microsoft et Apple",
+  "media": "Reuters (Boursorama)",
+  "titre": "Wall Street termine en hausse pour la troisième séance consécutive",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-pour-la-troisieme-seance-consecutive-ef8aa7c369c1522efa60eadcdbcb7252",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Défense Stoxx 600",
+  "valeur": "Stoxx",
+  "extrait": "Le secteur technologique du Stoxx a perdu ses gains en fin de séance ; défense (+3,61%)",
+  "media": "Reuters (Boursorama)",
+  "titre": "L'Europe finit dans le vert, en quête de son rallye de Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or 21/12",
+  "valeur": "3 635,70",
+  "extrait": "Or (contrat févr. 2027) ; 3 635,70 $/once ; -1,14 % sur la séance ; cours du 21/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or 21/12 variation",
+  "valeur": "1,14",
+  "extrait": "Or (contrat févr. 2027) ; 3 635,70 $/once ; -1,14 % sur la séance ; cours du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-21"
+ }
+]
