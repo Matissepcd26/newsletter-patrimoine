@@ -1,0 +1,992 @@
+[
+ {
+  "affirmation": "CAC 40 clôture",
+  "valeur": "8 221,56",
+  "extrait": "CAC 40 ; 8 221,56 pts ; +0,82 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "+0,82",
+  "extrait": "CAC 40 ; 8 221,56 pts ; +0,82 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "S&P 500",
+  "valeur": "7 349,16",
+  "extrait": "S&P 500 ; 7 349,16 pts ; +0,66 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "S&P 500 var",
+  "valeur": "+0,66",
+  "extrait": "S&P 500 ; 7 349,16 pts ; +0,66 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Nasdaq",
+  "valeur": "25 017,28",
+  "extrait": "Nasdaq Composite ; 25 017,28 pts ; +0,52 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Nasdaq var",
+  "valeur": "+0,52",
+  "extrait": "Nasdaq Composite ; 25 017,28 pts ; +0,52 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Euro Stoxx 50",
+  "valeur": "6 160,26",
+  "extrait": "Euro Stoxx 50 ; 6 160,26 pts ; +0,65 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 var",
+  "valeur": "+0,65",
+  "extrait": "Euro Stoxx 50 ; 6 160,26 pts ; +0,65 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or",
+  "valeur": "3 635,70",
+  "extrait": "Or (contrat févr. 2027) ; 3 635,70 $/once ; -1,14 % sur la séance ; cours du 21/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or var",
+  "valeur": "-1,14",
+  "extrait": "Or (contrat févr. 2027) ; 3 635,70 $/once ; -1,14 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent",
+  "valeur": "90,62",
+  "extrait": "Brent (contrat févr. 2027) ; 90,62 $/baril ; +0,72 % sur la séance ; cours du 21/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent var",
+  "valeur": "+0,72",
+  "extrait": "Brent (contrat févr. 2027) ; 90,62 $/baril ; +0,72 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bitcoin",
+  "valeur": "44 990,98",
+  "extrait": "Bitcoin ; 44 990,98 $ ; -3,04 % sur la séance ; clôture du 21/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bitcoin var",
+  "valeur": "-3,04",
+  "extrait": "Bitcoin ; 44 990,98 $ ; -3,04 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0707",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0707 ; +0,03 % sur la séance ; taux du 21/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "EUR/USD var",
+  "valeur": "+0,03",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0707 ; +0,03 % sur la séance",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "QPFC taux 12 %",
+  "valeur": "12",
+  "extrait": "En application du deuxième alinéa du a quinquies du I de l' article 219 du CGI , la quote-part représentative de frais et charges est égale à 12 %. Ce taux s'applique pour les exercices clos à compter du 31 décembre 2012.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "QPFC assiette brute",
+  "valeur": "montant brut",
+  "extrait": "la quote-part représentative de frais et charges est assise sur le montant brut des plus-values de cession de titres imposables au taux de 0 % réalisées au cours d'un exercice considéré",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "Taux 0 % PVLT nette titres de participation",
+  "valeur": "0",
+  "extrait": "Le montant des plus-values nettes à long terme afférentes aux titres de participation mentionnés au troisième alinéa du a quinquies du I de l' article 219 du code général des impôts (CGI) fait l'objet d'une imposition séparée au taux de 0 %, sous réserve de la réintégration au résultat imposable d'une quote-part de frais et charges.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "Compensation PV/MV même exercice",
+  "valeur": "compensation",
+  "extrait": "Les entreprises procèdent à la compensation des plus et moins-values à long terme relevant du taux de 0 % réalisées au cours du même exercice.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "Fait générateur QPFC = PV nette",
+  "valeur": "plus-value nette",
+  "extrait": "La réalisation d’une plus-value nette à long terme afférente à des titres de participation au cours de l’exercice considéré, telle que définie au I § 50 , constitue le fait générateur de la réintégration d'une quote-part de frais et charges imposable au taux normal de l'impôt sur les sociétés.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "MV nette à 0 % non reportable",
+  "valeur": "dix exercices",
+  "extrait": "le montant ne peut être imputé ni sur les moins-values à long terme constatées au cours des dix exercices antérieurs (y compris celles dégagées sur des éléments relevant du taux de 8 % ou de 0 %, ces dernières n'étant plus reportables ou imputables)",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/4948-PGP.html",
+  "date": "2024-04-03"
+ },
+ {
+  "affirmation": "Définition titres de participation (3 catégories, 5 % droits de vote)",
+  "valeur": "5",
+  "extrait": "les titres de participation au sens strict, c’est-à-dire les parts ou actions revêtant ce caractère sur le plan comptable ; les actions acquises en exécution d’une offre publique d’achat ou d’échange dont l’entreprise détentrice est l’initiatrice, si ces actions ou titres sont inscrits en comptabilité au compte de titres de participations ou à une subdivision spéciale d’un compte de titres quelle que soit, dans ce dernier cas, leur qualification comptable ; les titres ouvrant droit au régime des sociétés mères et filiales ( CGI, art. 145 et CGI, art. 216 ; BOI-IS-BASE-10-10-10 ) si ces actions ou titres sont inscrits en comptabilité au compte de titres de participation ou à une subdivision spéciale d’un compte de titres quelle que soit, dans ce dernier cas, leur qualification comptable et si la société mère détient au moins 5 % des droits de vote de la société émettrice.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Détention deux ans (art. 39 duodecies)",
+  "valeur": "deux ans",
+  "extrait": "Il est rappelé que, conformément aux dispositions de l’ article 39 duodecies du CGI , pour bénéficier du régime des plus-values à long terme, les actifs cédés doivent être détenus depuis au moins deux ans.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Exclusion sociétés à prépondérance immobilière non cotées",
+  "valeur": "a sexies-0 bis",
+  "extrait": "les dispositions du a sexies-0 bis du I de l’ article 219 du CGI excluent du régime des plus-values et moins-values à long terme les plus-values ou moins-values afférentes à des titres de sociétés à prépondérance immobilière non cotées présentant le caractère de titres de participation.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Exclusion ETNC (art. 238-0 A)",
+  "valeur": "238-0 A",
+  "extrait": "le régime des plus-values ou moins-values à long terme cesse de s’appliquer à la plus-value ou moins-value provenant de la cession de titres de sociétés établies dans un État ou territoire non coopératif au sens de l’ article 238-0 A du CGI",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Exclusions non limitatives (gestion de portefeuille, OPC...)",
+  "valeur": "40",
+  "extrait": "40 Sans que cette liste soit limitative, sont exclus du régime du long terme en raison de leur nature les titres suivants.",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Actualité BOFiP loi 2026-103 art 15",
+  "valeur": "2026-103",
+  "extrait": "Actualité liée : 22/07/2026 : BIC - IS - Sécurisation du régime des plus-values à long terme (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 15)",
+  "media": "BOFiP",
+  "titre": "BOI-IS-BASE-20-20-10-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/8397-PGP.html",
+  "date": "2026-07-22"
+ },
+ {
+  "affirmation": "Taux normal IS 25 %",
+  "valeur": "25",
+  "extrait": "le taux normal de l'impôt sur les sociétés est abaissé progressivement pour atteindre 25 % en 2022",
+  "media": "BOFiP",
+  "titre": "BOI-IS-LIQ-10",
+  "url": "https://bofip.impots.gouv.fr/bofip/2066-PGP.html",
+  "date": "2020-06-10"
+ },
+ {
+  "affirmation": "Exemple PV ligne A",
+  "valeur": "1 200 000",
+  "extrait": "2 000 000 - 800 000 = 1 200 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple MV ligne B",
+  "valeur": "400 000",
+  "extrait": "500 000 - 900 000 = -400 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple PV nette",
+  "valeur": "800 000",
+  "extrait": "1 200 000 - 400 000 = 800 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple QPFC",
+  "valeur": "144 000",
+  "extrait": "12 % x 1 200 000 = 144 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple IS",
+  "valeur": "36 000",
+  "extrait": "25 % x 144 000 = 36 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple taux effectif net",
+  "valeur": "4,5",
+  "extrait": "36 000 / 800 000 = 4,5 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple taux effectif brut",
+  "valeur": "3",
+  "extrait": "36 000 / 1 200 000 = 3 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple erreur QPFC sur net",
+  "valeur": "96 000",
+  "extrait": "12 % x 800 000 = 96 000 ; 25 % x 96 000 = 24 000 ; écart 36 000 - 24 000 = 12 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple IS erreur",
+  "valeur": "24 000",
+  "extrait": "25 % x 96 000 = 24 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple écart",
+  "valeur": "12 000",
+  "extrait": "36 000 - 24 000 = 12 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT Investing concordant",
+  "valeur": "4,565",
+  "extrait": "21/12/2026 / 4,565 / 4,529 / 4,582 / 4,524 / +0.91%",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation France 10 ans – Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "CAC 40 AFP, +67,25 points",
+  "valeur": "67,25",
+  "extrait": "Le CAC 40 a pris 0,82 % à 8.221,56 points, en hausse de 67,25 points.",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci recul 21/12",
+  "valeur": "3,75",
+  "extrait": "Vinci a lâché 3,75 % à 113,00 euros",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Vinci cours",
+  "valeur": "113,00",
+  "extrait": "Vinci a lâché 3,75 % à 113,00 euros",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Eiffage recul",
+  "valeur": "2,18",
+  "extrait": "Eiffage 2,18 % à 109,90 euros",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Eiffage cours",
+  "valeur": "109,90",
+  "extrait": "Eiffage 2,18 % à 109,90 euros",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Détente risque France après passage du budget",
+  "valeur": "risque France",
+  "extrait": "certaine détente du +risque France+ … après le passage du budget",
+  "media": "AFP via Boursorama",
+  "titre": "La Bourse de Paris termine en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Europe Francfort Milan Londres",
+  "valeur": "1,26",
+  "extrait": "Paris a pris 0,82 %, Francfort 1,26 %, Milan 1,13 % et Londres 0,64 %.",
+  "media": "AFP via Boursorama",
+  "titre": "Les Bourses européennes terminent en hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-terminent-en-hausse-b635f300fff0c5c1a51bf1fcd795a332",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Dow Jones",
+  "valeur": "0,45",
+  "extrait": "Le Dow Jones a gagné 0,45 %, l'indice Nasdaq est parvenu à avancer de 0,52 %",
+  "media": "AFP via Boursorama",
+  "titre": "Wall Street termine en hausse, séance mitigée pour les puces électroniques",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-seance-mitigee-pour-les-puces-electroniques-691d1df194741cb698a9cb10d132f301",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "T-note 10 ans US",
+  "valeur": "5,01",
+  "extrait": "le rendement à échéance dix ans des emprunts de l'État américain se tendait à 5,01 %",
+  "media": "AFP via Boursorama",
+  "titre": "Wall Street termine en hausse, séance mitigée pour les puces électroniques",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-seance-mitigee-pour-les-puces-electroniques-691d1df194741cb698a9cb10d132f301",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Congrès contrôle exportations puces",
+  "valeur": "puces",
+  "extrait": "une série de mesures pour accentuer le contrôle des exportations de puces électroniques",
+  "media": "AFP via Boursorama",
+  "titre": "Wall Street termine en hausse, séance mitigée pour les puces électroniques",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-seance-mitigee-pour-les-puces-electroniques-691d1df194741cb698a9cb10d132f301",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "PCE novembre mercredi",
+  "valeur": "PCE",
+  "extrait": "Les investisseurs attendent mercredi les chiffres du PCE du mois de novembre",
+  "media": "AFP via Boursorama",
+  "titre": "Wall Street termine en hausse, séance mitigée pour les puces électroniques",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-seance-mitigee-pour-les-puces-electroniques-691d1df194741cb698a9cb10d132f301",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Or Fed restrictive",
+  "valeur": "Fed",
+  "extrait": "Gold has been pummeled recently by a hawkish Federal Reserve and elevated interest rate hike expectations.",
+  "media": "Investing.com",
+  "titre": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
+  "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "90,61",
+  "extrait": "Brent crude futures settled at $90.61 a barrel, up 0.66%, or 59 cents",
+  "media": "Reuters via Investing.com",
+  "titre": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent règlement var",
+  "valeur": "0,66",
+  "extrait": "Brent crude futures settled at $90.61 a barrel, up 0.66%, or 59 cents",
+  "media": "Reuters via Investing.com",
+  "titre": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Brent facteur attaques Houthis",
+  "valeur": "Houthis",
+  "extrait": "attacks on tankers in the Middle East and by Yemen's Iran-aligned Houthis on Saudi oil and gas facilities",
+  "media": "Reuters via Investing.com",
+  "titre": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bitcoin sorties ETF",
+  "valeur": "902",
+  "extrait": "U.S. spot Bitcoin ETFs recorded about $902 million in net outflows during the week ended December 18.",
+  "media": "Investing.com",
+  "titre": "Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "BCE hausse 25 pb, taux 2,75/2,90/3,15 effet 23/12",
+  "valeur": "2.75%",
+  "extrait": "The Governing Council decided to raise the three key ECB interest rates by 25 basis points. Accordingly, the interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will be increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE 25 pb",
+  "valeur": "25",
+  "extrait": "The Governing Council decided to raise the three key ECB interest rates by 25 basis points.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE taux MRO",
+  "valeur": "2.90",
+  "extrait": "will be increased to 2.75%, 2.90% and 3.15% respectively",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE taux prêt marginal",
+  "valeur": "3.15",
+  "extrait": "will be increased to 2.75%, 2.90% and 3.15% respectively",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE pas d'engagement",
+  "valeur": "not pre-committing",
+  "extrait": "The Governing Council is not pre-committing to a particular rate path.",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Fed hausse 4-4,25",
+  "valeur": "4 to 4-1/4",
+  "extrait": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed 4",
+  "valeur": "4",
+  "extrait": "to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed 4,25",
+  "valeur": "4-1/4",
+  "extrait": "to 4 to 4-1/4 percent",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Fed vote 12-0",
+  "valeur": "12-0",
+  "extrait": "approved the following statement for release by a 12-0 vote",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve issues FOMC statement",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09"
+ },
+ {
+  "affirmation": "Core PCE attendu 0,2 % / 3,4 %",
+  "valeur": "3.4%",
+  "extrait": "Economists now expect core PCE to have risen 0.2% in November, which would nudge the annual rate up to 3.4%",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Core PCE mensuel",
+  "valeur": "0.2%",
+  "extrait": "Economists now expect core PCE to have risen 0.2% in November",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Cible Fed 2 %",
+  "valeur": "2%",
+  "extrait": "further away from the Fed's target of 2%",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Dollar huit semaines",
+  "valeur": "eight-week",
+  "extrait": "its eight-week winning streak appeared to slow down",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Chambre vote 331-0",
+  "valeur": "331-0",
+  "extrait": "The US House of Representatives voted 331-0 to back tighter export controls over advanced chips, after the Senate unanimously passed the legislation early on Sunday.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Vote 331",
+  "valeur": "331",
+  "extrait": "voted 331-0",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Maison Blanche pas de réponse",
+  "valeur": "Trump",
+  "extrait": "The bill will next move to US President Donald Trump's desk, although the White House did not immediately answer whether he plans to sign it.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Pays-Bas Japon",
+  "valeur": "Netherlands",
+  "extrait": "It would also force allies such as the Netherlands and Japan to restrict sales of chip-making equipment to China, or face unilateral US restrictions on their equipment.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Meeks citation",
+  "valeur": "Meeks",
+  "extrait": "said Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Asie -1,3 %",
+  "valeur": "1.3%",
+  "extrait": "MSCI's broadest index of Asia-Pacific shares outside Japan was down 1.3%.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Nikkei -0,4 Kospi -2",
+  "valeur": "0.4%",
+  "extrait": "Japan's Nikkei stock index declined 0.4% while South Korea's Kospi Index shed more than 2%.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Kospi 2",
+  "valeur": "2%",
+  "extrait": "South Korea's Kospi Index shed more than 2%.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Futures Nasdaq -0,4",
+  "valeur": "0.4%",
+  "extrait": "Nasdaq futures declined 0.4% while the S&P 500 futures were 0.1% weaker.",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Futures Euro Stoxx +0,2",
+  "valeur": "0.2%",
+  "extrait": "the pan-region Euro Stoxx 50 futures were up 0.2%",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Agenda mardi confiance conso US",
+  "valeur": "consumer confidence",
+  "extrait": "Key developments that could influence markets on Tuesday: - UK Q3 GDP - US consumer confidence",
+  "media": "Reuters via Euronext",
+  "titre": "Morning Bid: Congress turns up the heat on the AI trade",
+  "url": "https://live.euronext.com/en/financial-news/morning-bid-congress-turns-heat-ai-trade",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Heure 10 h NY = 16 h Paris",
+  "valeur": "16 h 00",
+  "extrait": "10 h 00 à New York = 16 h 00 à Paris",
+  "media": "outils.py",
+  "titre": "HEURES_NY",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Heure 8 h 30 NY = 14 h 30 Paris",
+  "valeur": "14 h 30",
+  "extrait": "8 h 30 à New York = 14 h 30 à Paris",
+  "media": "outils.py",
+  "titre": "HEURES_NY",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Vinci révision perspectives 2026 LF 2027",
+  "valeur": "perspectives 2026",
+  "extrait": "Révision des perspectives 2026 suite à l’adoption de la loi de finances française 2027",
+  "media": "Vinci (communiqué relayé par 24matins)",
+  "titre": "Révision des perspectives 2026 suite à l’adoption de la loi de finances française 2027",
+  "url": "https://www.24matins.fr/pr/revision-des-perspectives-2026-suite-a-ladoption-de-la-loi-de-finances-francaise-2027",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Sénat dons familiaux 50 000 -> 70 000",
+  "valeur": "70 000",
+  "extrait": "en portant de 50 000 à 70 000 euros le plafond de l’exonération temporaire de dons familiaux et en supprimant les conditions d’âge",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat dons 50 000",
+  "valeur": "50 000",
+  "extrait": "de 50 000 à 70 000 euros",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat pensions plafond 1 000 €",
+  "valeur": "1 000",
+  "extrait": "le Sénat a abaissé à 1 000 euros par foyer fiscal le plafond d’abattement de 10 % sur les pensions",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat pensions 10 %",
+  "valeur": "10",
+  "extrait": "plafond d’abattement de 10 % sur les pensions",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat pensions 3,671 Md",
+  "valeur": "3,671",
+  "extrait": "représentant un montant de près de 3,671 milliards d’euros",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat LMNP logements déjà loués",
+  "valeur": "LMNP",
+  "extrait": "La réforme du LMNP s’appliquera aux logements déjà mis en location",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat surtaxe IS 5,7 Md",
+  "valeur": "5,7",
+  "extrait": "une hausse du taux de la surtaxe d’impôt sur les sociétés (IS) pour atteindre 5,7 milliards d’euros, soit une hausse de 700 millions d’euros",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat surtaxe 700 M",
+  "valeur": "700",
+  "extrait": "soit une hausse de 700 millions d’euros",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat 49.3 11 et 14 décembre",
+  "valeur": "113",
+  "extrait": "Le texte sur lequel le Gouvernement a engagé sa responsabilité les 11 et 14 décembre 2026 reprend 113 articles dans la rédaction adoptée par le Sénat.",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Sénat déficit 5,4 %",
+  "valeur": "5,4",
+  "extrait": "atteignant 5,4 % contre 5 % promis lors de la promulgation de la loi de finances initiale",
+  "media": "Sénat",
+  "titre": "Projet de loi de finances pour 2027 – nouvelle lecture",
+  "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Saisine Conseil constitutionnel",
+  "valeur": "Conseil constitutionnel",
+  "extrait": "Budget 2027 : les mesures que les sénateurs s'apprêtent à contester devant le Conseil constitutionnel",
+  "media": "Public Sénat",
+  "titre": "Budget 2027 : les mesures que les sénateurs s'apprêtent à contester devant le Conseil constitutionnel",
+  "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Exemple question PV 1 000 000 MV 1 200 000 net -200 000",
+  "valeur": "200 000",
+  "extrait": "1 000 000 - 1 200 000 = -200 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple question PV",
+  "valeur": "1 000 000",
+  "extrait": "1 000 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple question MV",
+  "valeur": "1 200 000",
+  "extrait": "1 200 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple prix A",
+  "valeur": "2 000 000",
+  "extrait": "prix 2 000 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple prix revient A",
+  "valeur": "800 000",
+  "extrait": "800 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple prix B",
+  "valeur": "500 000",
+  "extrait": "500 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple prix revient B",
+  "valeur": "900 000",
+  "extrait": "900 000",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple détention 30 %",
+  "valeur": "30",
+  "extrait": "30 % des droits de vote",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Fed 4,25 conversion",
+  "valeur": "4,25",
+  "extrait": "4-1/4 percent = 4,25 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT var pb Investing",
+  "valeur": "+4,1",
+  "extrait": "21/12/2026 / 4,565 ; 18/12/2026 / 4,524 → 4,565 - 4,524 = 0,041 soit +4,1 pb",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation France 10 ans – Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund Investing",
+  "valeur": "3,2041",
+  "extrait": "Dec 21, 2026 / 3.2041 / 3.1791 / 3.2169 / 3.1743 / +0.84% ; Dec 18, 2026 / 3.1774",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund var Investing",
+  "valeur": "+2,7",
+  "extrait": "3.2041 - 3.1774 = 0,0267 soit +2,7 pb",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Spread OAT-Bund Investing",
+  "valeur": "136",
+  "extrait": "4,565 - 3,2041 = 1,3609 soit 136 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Variation spread",
+  "valeur": "1,4",
+  "extrait": "4,1 - 2,7 = 1,4 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT niveau arrondi",
+  "valeur": "4,57",
+  "extrait": "21/12/2026 / 4,565 arrondi à 4,57",
+  "media": "Investing.com",
+  "titre": "Rendement Obligation France 10 ans – Données historiques",
+  "url": "https://fr.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Bund niveau arrondi",
+  "valeur": "3,20",
+  "extrait": "3.2041 arrondi à 3,20",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-21"
+ }
+]
