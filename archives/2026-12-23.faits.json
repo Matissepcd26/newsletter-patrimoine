@@ -1,0 +1,776 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 22/12",
+  "valeur": "8 267,09",
+  "extrait": "CAC 40 ; 8 267,09 pts ; +0,55 % sur la séance ; clôture du 22/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "+0,55",
+  "extrait": "CAC 40 : +0,55 %, à 8 267,09 points",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 318,07",
+  "extrait": "S&P 500 ; 7 318,07 pts ; -0,42 % sur la séance ; clôture du 22/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-0,42",
+  "extrait": "S&P 500: -0.42% (-31.07 points) to 7,318.09",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street finit en baisse, inquiétude sur l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-finit-en-baisse-inquietude-sur-l-ia-5aad6539eea4a7a5a78ec3806d8089f0",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 745,98",
+  "extrait": "Nasdaq Composite ; 24 745,98 pts ; -1,08 % sur la séance ; clôture du 22/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-1,08",
+  "extrait": "Nasdaq Composite: -1.08% (-271.30 points) to 24,745.98",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street finit en baisse, inquiétude sur l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-finit-en-baisse-inquietude-sur-l-ia-5aad6539eea4a7a5a78ec3806d8089f0",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 173,03",
+  "extrait": "Euro Stoxx 50 ; 6 173,03 pts ; +0,21 % sur la séance ; clôture du 22/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "EUR/USD référence BCE",
+  "valeur": "1,0690",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0690 ; -0,16 % sur la séance ; taux du 22/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,16",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0690 ; -0,16 % sur la séance",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 22/12",
+  "valeur": "4,65",
+  "extrait": "Dec 22, 2026 4.654 +1.95% ; Dec 21, 2026 4.565",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "OAT variation pb",
+  "valeur": "8,9",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,654 - 4,565 = 0,089 point",
+  "url": "calcul",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3,23",
+  "extrait": "Dec 22, 2026 3.2275 +0.73% ; Dec 21, 2026 3.2041 ; Bund allemand à 10 ans : 3,23 %",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bund variation pb",
+  "valeur": "2,3",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,2275 - 3,2041 = 0,0234 point",
+  "url": "calcul",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "143",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,654 - 3,2275 = 1,4265 point, soit environ 143 pb",
+  "url": "calcul",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Or règlement février",
+  "valeur": "3 607,30",
+  "extrait": "US gold futures for February delivery settled 0.8% lower at $3,607.30 [3 607,30 $]",
+  "media": "Kitco (Reuters)",
+  "titre": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-hits-more-three-week-low-energy-driven-inflation-fears-lift",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "0,8",
+  "extrait": "US gold futures for February delivery settled 0.8% lower at $3,607.30",
+  "media": "Kitco (Reuters)",
+  "titre": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-hits-more-three-week-low-energy-driven-inflation-fears-lift",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "93,90",
+  "extrait": "Brent crude futures settled at $93.90 a barrel, rising $3.29, or 3.6%",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil prices up more than 3% on escalating Middle East attacks",
+  "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "3,6",
+  "extrait": "Brent crude futures settled at $93.90 a barrel, rising $3.29, or 3.6%",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil prices up more than 3% on escalating Middle East attacks",
+  "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bitcoin clôture 0h UTC",
+  "valeur": "47 971,75",
+  "extrait": "Bitcoin ; 47 971,75 $ ; +6,63 % sur la séance ; clôture du 22/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "+6,63",
+  "extrait": "Bitcoin ; 47 971,75 $ ; +6,63 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bitcoin hausse Anthropic Coin Metrics",
+  "valeur": "8",
+  "extrait": "The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics. rallied Tuesday evening after Anthropic published research showing that quantum computing does not pose an immediate threat",
+  "media": "CNBC",
+  "titre": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+  "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Nvidia baisse",
+  "valeur": "4,6",
+  "extrait": "Nvidia: -4.6%, after S&P lowered its rating for the group to \"AA-\"",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street finit en baisse, inquiétude sur l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-finit-en-baisse-inquietude-sur-l-ia-5aad6539eea4a7a5a78ec3806d8089f0",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "AMD baisse",
+  "valeur": "5,8",
+  "extrait": "AMD: -5.8% ; Semiconductor index (.SOX): -4.6%",
+  "media": "Boursorama (Reuters)",
+  "titre": "Wall Street finit en baisse, inquiétude sur l'IA",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-finit-en-baisse-inquietude-sur-l-ia-5aad6539eea4a7a5a78ec3806d8089f0",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Soitec baisse",
+  "valeur": "8,42",
+  "extrait": "Soitec : -8,42 % ; ASML : -3,20 % ; STMicroelectronics : -3,77 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "ASML baisse",
+  "valeur": "3,20",
+  "extrait": "ASML : -3,20 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Banques européennes",
+  "valeur": "0,78",
+  "extrait": "Banques : +0,78 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Conference Board décembre",
+  "valeur": "92,2",
+  "extrait": "Confiance des consommateurs américains (Conference Board) : 92,2 en décembre, contre 102,4 en novembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Conference Board novembre",
+  "valeur": "102,4",
+  "extrait": "Confiance des consommateurs américains (Conference Board) : 92,2 en décembre, contre 102,4 en novembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit dans le vert avec les banques et la défense",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Treasury 10 ans",
+  "valeur": "5,009",
+  "extrait": "10-year: unchanged at 5.009%. It had crossed 5% on Monday",
+  "media": "Boursorama (Reuters)",
+  "titre": "Titres du Trésor : les rendements américains restent modérés, la hausse du pétrole compensant la baisse des actions",
+  "url": "https://www.boursorama.com/bourse/actualites/titres-du-tresor-les-rendements-americains-restent-moderes-la-hausse-du-petrole-compensant-la-baisse-des-actions-cf94be79305dc55403068eb3f65be0a7",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "FedWatch hausse janvier",
+  "valeur": "82,7",
+  "extrait": "Probability of a hike of at least 25 bp at the January meeting: 82.7% (CME FedWatch), unchanged from Monday",
+  "media": "Boursorama (Reuters)",
+  "titre": "Titres du Trésor : les rendements américains restent modérés, la hausse du pétrole compensant la baisse des actions",
+  "url": "https://www.boursorama.com/bourse/actualites/titres-du-tresor-les-rendements-americains-restent-moderes-la-hausse-du-petrole-compensant-la-baisse-des-actions-cf94be79305dc55403068eb3f65be0a7",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Hausses Fed 2027 LSEG",
+  "valeur": "54",
+  "extrait": "Markets price roughly 54 bp of hikes for 2027 (LSEG data)",
+  "media": "Boursorama (Reuters)",
+  "titre": "Titres du Trésor : les rendements américains restent modérés, la hausse du pétrole compensant la baisse des actions",
+  "url": "https://www.boursorama.com/bourse/actualites/titres-du-tresor-les-rendements-americains-restent-moderes-la-hausse-du-petrole-compensant-la-baisse-des-actions-cf94be79305dc55403068eb3f65be0a7",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "BCE taux de dépôt",
+  "valeur": "2,75",
+  "extrait": "les taux d'intérêt de la facilité de dépôt, des opérations principales de refinancement et de la facilité de prêt marginal seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE refi",
+  "valeur": "2,90",
+  "extrait": "relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE prêt marginal",
+  "valeur": "3,15",
+  "extrait": "relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE hausse 25 pb",
+  "valeur": "25",
+  "extrait": "augmenter les trois taux d'intérêt directeurs de la BCE de 25 points de base",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE projection inflation",
+  "valeur": "3,1",
+  "extrait": "l'inflation totale devrait s'établir en moyenne à 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "BCE objectif",
+  "valeur": "2",
+  "extrait": "stabilisation de l'inflation au niveau de son objectif de 2 % à moyen terme",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/decisions-de-politique-monetaire-29",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "PCE publication",
+  "valeur": "8 h 30",
+  "extrait": "At 8:30 a.m. ET on Dec. 23, the government will release November's personal consumption expenditures (8 h 30)",
+  "media": "Yahoo Finance (The Motley Fool)",
+  "titre": "This Week's Most Important Economic Report Comes Out Tomorrow. Here's What's at Stake for 2027.",
+  "url": "https://finance.yahoo.com/economy/policy/articles/weeks-most-important-economic-report-145303879.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "PCE octobre",
+  "valeur": "3,8",
+  "extrait": "It cites October's PCE at 3.8% year over year and core at 3.3%",
+  "media": "CNBC",
+  "titre": "Stock futures fall as release of Fed's preferred inflation gauge looms: Live updates",
+  "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "PCE core octobre",
+  "valeur": "3,3",
+  "extrait": "October's PCE at 3.8% year over year and core at 3.3%",
+  "media": "CNBC",
+  "titre": "Stock futures fall as release of Fed's preferred inflation gauge looms: Live updates",
+  "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Nowcast Cleveland Fed PCE",
+  "valeur": "3,7",
+  "extrait": "The same estimate puts the annual rate at 3.7%, down from 3.8% in October (Cleveland Fed)",
+  "media": "Yahoo Finance (The Motley Fool)",
+  "titre": "This Week's Most Important Economic Report Comes Out Tomorrow. Here's What's at Stake for 2027.",
+  "url": "https://finance.yahoo.com/economy/policy/articles/weeks-most-important-economic-report-145303879.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Houthis attaques / IRGC quatre pétroliers",
+  "valeur": "four",
+  "extrait": "Iran's Revolutionary Guard Corps said four tankers were on fire after being hit by explosives ; The Saudi government did not respond immediately to a request for comment",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil prices jump more than 3% on escalating Middle East attacks",
+  "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Trump pas de plan contre l'Iran",
+  "valeur": "0,5",
+  "extrait": "Oil prices fell on Wednesday after U.S. President Donald Trump said there were no plans to attack Iran. Brent crude futures fell 48 cents, or 0.5%, to $93.42 a barrel by 0150 GMT",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil prices fall slightly after Trump says no Iran attack plan",
+  "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Brent ce matin",
+  "valeur": "93,42",
+  "extrait": "Brent crude futures fell 48 cents, or 0.5%, to $93.42 a barrel by 0150 GMT",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil prices fall slightly after Trump says no Iran attack plan",
+  "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Loi chips Chambre unanime",
+  "valeur": "331",
+  "extrait": "The House vote was unanimous, with 331 votes cast. The bills still need Donald Trump's signature",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "Wall Street plombée par les puces et le moral des ménages",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-plombee-par-les-puces-et-le-moral-des-menages-523c34c8744f0935ce7655972554501a",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "ASML Chine 20 %",
+  "valeur": "20",
+  "extrait": "ASML, which earns about 20% of its revenue in China ; TrendForce says the law could prompt Beijing to tighten rare earth export restrictions again",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "États-Unis-Chine : le Congrès américain menace la trêve commerciale",
+  "url": "https://www.boursorama.com/bourse/actualites/etats-unis-chine-le-congres-americain-menace-la-treve-commerciale-00c68408254652ff1a1e245e08f59652",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Wall Street clôture jeudi 19 h",
+  "valeur": "19",
+  "extrait": "Wall Street closes at 19:00 Paris time on Thursday and stays closed Friday",
+  "media": "Boursorama (Zonebourse)",
+  "titre": "Wall Street plombée par les puces et le moral des ménages",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-plombee-par-les-puces-et-le-moral-des-menages-523c34c8744f0935ce7655972554501a",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Budget 2027 saisines CC",
+  "valeur": "21 décembre",
+  "extrait": "Saisines du Conseil constitutionnel : Lundi 21 décembre 2026 ; six saisines : trois par des députés, deux par des sénateurs et une par le Premier ministre",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs - 17e législature - Assemblée nationale",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Budget 2027 adopté 18 décembre",
+  "valeur": "18 décembre",
+  "extrait": "dans les conditions prévues à l'article 45, alinéa 4, de la Constitution le 18 décembre 2026",
+  "media": "Assemblée nationale",
+  "titre": "Projet de loi de finances pour 2027 - Dossiers législatifs - 17e législature - Assemblée nationale",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Sénat 20 % deux ans",
+  "valeur": "20",
+  "extrait": "Le Sénat a adopté le 24 novembre ... ramener le taux global à 20 % pour les biens détenus depuis plus de deux ans ... ventes réalisées à compter du 1er janvier 2028",
+  "media": "Idéal Investisseur",
+  "titre": "Plus-values immobilières : le Sénat vote la fin des abattements et envisage une taxation à 20 %",
+  "url": "https://www.ideal-investisseur.fr/impots-droits/plus-values-immobilieres-le-senat-vote-la-fin-des-abattements-et-envisage-une-taxation-a-20-34087.html",
+  "date": "2026-11-26"
+ },
+ {
+  "affirmation": "Tokenisation recommandations",
+  "valeur": "2028",
+  "extrait": "Il sera amélioré avec l'extension progressive des heures d'ouverture dès 2027 et un règlement en continu en 2028. ; Il appelle à cet égard à une pérennisation du régime Pilote",
+  "media": "Banque de France",
+  "titre": "Le groupe stratégique Innovation et Tokenisation publie ses recommandations pour renforcer la compétitivité européenne dans la finance tokenisée",
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/le-groupe-strategique-innovation-et-tokenisation-publie-ses-recommandations-pour-renforcer-la",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "150 VC abattement IR 6 %",
+  "valeur": "6",
+  "extrait": "6 % pour chaque année de détention au-delà de la cinquième et jusqu'à la vingt-et-unième ; 4 % au terme de la vingt-deuxième année de détention",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC abattement IR 4 %",
+  "valeur": "4",
+  "extrait": "4 % au terme de la vingt-deuxième année de détention",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC exonération IR 22 ans",
+  "valeur": "22",
+  "extrait": "l'exonération d'impôt sur le revenu est acquise au-delà d'un délai de détention de vingt-deux ans (22)",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC PS 1,65 %",
+  "valeur": "1,65",
+  "extrait": "1,65 % pour chaque année de détention au-delà de la cinquième et jusqu'à la vingt-et-unième ; 1,60 % pour la vingt-deuxième année de détention ; 9 % pour chaque année au-delà de la vingt-deuxième",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC PS 1,60 %",
+  "valeur": "1,60",
+  "extrait": "1,60 % pour la vingt-deuxième année de détention",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC PS 9 %",
+  "valeur": "9",
+  "extrait": "9 % pour chaque année au-delà de la vingt-deuxième",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC exonération PS 30 ans",
+  "valeur": "30",
+  "extrait": "l'exonération des prélèvements sociaux est acquise au-delà d'un délai de détention de trente ans (30)",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC périodes de douze mois",
+  "valeur": "douze mois",
+  "extrait": "Les délais de possession doivent être calculés par périodes de douze mois depuis la date d'acquisition jusqu'à la date de cession",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC principe",
+  "valeur": "cinquième",
+  "extrait": "La plus-value brute réalisée sur les biens ou droits immobiliers est réduite d'un abattement pour chaque année de détention au-delà de la cinquième en application du I de l'article 150 VC",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "150 VC cessions depuis 1er septembre 2014",
+  "valeur": "1er septembre 2014",
+  "extrait": "rates apply to sales from 1 September 2014 (cessions réalisées à compter du 1er septembre 2014)",
+  "media": "BOFiP",
+  "titre": "BOI-RFPI-PVI-20-20",
+  "url": "https://bofip.impots.gouv.fr/bofip/292-PGP.html",
+  "date": "2023-07-18"
+ },
+ {
+  "affirmation": "Taux IR PV immo 19 %",
+  "valeur": "19",
+  "extrait": "La plus-value immobilière, après déduction du ou des abattements, est imposée à l'impôt sur le revenu au taux de 19 %.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-value immobilière",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Taux PS PV immo 17,2 %",
+  "valeur": "17,2",
+  "extrait": "Vous devez payer des prélèvements sociaux au taux de 17,2 %.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-value immobilière",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Taxe PV > 50 000",
+  "valeur": "50 000",
+  "extrait": "Une taxe supplémentaire s'applique en cas de plus-value imposable supérieure à 50 000 €. Le taux varie de 2 % à 6 % selon le montant de la plus-value réalisée.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-value immobilière",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Taxe PV taux 2 à 6 %",
+  "valeur": "2 % à 6 %",
+  "extrait": "Le taux varie de 2 % à 6 % selon le montant de la plus-value réalisée.",
+  "media": "Service-public.fr",
+  "titre": "Impôt sur le revenu - Plus-value immobilière",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Exemple PV brute",
+  "valeur": "80 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "hypothèse de l'exemple",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 12 ans années au-delà",
+  "valeur": "7",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "12 - 5 = 7",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple abattement IR",
+  "valeur": "42",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "7 x 6 % = 42 %",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple abattement PS",
+  "valeur": "11,55",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "7 x 1,65 % = 11,55 %",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple base IR",
+  "valeur": "46 400",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "80 000 x 58 % = 46 400",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple base PS",
+  "valeur": "70 760",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "80 000 x 88,45 % = 70 760",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple IR",
+  "valeur": "8 816",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "46 400 x 19 % = 8 816",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple PS",
+  "valeur": "12 170,72",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "70 760 x 17,2 % = 12 170,72",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple total",
+  "valeur": "20 986,72",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "8 816 + 12 170,72 = 20 986,72",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans base IR",
+  "valeur": "51 200",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "6 x 6 % = 36 % ; 80 000 x 64 % = 51 200",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans abattement IR",
+  "valeur": "36",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "6 x 6 % = 36 %",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans base PS",
+  "valeur": "72 080",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "6 x 1,65 % = 9,9 % ; 80 000 x 90,1 % = 72 080",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans abattement PS",
+  "valeur": "9,9",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "6 x 1,65 % = 9,9 %",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans IR+PS",
+  "valeur": "22 125,76",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "9 728 + 12 397,76 = 22 125,76",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans IR",
+  "valeur": "9 728",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "51 200 x 19 % = 9 728",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 11 ans PS",
+  "valeur": "12 397,76",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "72 080 x 17,2 % = 12 397,76",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple écart",
+  "valeur": "1 139,04",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "22 125,76 - 20 986,72 = 1 139,04",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 58 %",
+  "valeur": "58",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "100 - 42 = 58",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Exemple 88,45 %",
+  "valeur": "88,45",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "100 - 11,55 = 88,45",
+  "url": "calcul",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Élargissement écart OAT-Bund",
+  "valeur": "6,6",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "8,9 - 2,34 = 6,56 pb, soit environ 6,6",
+  "url": "calcul",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Cumul abattements IR",
+  "valeur": "100",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "16 x 6 % + 4 % = 100 %",
+  "url": "calcul",
+  "date": "2026-12-23"
+ }
+]
