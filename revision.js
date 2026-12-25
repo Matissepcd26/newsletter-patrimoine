@@ -115,5 +115,11 @@ const Revision = (() => {
     else if (montree && (ev.key === "1" || ev.key === "2")) juger(ev.key === "1" ? "revoir" : "su");
   }
 
-  return {analyser, vue, demarrer, touche, question: d => questions[d] || null};
+  // Pour l'accueil. shortcut : une édition pas encore lue compte comme une question nouvelle (vrai pour le format actuel) ; exact après une visite de Réviser
+  function bilan(entrees) {
+    const avec = entrees.filter(e => questions[e.date] !== 0), n = v => avec.filter(e => etats[e.date]?.etat === v).length;
+    return {revoir: n("revoir"), sues: n("su"), nouvelles: avec.filter(e => !etats[e.date]).length};
+  }
+
+  return {analyser, vue, demarrer, touche, bilan, question: d => questions[d] || null};
 })();

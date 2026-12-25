@@ -173,27 +173,39 @@ function ligne(e, q = "") {
     <span class="quoi"><strong>${surligne(e.focus, q)}</strong><span>${second}</span></span><span class="theme">${echap(e.theme)}</span></a></li>`;
 }
 
-// Aujourd'hui : la dernière édition, sa fiche du jour et le cadran de la semaine
+// Aujourd'hui : les questions du matin. Qu'y a-t-il de neuf, que retenir, que réviser, qu'est-ce qui a bougé ?
 function aujourdhui() {
   if (!entrees.length) return `<div class="entete"><h1>${erreur ? "Archives indisponibles" : "Le Coffre est prêt"}</h1>
     <p class="intro">${erreur ? "Les archives n'ont pas pu être chargées. Vérifie la connexion, puis réessaie." : "La première édition arrivera demain matin et apparaîtra ici, avec sa fiche Focus."}</p></div>
     ${erreur ? `<button class="btn" type="button" id="reessayer">Réessayer</button>` : ""}`;
-  const e = entrees[0];
+  const e = entrees[0], ecart = Math.round((new Date(isoLocal() + "T12:00:00") - new Date(e.date + "T12:00:00")) / 864e5);
+  const fraicheur = window.DEMO_PUBLIQUE ? "" : ecart <= 0 ? ", édition du jour" : ecart === 1 ? ", édition d'hier" : `, il y a ${ecart} jours`;
+  const b = Revision.bilan(entrees), total = b.revoir + b.sues + b.nouvelles || 1;
+  const compteurs = [["revoir", "À revoir", b.revoir], ["su", "Je savais", b.sues], ["nouvelles", "Nouvelles", b.nouvelles]];
   return `<div class="jour">
     <section class="jour-edition" aria-labelledby="titre-jour">
-      <p class="date">${jourLong(e)}</p>
+      <p class="date">${jourLong(e)}${fraicheur}</p>
       <h1 id="titre-jour">${titreEdito(e)}</h1>
       <ul class="essentiel" id="essentiel" aria-label="L'essentiel"></ul>
-      <div class="actions"><a class="btn primaire" href="#/n/${e.date}">Lire l'édition</a><a class="lien" href="#/n/${e.date}/focus">Aller à la fiche Focus</a></div>
-      ${entrees.length > 1 ? `<div class="recentes"><div class="tete"><h2>Éditions précédentes</h2><a class="lien" href="#/archives">Toutes les archives</a></div>
-        <ul class="registre">${entrees.slice(1, 6).map(x => ligne(x)).join("")}</ul></div>` : ""}
+      <div class="actions"><a class="btn primaire" href="#/n/${e.date}">Lire l'édition</a><a class="lien preuves" id="preuves-jour" href="#/n/${e.date}/verifs" hidden></a></div>
     </section>
-    <aside class="jour-cote" aria-label="Fiche du jour et thèmes de la semaine">
-      <div class="focus-jour"><p class="etiquette">Focus du jour : ${echap(e.theme)}</p><h2>${echap(e.focus)}</h2>
+    <aside class="jour-cote" aria-label="Fiche Focus et révision">
+      <div class="focus-jour"><p class="etiquette">Focus${ecart <= 0 ? " du jour" : ""} : ${echap(e.theme)}</p><h2>${echap(e.focus)}</h2>
         <p class="question" id="question-jour">Principe, texte de référence, exemple chiffré et piège d'examen.</p>
         <div class="actions"><a class="btn primaire" href="#/n/${e.date}/focus">Lire la fiche</a><a class="btn" id="reviser-jour" href="#/reviser/${e.date}" hidden>Réviser la question</a></div></div>
-      <div class="cadran-semaine" id="cadran-semaine">${cadranSemaine()}<div class="cadran-centre" id="cadran-centre" aria-live="polite"></div></div>
-    </aside></div>`;
+      <section class="revision-jour" aria-labelledby="titre-revision">
+        <div class="tete"><h2 id="titre-revision">Révision</h2><a class="btn" href="#/reviser">${b.revoir + b.sues ? "Reprendre" : "Commencer"}</a></div>
+        <div class="compteurs">${compteurs.map(([c, l, n]) => `<p class="${c}"><span>${l}</span><strong>${n}</strong></p>`).join("")}</div>
+        <div class="repartition" role="img" aria-label="${b.revoir} à revoir, ${b.sues} sues, ${b.nouvelles} nouvelles">${compteurs.slice(0, 2).map(([c, , n]) => `<i class="${c}" style="width: ${(n / total * 100).toFixed(1)}%"></i>`).join("")}</div>
+      </section>
+    </aside>
+    <section class="marches-jour" id="marches-jour" aria-labelledby="titre-marches" hidden></section>
+    ${entrees.length > 1 ? `<section class="recentes" aria-labelledby="titre-recentes"><div class="tete"><h2 id="titre-recentes">Éditions précédentes</h2><a class="lien" href="#/archives">Toutes les archives</a></div>
+      <ul class="registre">${entrees.slice(1, 6).map(x => ligne(x)).join("")}</ul></section>` : ""}
+    <section class="programme-jour" aria-labelledby="titre-programme"><div class="tete"><h2 id="titre-programme">Programme de la semaine</h2></div>
+      <p class="note">Un thème par jour. Le chiffre sous chaque jour compte ses fiches parues ; choisis un jour pour les voir.</p>
+      <div class="cadran-semaine" id="cadran-semaine">${cadranSemaine()}<div class="cadran-centre" id="cadran-centre" aria-live="polite"></div></div></section>
+  </div>`;
 }
 
 async function initJour() {
@@ -206,9 +218,15 @@ async function initJour() {
     const t = document.createElement("template"); t.innerHTML = essentiel?.html || "";
     const puces = [...t.content.querySelectorAll("li")].map(li => `<li${/^Rectificatif/.test(li.textContent) ? ' class="rectif"' : ""}>${li.innerHTML}</li>`);
     if (!puces.length) { t.innerHTML = ed.sections.find(s => /^L.édito/.test(s.titre))?.html || ""; const p = t.content.querySelector("p"); if (p) puces.push(`<li>${echap(p.textContent.slice(0, 260))}${p.textContent.length > 260 ? " …" : ""}</li>`); }
-    if ($("#essentiel")) $("#essentiel").innerHTML = puces.join("");
-    if (ed.question && $("#question-jour")) { $("#question-jour").textContent = `Question d'examen : ${ed.question}`; $("#reviser-jour").hidden = false; }
+    if ($("#essentiel")) { $("#essentiel").innerHTML = puces.join(""); typographie($("#essentiel")); }
+    if (ed.question && $("#question-jour")) { $("#question-jour").textContent = insecables(`Question d'examen : ${ed.question}`); $("#reviser-jour").hidden = false; }
+    const k = ed.sections.findIndex(s => /^Les marchés/.test(s.titre));
+    if (k >= 0) remplirMarches(e.date, ed.sections[k].html, `s${k}`); // même ancre que la rubrique dans le lecteur
   } catch { $("#essentiel")?.remove(); }
+  try {
+    const f = await (await fetch(`archives/${e.date}.faits.json`)).json(), p = $("#preuves-jour");
+    if (p && f.length) { p.innerHTML = `${icone("check")}<span>${pluriel(f.length, "fait vérifié", "faits vérifiés")}</span>`; p.hidden = false; }
+  } catch {}
 }
 
 // Le cadran de la semaine : sept secteurs, un thème de fiche par jour ; l'aiguille indique le secteur choisi
@@ -353,12 +371,16 @@ async function chargerEdition(date, ancre) {
       }).join("")}${verifications(faits)}</div>`;
     rectificatifs(date);
     observerSommaire();
-    if (ancre === "focus") document.getElementById("focus")?.scrollIntoView({block: "start"});
+    typographie(zone);
+    if (ancre) document.getElementById(ancre)?.scrollIntoView({block: "start"});
   } catch {
     zone.innerHTML = `<div class="vide"><strong>Cette édition n'a pas pu être chargée</strong><p>Vérifie la connexion, puis réessaie.</p><button class="btn" type="button" id="reessayer">Réessayer</button></div>`;
   }
 }
 
+// Typographie française à l'affichage : les archives n'ont que des espaces simples, d'où des « ? », « : » ou « % » seuls en début de ligne
+const insecables = t => t.replace(/ ([?!;])/g, "\u202f$1").replace(/ :/g, "\u00a0:").replace(/(\d) (?=\d{3}(?!\d)|%|€)/g, "$1\u202f");
+function typographie(racine) { const w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT); for (let n; (n = w.nextNode());) n.data = insecables(n.data); }
 const colorerVariations = s => s.replace(/(^|[\s(])([+\u2212\u2013-]\s?\d[\d\u202f\u00a0 ]*(?:,\d+)?\s?(?:%|pb))/g, (_, avant, v) => `${avant}<span class="${v[0] === "+" ? "hausse" : "baisse"}">${v}</span>`);
 function marches(html) {
   const t = document.createElement("template"); t.innerHTML = html;
@@ -370,6 +392,29 @@ function marches(html) {
   }).join("")}</tbody>`;
   ul.replaceWith(table);
   return t.innerHTML;
+}
+
+// Les marchés du jour en chiffres, pour l'accueil. Lignes de la forme « CAC 40 : 8 355,68 pts, +1,07 % (clôture du 23/12) … »
+const sens = v => /^\+/.test(v) ? "hausse" : /^[\u2212\u2013-]/.test(v) ? "baisse" : "neutre";
+function chiffresMarches(html) {
+  const t = document.createElement("template"); t.innerHTML = html;
+  const lignes = [...t.content.querySelectorAll("li")].map(li => {
+    const s = li.textContent, k = s.indexOf(" : "), reste = s.slice(k + 3);
+    const niveau = k > 0 && reste.match(/^\s*\d[\d\u202f\u00a0 ]*(?:,\d+)?(?:\s?(?:pts|%|\$\/once|\$|€))?/)?.[0].trim();
+    if (!niveau) return null;
+    const variation = reste.slice(reste.indexOf(niveau) + niveau.length).match(/[+\u2212\u2013-]?\s?\d[\d\u202f\u00a0]*(?:,\d+)?\s?(?:%|pb)/)?.[0].trim() || "";
+    return {nom: s.slice(0, k).trim(), niveau, variation};
+  }).filter(Boolean);
+  return {lignes, quand: t.content.textContent.match(/clôture (?:du )?(\d{1,2}(?:\/\d{1,2}| [a-zéû]+))/)?.[1], lecture: t.content.querySelector("ul ~ p")?.textContent.trim() || ""};
+}
+function remplirMarches(date, html, ancre) {
+  const m = chiffresMarches(html), zone = $("#marches-jour");
+  if (!zone || !m.lignes.length) return;
+  zone.innerHTML = `<div class="tete"><h2 id="titre-marches">Marchés${m.quand ? `<span class="date">, clôture du ${m.quand}</span>` : ""}</h2>
+      <a class="lien" href="#/n/${date}/${ancre}">${m.lignes.length > 6 ? `Les ${m.lignes.length} valeurs` : "Le détail"}</a></div>
+    <ul class="tuiles">${m.lignes.slice(0, 6).map(l => `<li><span class="nom">${echap(l.nom)}</span><strong>${echap(l.niveau)}</strong>${l.variation ? `<span class="var ${sens(l.variation)}">${echap(l.variation)}</span>` : ""}</li>`).join("")}</ul>
+    ${m.lecture ? `<p class="lecture-marches">${echap(m.lecture)}</p>` : ""}`;
+  zone.hidden = false; zone.closest(".jour")?.classList.add("avec-marches");
 }
 
 function verifications(f) {

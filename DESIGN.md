@@ -21,7 +21,7 @@
 ## Structure
 - **Ordinateur** : rail fixe de 88 px, libellés toujours visibles, trait d'or sur la rubrique active. L'aiguille du logo tourne vers la rubrique ouverte.
 - **Téléphone** (moins de 860 px) : barre du haut (logo, À propos, thème) et barre d'onglets en bas, qui respecte la zone de sécurité de l'iPhone.
-- **Vues** : Aujourd'hui, Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
+- **Vues** : Aujourd'hui (l'édition et sa fraîcheur, la fiche Focus, la révision en cours, les marchés du jour, les éditions précédentes, le programme de la semaine), Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
 - **États** : squelette pendant le chargement, état vide qui dit quoi faire, erreur avec un bouton Réessayer.
 
 ## Fichiers
