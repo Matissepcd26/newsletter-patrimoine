@@ -1,20 +1,33 @@
-# Le Coffre : direction artistique
+# Le Coffre : système de design
 
-**Idée** : la salle des coffres d'une banque privée. Chaque édition du Café Patrimoine est rangée comme un dépôt : on ouvre le coffre avec sa clé, on consulte les fiches, et chaque chiffre est accompagné de sa preuve.
+**Idée** : la salle des coffres d'une banque privée. On ouvre le coffre avec sa clé, on consulte les fiches, et chaque chiffre garde sa preuve. Le cadran gradué et son aiguille or sont le seul ornement, et ils servent toujours à se repérer.
 
-## Principes
-- **Confiance d'abord** : chaque édition affiche ses sources, l'extrait exact qui justifie chaque chiffre et les contrôles passés.
-- **Registre** : chiffres en Geist Mono à chasse fixe, filets fins, densité modérée.
-- **Cadran de coffre** : anneaux concentriques or en CSS (`repeating-radial-gradient`) sur les seuls panneaux encre (entrée, fiche du jour). Aucune image décorative.
-- **Contraste maximal** : encre presque noire sur blanc, ou l'inverse en mode sombre. Les actions principales et l'onglet actif sont en encre pleine.
-- **Un seul signal** : l'or, réservé aux repères (thème du jour, aiguille du cadran, jours d'édition, liens).
+## Direction
+- **Produit** : les archives privées d'une newsletter patrimoniale quotidienne, pour un étudiant en M2 qui lit le matin et révise ensuite.
+- **Caractère** : exact, feutré, studieux.
+- **Monde** : la salle des coffres (cadran, laiton, registres, fiches).
+- **Moments** : le cadran de la semaine sur l'accueil, la carte de révision, le grand cadran de l'entrée qui fait un tour complet à l'ouverture.
+- **Signature** : le trait d'or, une aiguille ou un repère de 3 px qui marque où l'on est (rubrique active, jour choisi, sommaire, progression).
 
-## Système
-- Couleurs : neutres zinc (`--bg`, `--surface`, `--line`), encre (`--primary`, `--vault`), or (`--signal` sur fond sombre, `--accent` pour le texte). Thème automatique, clair ou sombre, au choix dans la barre latérale.
-- Barre latérale : rail de 72 px qui s'ouvre à 256 px au survol ou au clavier ; le contenu se décale au lieu d'être recouvert.
-- Typographie : Geist (texte et titres), Geist Mono (chiffres, dates).
-- Rayons : cartes 12 px, champs 10 px, boutons et filtres en pilule.
-- Mouvement : un fondu de 0,35 s à l'arrivée d'une vue, désactivé si le système demande moins d'animations.
+## Règles
+- **Couleurs** : une rampe de neutres, trois rôles de texte (`--text`, `--text-2`, `--muted`) et un seul accent, l'or : `--or` pour le texte et les repères, `--or-vif` sur les panneaux encre. Vert et rouge seulement pour les variations de marché et les erreurs. Tous les textes passent le contraste AA dans les deux thèmes.
+- **Profondeur** : paliers de surface et filets en thème sombre, ombres neutres et légères en thème clair. Pas de dégradé de teinte, pas de halo.
+- **Typographie** : Geist pour le texte et les titres, Geist Mono pour les dates, compteurs et chiffres. Poids 400 à 600, casse de phrase partout, pas d'italique d'emphase, pas de capitales espacées. Polices hébergées dans `polices/`.
+- **Espace** : grille de 4 px. Rayons : champs 10 px, cartes 14 px, panneaux 18 px. Aucun bouton en pilule.
+- **Icônes** : Phosphor (regular), en sprite SVG dans `index.html`, 18 px, couleur du texte.
+- **Mouvement** : une seule courbe, `cubic-bezier(.22, 1, .36, 1)`, de 120 à 320 ms, sur `transform` et `opacity` seulement. Les animations s'arrêtent si le système en demande moins.
+- **Textes** : aucun tiret long, aucun point d'exclamation, pas de point final sur les libellés courts.
+
+## Structure
+- **Ordinateur** : rail fixe de 88 px, libellés toujours visibles, trait d'or sur la rubrique active. L'aiguille du logo tourne vers la rubrique ouverte.
+- **Téléphone** (moins de 860 px) : barre du haut (logo, À propos, thème) et barre d'onglets en bas, qui respecte la zone de sécurité de l'iPhone.
+- **Vues** : Aujourd'hui, Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
+- **États** : squelette pendant le chargement, état vide qui dit quoi faire, erreur avec un bouton Réessayer.
+
+## Fichiers
+- `styles.css` : jetons (`:root`) et composants.
+- `design-tokens.json` : les mêmes valeurs, extraites de `styles.css`.
+- `design-preview.html` : les jetons et les composants réels du site, dans les deux thèmes.
 
 ## Accès
 La clé d'accès est vérifiée par son empreinte SHA-256 dans `app.js`. Le prénom et l'email restent dans le navigateur. C'est une porte personnelle, pas une protection : le dépôt et le site sont publics.

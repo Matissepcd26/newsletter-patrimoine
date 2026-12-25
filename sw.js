@@ -1,6 +1,7 @@
 // Le Coffre : réseau d'abord (contenu frais), copie locale si hors ligne.
-const CACHE = "coffre-v4";
-self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "index.html", "styles.css", "app.js", "modele.js", "logo.svg"]))));
+const CACHE = "coffre-v5";
+const FICHIERS = ["./", "index.html", "styles.css", "app.js", "revision.js", "modele.js", "logo.svg", "polices/geist.woff2", "polices/geist-mono.woff2"];
+self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS))));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x))))));
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;

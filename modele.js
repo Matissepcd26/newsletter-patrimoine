@@ -97,10 +97,10 @@ const segments = (nom, libelle, options) => `<div class="champ">${libelle}<div c
   `<label><input type="radio" name="${nom}" value="${v}">${l}</label>`).join("")}</div></div>`;
 const caseACocher = (nom, libelle) => `<label class="check"><input type="checkbox" name="${nom}">${libelle}</label>`;
 const ligneOrdre = t => `<li data-r="${echap(t)}"><label class="check"><input type="checkbox" name="rubrique" value="${echap(t)}" ${OPTIONNELLES.includes(t) ? "" : "checked disabled"}>${t}</label>
-  <span class="fleches"><button type="button" data-monter aria-label="Monter ${echap(t)}"><i class="ph ph-caret-up"></i></button><button type="button" data-descendre aria-label="Descendre ${echap(t)}"><i class="ph ph-caret-down"></i></button></span></li>`;
+  <span class="fleches"><button type="button" data-monter aria-label="Monter ${echap(t)}"><svg class="i" style="transform: rotate(90deg)" aria-hidden="true"><use href="#i-caret-left"/></svg></button><button type="button" data-descendre aria-label="Descendre ${echap(t)}"><svg class="i" style="transform: rotate(90deg)" aria-hidden="true"><use href="#i-caret-right"/></svg></button></span></li>`;
 
 function vueModele() {
-  return `<h1>Modèle du mail</h1><p class="lead">Règle l'apparence, la longueur et l'ordre de la newsletter. L'aperçu suit chaque réglage. Une fois enregistré, le modèle est repris par la routine dans l'heure, puis appliqué à l'édition suivante, préparée chaque matin à 7 h 25.</p>
+  return `<div class="entete"><h1>Modèle du mail</h1><p class="intro">Règle l'apparence, la longueur et l'ordre de la newsletter. L'aperçu suit chaque réglage. Une fois enregistré, le modèle est repris par la routine dans l'heure, puis appliqué à l'édition suivante, préparée chaque matin à 6 h 30.</p></div>
   <div class="atelier" id="atelier"><form class="reglages" id="reglages" novalidate>
     <fieldset><legend>Envois</legend>
       <div class="champ">Jours de réception<div class="jours">${["L", "M", "M", "J", "V", "S", "D"].map((j, i) => `<label title="${JOURS[i]}"><input type="checkbox" name="jour" value="${i}">${j}</label>`).join("")}</div></div>
@@ -131,7 +131,7 @@ function vueModele() {
       <label class="champ">Sujets à suivre<input name="suivre" maxlength="300" placeholder="SCPI, PER, crypto, séparés par des virgules"></label>
       <label class="champ">Note pour la rédaction<textarea name="note" rows="3" maxlength="500" placeholder="Par exemple : plus d'exemples chiffrés, un ton plus direct"></textarea></label></fieldset>
     <div class="enregistrer"><label class="champ">Clé d'accès<input name="cle" type="password" autocomplete="current-password"></label>
-      <div class="actions"><button class="btn primary" type="submit"><i class="ph ph-floppy-disk"></i>Enregistrer</button><button class="btn" type="button" id="origine">Modèle d'origine</button></div>
+      <div class="actions"><button class="btn primaire" type="submit">Enregistrer</button><button class="btn" type="button" id="origine">Modèle d'origine</button></div>
       <p class="meta" id="etat-modele" role="status"></p></div>
   </form><div class="apercu"><iframe id="apercu" title="Aperçu du mail"></iframe></div></div>`;
 }

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Le Coffre, système de design</title>
+<link rel="stylesheet" href="styles.css">
+<script>try { const t = localStorage.getItem("coffre-theme"); if (t && t !== "auto") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<style>
+  .planche { display: grid; gap: 56px; max-width: 1120px; margin: 0 auto; padding: 40px 32px 96px; }
+  .planche > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .planche > header p { display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; }
+  .planche > header .i { width: 36px; height: 36px; }
+  .planche section > h2 { margin-bottom: 4px; font-size: 22px; }
+  .planche section > p { margin-bottom: 20px; color: var(--text-2); max-width: 68ch; }
+  .nuancier { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .nuance { overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-carte); background: var(--surface); }
+  .nuance i { display: block; height: 64px; border-bottom: 1px solid var(--line); }
+  .nuance p { display: grid; gap: 2px; padding: 8px 12px; font-size: 13px; font-weight: 500; }
+  .nuance code { font: 500 12px var(--mono); color: var(--muted); }
+  .echelle { display: grid; gap: 12px; }
+  .echelle div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: baseline; }
+  .echelle code { font: 500 12px var(--mono); color: var(--muted); }
+  .rangee { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .grille-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start; }
+  .cadre { display: grid; gap: 16px; padding: 24px; border: 1px solid var(--line); border-radius: var(--r-panneau); background: var(--surface); }
+  .signature { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; }
+  .signature .i { width: 96px; height: 96px; }
+  .trait { position: relative; padding-left: 16px; font-weight: 500; }
+  .trait::before { content: ""; position: absolute; left: 0; top: 2px; bottom: 2px; width: 3px; border-radius: 0 3px 3px 0; background: var(--or); }
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-archive" viewBox="0 0 256 256"><path d="M224,48H32A16,16,0,0,0,16,64V88a16,16,0,0,0,16,16v88a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V104a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48ZM208,192H48V104H208ZM224,88H32V64H224V88ZM96,136a8,8,0,0,1,8-8h48a8,8,0,0,1,0,16H104A8,8,0,0,1,96,136Z"/></symbol><symbol id="i-arrow-counter-clockwise" viewBox="0 0 256 256"><path d="M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z"/></symbol><symbol id="i-arrow-left" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></symbol><symbol id="i-bookmark-simple-fill" viewBox="0 0 256 256"><path d="M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Z"/></symbol><symbol id="i-bookmark-simple" viewBox="0 0 256 256"><path d="M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Zm0,177.57-51.77-32.35a8,8,0,0,0-8.48,0L72,209.57V48H184Z"/></symbol><symbol id="i-cards" viewBox="0 0 256 256"><path d="M184,72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V88A16,16,0,0,0,184,72Zm0,128H40V88H184V200ZM232,56V176a8,8,0,0,1-16,0V56H64a8,8,0,0,1,0-16H216A16,16,0,0,1,232,56Z"/></symbol><symbol id="i-caret-left" viewBox="0 0 256 256"><path d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z"/></symbol><symbol id="i-caret-right" viewBox="0 0 256 256"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-circle-half" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,16.37a86.4,86.4,0,0,1,16,3V212.67a86.4,86.4,0,0,1-16,3Zm32,9.26a87.81,87.81,0,0,1,16,10.54V195.83a87.81,87.81,0,0,1-16,10.54ZM40,128a88.11,88.11,0,0,1,80-87.63V215.63A88.11,88.11,0,0,1,40,128Zm160,50.54V77.46a87.82,87.82,0,0,1,0,101.08Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-flag" viewBox="0 0 256 256"><path d="M42.76,50A8,8,0,0,0,40,56V224a8,8,0,0,0,16,0V179.77c26.79-21.16,49.87-9.75,76.45,3.41,16.4,8.11,34.06,16.85,53,16.85,13.93,0,28.54-4.75,43.82-18a8,8,0,0,0,2.76-6V56A8,8,0,0,0,218.76,50c-28,24.23-51.72,12.49-79.21-1.12C111.07,34.76,78.78,18.79,42.76,50ZM216,172.25c-26.79,21.16-49.87,9.74-76.45-3.41-25-12.35-52.81-26.13-83.55-8.4V59.79c26.79-21.16,49.87-9.75,76.45,3.4,25,12.35,52.82,26.13,83.55,8.4Z"/></symbol><symbol id="i-info" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm16-40a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176ZM112,84a12,12,0,1,1,12,12A12,12,0,0,1,112,84Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-newspaper" viewBox="0 0 256 256"><path d="M88,112a8,8,0,0,1,8-8h80a8,8,0,0,1,0,16H96A8,8,0,0,1,88,112Zm8,40h80a8,8,0,0,0,0-16H96a8,8,0,0,0,0,16ZM232,64V184a24,24,0,0,1-24,24H32A24,24,0,0,1,8,184.11V88a8,8,0,0,1,16,0v96a8,8,0,0,0,16,0V64A16,16,0,0,1,56,48H216A16,16,0,0,1,232,64Zm-16,0H56V184a23.84,23.84,0,0,1-1.37,8H208a8,8,0,0,0,8-8Z"/></symbol><symbol id="i-printer" viewBox="0 0 256 256"><path d="M214.67,72H200V40a8,8,0,0,0-8-8H64a8,8,0,0,0-8,8V72H41.33C27.36,72,16,82.77,16,96v80a8,8,0,0,0,8,8H56v32a8,8,0,0,0,8,8H192a8,8,0,0,0,8-8V184h32a8,8,0,0,0,8-8V96C240,82.77,228.64,72,214.67,72ZM72,48H184V72H72ZM184,208H72V160H184Zm40-40H200V152a8,8,0,0,0-8-8H64a8,8,0,0,0-8,8v16H32V96c0-4.41,4.19-8,9.33-8H214.67c5.14,0,9.33,3.59,9.33,8Zm-24-52a12,12,0,1,1-12-12A12,12,0,0,1,200,116Z"/></symbol><symbol id="i-sign-out" viewBox="0 0 256 256"><path d="M120,216a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H56V208h56A8,8,0,0,1,120,216Zm109.66-93.66-40-40a8,8,0,0,0-11.32,11.32L204.69,120H112a8,8,0,0,0,0,16h92.69l-26.35,26.34a8,8,0,0,0,11.32,11.32l40-40A8,8,0,0,0,229.66,122.34Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b0b0d"/><circle cx="32" cy="32" r="20" fill="none" stroke="#f5f5f4" stroke-opacity=".28" stroke-width="2"/><circle cx="32" cy="32" r="12.5" fill="none" stroke="#f5f5f4" stroke-width="3"/><path d="M32 12v8" stroke="#ffb547" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="32" r="3.5" fill="#ffb547"/></symbol></svg>
+<main class="planche">
+  <header><p><svg class="i" aria-hidden="true"><use href="#logo"/></svg>Le Coffre, système de design</p>
+    <button class="btn" type="button" id="bascule"><svg class="i" aria-hidden="true"><use href="#i-circle-half"/></svg>Changer de thème</button></header>
+
+  <section><h2>Couleurs</h2><p>Une rampe de neutres, trois rôles de texte et un seul accent, l'or. Vert et rouge ne servent qu'aux variations de marché et aux erreurs. Les valeurs sont lues dans styles.css pour le thème affiché.</p>
+    <div class="nuancier" id="nuancier"></div></section>
+
+  <section><h2>Typographie</h2><p>Geist pour le texte et les titres, Geist Mono pour les dates et les compteurs. Trois poids, casse de phrase partout.</p>
+    <div class="echelle">
+      <div><code>96 / 600</code><span style="font-size: clamp(48px, 6.4vw, 96px); line-height: .95; letter-spacing: -0.045em; font-weight: 600">Ouvre ton coffre.</span></div>
+      <div><code>36 / 600</code><span style="font-size: 36px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 600">Inflation tenace, Bourse en fête</span></div>
+      <div><code>22 / 600</code><span style="font-size: 22px; font-weight: 600">L'essentiel</span></div>
+      <div><code>17 / 400</code><span style="font-size: 17px; line-height: 1.65; color: var(--text-2)">Le CAC 40 signe une cinquième hausse d'affilée, porté par le recul du Brent.</span></div>
+      <div><code>13 mono</code><span style="font: 500 13px var(--mono); color: var(--muted)">Jeudi 24 décembre 2026</span></div>
+    </div></section>
+
+  <section><h2>Composants</h2><p>Les classes réelles du site, sans copie.</p>
+    <div class="grille-2">
+      <div class="cadre">
+        <div class="rangee"><button class="btn primaire" type="button">Lire l'édition</button><button class="btn" type="button">Réviser la question</button>
+          <button class="btn discret" type="button"><svg class="i" aria-hidden="true"><use href="#i-printer"/></svg><span>Imprimer la fiche</span></button></div>
+        <div class="filtres"><button type="button" aria-pressed="true">Tous <span>56</span></button><button type="button" aria-pressed="false">Fiscalité IR <span>8</span></button><button type="button" aria-pressed="false">Transmission <span>8</span></button></div>
+        <div class="segments" style="grid-template-columns: repeat(3, 1fr)"><label><input type="radio" name="d" checked>Condensé</label><label><input type="radio" name="d">Standard</label><label><input type="radio" name="d">Complet</label></div>
+        <div class="champ"><label for="essai-cle">Clé d'accès</label><input id="essai-cle" type="password" autocomplete="off"></div>
+        <label class="case"><input type="checkbox" checked>Se souvenir de moi sur cet appareil</label>
+        <p class="rangee">Raccourcis <kbd>/</kbd> <kbd>Espace</kbd> <kbd>1</kbd> <kbd>2</kbd></p>
+        <p>Marchés : <span class="hausse">+1,07 %</span> et <span class="baisse">−0,42 %</span></p>
+      </div>
+      <div class="cadre">
+        <ul class="registre"><li><a href="#"><span class="quand">24 déc.</span><span class="quoi"><strong>La convexité d'une obligation</strong><span>Inflation tenace, Bourse en fête</span></span><span class="theme">Portefeuille</span></a></li>
+          <li><a href="#"><span class="quand">18 nov.</span><span class="quoi"><strong>Le démembrement de propriété</strong><span class="a-reverifier">Règles vérifiées en 2026, à revérifier</span></span><span class="theme">Transmission</span></a></li></ul>
+        <div class="focus-jour"><p class="etiquette">Focus du jour : Transmission</p><h2>Le démembrement de propriété</h2><p class="question">Question d'examen : quelle valeur est taxée quand un parent donne la nue-propriété ?</p>
+          <div class="actions rangee"><a class="btn primaire" href="#">Lire la fiche</a><a class="btn" href="#">Réviser la question</a></div></div>
+        <div class="vide"><strong>Aucune édition à cette date</strong><p>Elle n'existe pas encore, ou l'adresse est incomplète.</p><a class="btn" href="#">Voir les archives</a></div>
+      </div>
+    </div></section>
+
+  <section><h2>Signature</h2><p>Le cadran du logo et le trait d'or. L'aiguille tourne vers la rubrique ouverte, le trait marque où l'on est : rubrique active, jour choisi sur le cadran de la semaine, sommaire du lecteur.</p>
+    <div class="signature"><svg class="i" aria-hidden="true"><use href="#logo"/></svg><p class="trait">Archives</p></div></section>
+</main>
+<script>
+const jetons = ["bg", "surface", "surface-2", "line-2", "text", "text-2", "muted", "or", "or-vif", "or-fond", "primary", "encre", "hausse", "baisse"];
+const peindre = () => { const cs = getComputedStyle(document.documentElement);
+  document.getElementById("nuancier").innerHTML = jetons.map(j => `<div class="nuance"><i style="background: var(--${j})"></i><p>--${j}<code>${cs.getPropertyValue("--" + j).trim()}</code></p></div>`).join(""); };
+document.getElementById("bascule").addEventListener("click", () => { const r = document.documentElement;
+  const sombre = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  r.dataset.theme = sombre ? "light" : "dark"; peindre(); });
+peindre();
+</script>
+</body>
+</html>
