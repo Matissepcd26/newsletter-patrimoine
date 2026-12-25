@@ -47,6 +47,10 @@ const Cours = (() => {
       <strong data-prix="${v.prix}">${niveau(v)}</strong><span class="var ${x.sens}">${x.texte}</span>${mini(v)}</button></li>`;
   };
 
+  // Une courbe se trace quand elle arrive à l'écran ; un rafraîchissement ne la redessine pas, sauf si elle n'a pas encore été vue
+  const vue = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vu"); vue.unobserve(e.target); } }), {threshold: .3});
+  const aTracer = el => !!el?.matches(".arrive:not(.vu)");
+
   // Un cours qui change défile jusqu'à sa nouvelle valeur, sur un fond vert ou rouge bref
   function animer(el, v, avant) {
     const vers = v.prix;
@@ -75,7 +79,7 @@ const Cours = (() => {
     $("#maj-cours").textContent = `, relevés à ${heure(d.lu)}`;
     const ul = zone.querySelector(".direct"), focus = document.activeElement?.dataset?.cours;
     const avant = Object.fromEntries([...ul.querySelectorAll("[data-cours]")].map(b => [b.dataset.cours, +b.querySelector("strong").dataset.prix]));
-    ul.classList.toggle("arrive", premier);
+    if (premier) { ul.classList.add("arrive"); vue.observe(ul); } else if (!aTracer(ul)) ul.classList.remove("arrive");
     ul.innerHTML = d.valeurs.map(tuile).join("");
     if (focus) ul.querySelector(`[data-cours="${focus}"]`)?.focus({preventScroll: true});
     d.valeurs.forEach(v => animer(ul.querySelector(`[data-cours="${v.id}"] strong`), v, avant[v.id]));
@@ -86,6 +90,7 @@ const Cours = (() => {
   function panneau(arrive) {
     const zone = $("#courbe"), v = donnees[plage]?.valeurs.find(x => x.id === choisi), focus = document.activeElement?.dataset?.plage;
     if (!zone) return;
+    arrive ||= aTracer($("#graphe"));
     const base = v || donnees["1j"].valeurs.find(x => x.id === choisi), x = v && variation(v);
     const depuis = {"1j": "depuis la clôture précédente", "1m": "sur un mois", "1a": "sur un an"}[plage];
     zone.innerHTML = `<div class="courbe-tete"><div><h3>${echap(base.nom)}${base.echeance ? `<span class="date">, contrat ${echap(base.echeance)}</span>` : ""}</h3>
@@ -96,6 +101,7 @@ const Cours = (() => {
       <p class="note">Dernier cours ${jour(base.heure)} à ${heure(base.heure)}, ${base.ouvert ? "séance en cours" : "séance terminée"}.${base.echeance ? " L'édition donne le prix officiel de règlement, qui peut différer un peu du dernier échange." : ""}</p>`;
     if (focus) zone.querySelector(`[data-plage="${focus}"]`)?.focus({preventScroll: true});
     graphe(v);
+    if (arrive) vue.observe($("#graphe"));
   }
 
   function graphe(v) {
@@ -143,10 +149,8 @@ const Cours = (() => {
     try { await lire("1j"); if (plage !== "1j") await lire(plage); afficher(premier); } catch (e) { console.warn(e.message); }
   }
   const arreter = () => { clearInterval(minuteur); minuteur = null; };
-  const vue = new IntersectionObserver(([e]) => { if (e.isIntersecting) { e.target.classList.add("vu"); vue.disconnect(); } }, {threshold: .15});
   function demarrer() {
-    arreter(); plage = "1j"; vue.disconnect();
-    if ($("#marches-jour")) vue.observe($("#marches-jour"));
+    arreter(); plage = "1j";
     minuteur = setInterval(actualiser, 60e3);
     return actualiser(true);
   }

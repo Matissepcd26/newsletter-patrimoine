@@ -171,7 +171,7 @@ main:focus { outline: none; }
   .arrive .mini, .graphe.arrive .dessin { animation: tracer .9s var(--courbe) backwards; }
   .arrive li:nth-child(n+2) .mini { animation-delay: .06s; } .arrive li:nth-child(n+5) .mini { animation-delay: .14s; } .arrive li:nth-child(n+8) .mini { animation-delay: .22s; }
   .graphe.arrive .fin { animation: poser .3s var(--courbe) .7s backwards; }
-  .marches-jour:not(.vu) :is(.mini, .dessin, .fin) { animation-play-state: paused; } /* la courbe se trace quand on arrive dessus */
+  .arrive:not(.vu) :is(.mini, .dessin, .fin) { animation-play-state: paused; } /* la courbe se trace quand on arrive dessus */
   .ouvert { animation: battre 2s ease-in-out infinite; }
 }
 @keyframes tracer { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
