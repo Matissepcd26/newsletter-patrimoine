@@ -1,29 +1,36 @@
 [
  {
-  "date": "2026-11-20",
-  "jour": "vendredi 20 novembre 2026",
-  "objet": "◆ Le Coffre — vendredi 20 novembre 2026 : Donner sans tout lâcher",
+  "date": "2026-12-25",
+  "jour": "vendredi 25 décembre 2026",
+  "objet": "◆ Le Coffre — vendredi 25 décembre 2026 : Donner sans tout lâcher",
   "focus": "Le démembrement de propriété",
   "theme": "Transmission"
  },
  {
-  "date": "2026-11-19",
-  "jour": "jeudi 19 novembre 2026",
-  "objet": "◆ Le Coffre — jeudi 19 novembre 2026 : Taux longs : qui paie la note",
+  "date": "2026-12-24",
+  "jour": "jeudi 24 décembre 2026",
+  "objet": "◆ Le Coffre — jeudi 24 décembre 2026 : Taux longs : qui paie la note",
   "focus": "Duration et sensibilité d'une obligation",
   "theme": "Gestion de portefeuille"
  },
  {
-  "date": "2026-11-18",
-  "jour": "mercredi 18 novembre 2026",
-  "objet": "◆ Le Coffre — mercredi 18 novembre 2026 : Travaux locatifs : le levier fiscal",
+  "date": "2026-12-23",
+  "jour": "mercredi 23 décembre 2026",
+  "objet": "◆ Le Coffre — mercredi 23 décembre 2026 : Travaux locatifs : le levier fiscal",
   "focus": "Le déficit foncier",
   "theme": "Immobilier"
  },
  {
-  "date": "2026-11-16",
-  "jour": "lundi 16 novembre 2026",
-  "objet": "◆ Le Coffre — lundi 16 novembre 2026 : Dividendes : le bon réglage fiscal",
+  "date": "2026-12-22",
+  "jour": "mardi 22 décembre 2026",
+  "objet": "◆ Le Coffre — mardi 22 décembre 2026 : Faire remonter un dividende sans le taxer deux fois",
+  "focus": "Le régime mère-fille",
+  "theme": "IS et sociétés"
+ },
+ {
+  "date": "2026-12-21",
+  "jour": "lundi 21 décembre 2026",
+  "objet": "◆ Le Coffre — lundi 21 décembre 2026 : Dividendes : le bon réglage fiscal",
   "focus": "PFU ou barème : l'imposition des dividendes",
   "theme": "Fiscalité IR"
  }

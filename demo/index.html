@@ -45,7 +45,7 @@
 <style>
 .bandeau-demo { position: fixed; z-index: 40; right: 16px; bottom: 16px; margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--primary); color: var(--on-primary); font: 500 13px var(--sans); }
 .rail-liens a[data-vue="modele"], #signaler, #oublier { display: none !important; }
-@media (max-width: 860px) { .rail-liens { grid-template-columns: repeat(3, 1fr); } .bandeau-demo { bottom: calc(72px + env(safe-area-inset-bottom)); } }
+@media (max-width: 860px) { .rail-liens { grid-template-columns: repeat(3, 1fr); } body { display: flex; flex-direction: column; } .bandeau-demo { position: static; order: -1; border-radius: 0; text-align: center; } }
 </style>
 <p class="bandeau-demo">Exemple, éditions de démonstration</p>
 <script src="../valeurs.js"></script>

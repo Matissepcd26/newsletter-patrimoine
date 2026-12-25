@@ -1,0 +1,101 @@
+[
+ {
+  "affirmation": "Seuil de détention du régime mère-fille",
+  "valeur": "5 %",
+  "extrait": "",
+  "media": "Légifrance",
+  "titre": "Code général des impôts, article 145",
+  "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Quote-part de frais et charges",
+  "valeur": "5 %",
+  "extrait": "",
+  "media": "Légifrance",
+  "titre": "Code général des impôts, article 216",
+  "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Impôt dans l'exemple",
+  "valeur": "1 250 €",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Impôt dans la question",
+  "valeur": "10 000 €",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "CAC 40, clôture du 21/12",
+  "valeur": "8 221,56",
+  "extrait": "CAC 40 ; 8 221,56 pts ; +0,82 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Euro Stoxx 50, clôture du 21/12",
+  "valeur": "6 160,26",
+  "extrait": "Euro Stoxx 50 ; 6 160,26 pts ; +0,65 % sur la séance ; clôture du 21/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Or, clôture du 21/12",
+  "valeur": "3 635,70",
+  "extrait": "Or (contrat févr. 2027) ; 3 635,70 $/once ; -1,14 % sur la séance ; cours du 21/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Bitcoin, clôture du 21/12",
+  "valeur": "44 990,98",
+  "extrait": "Bitcoin ; 44 990,98 $ ; -3,04 % sur la séance ; clôture du 21/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Livret A",
+  "valeur": "1,7 %",
+  "extrait": "contre 1,7 % actuellement",
+  "media": "MoneyVox",
+  "titre": "Nouveau taux du Livret A : le scénario de la Banque de France pour la hausse du 1er février 2027",
+  "url": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Crédit immobilier sur 20 ans",
+  "valeur": "3,80 %",
+  "extrait": "Les taux moyens négociés atteignent 3,55% sur 15 ans, 3,80% sur 20 ans et 3,90% sur 25 ans.",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux montent encore en décembre",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html",
+  "date": "2026-12-22"
+ },
+ {
+  "affirmation": "Taux de dépôt de la BCE",
+  "valeur": "2,75 %",
+  "extrait": "23 Dec. 2026 ; Deposit facility 2.75 ; Main refinancing operations 2.90 ; Marginal lending 3.15",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "date": "2026-12-22"
+ }
+]

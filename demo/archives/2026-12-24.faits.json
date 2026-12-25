@@ -1,0 +1,92 @@
+[
+ {
+  "affirmation": "Duration de l'obligation de l'exemple",
+  "valeur": "2,86 ans",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Sensibilité de l'obligation de l'exemple",
+  "valeur": "2,72",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Perte pour +0,5 point, duration 6 ans",
+  "valeur": "-2,88 %",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40, clôture du 23/12",
+  "valeur": "8 355,68",
+  "extrait": "CAC 40 ; 8 355,68 pts ; +1,07 % sur la séance ; clôture du 23/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT 10 ans, clôture du 23/12",
+  "valeur": "4,70",
+  "extrait": "le rendement de l'OAT à dix ans a pris 4,9 points de base à 4,7007%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe finit en nette hausse, semaine raccourcie pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-hausse-semaine-raccourcie-pour-noel-324eef60d7eff6edfbcd92ec8240e475",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund 10 ans, clôture du 23/12",
+  "valeur": "3,26",
+  "extrait": "son équivalent allemand passait de 3,23 % à 3,26 %.",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en nette hausse",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-nette-hausse-98b7751d84f12003e06a52b1f988d67a",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or, clôture du 23/12",
+  "valeur": "3 617,80",
+  "extrait": "Or (contrat févr. 2027) ; 3 617,80 $/once ; +0,30 % sur la séance ; cours du 23/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Livret A",
+  "valeur": "1,7 %",
+  "extrait": "contre 1,7 % actuellement",
+  "media": "MoneyVox",
+  "titre": "Nouveau taux du Livret A : le scénario de la Banque de France pour la hausse du 1er février 2027",
+  "url": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Crédit immobilier sur 20 ans",
+  "valeur": "3,80 %",
+  "extrait": "Les taux moyens négociés atteignent 3,55% sur 15 ans, 3,80% sur 20 ans et 3,90% sur 25 ans.",
+  "media": "Meilleurtaux",
+  "titre": "Crédit immobilier : les taux montent encore en décembre",
+  "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Taux de dépôt de la BCE",
+  "valeur": "2,75 %",
+  "extrait": "23 Dec. 2026 ; Deposit facility 2.75 ; Main refinancing operations 2.90 ; Marginal lending 3.15",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "date": "2026-12-24"
+ }
+]
