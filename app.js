@@ -403,7 +403,7 @@ function chiffresMarches(html) {
   const t = document.createElement("template"); t.innerHTML = html;
   const lignes = [...t.content.querySelectorAll("li")].map(li => {
     const s = li.textContent, k = s.indexOf(" : "), reste = s.slice(k + 3);
-    const niveau = k > 0 && reste.match(/^\s*\d[\d\u202f\u00a0 ]*(?:,\d+)?(?:\s?(?:pts|%|\$\/once|\$|€))?/)?.[0].trim();
+    const niveau = k > 0 && reste.match(/^\s*\d[\d\u202f\u00a0 ]*(?:,\d+)?(?:\s?(?:pts|%|\$\/once|\$|€|£|¥))?/)?.[0].trim();
     if (!niveau) return null;
     const variation = reste.slice(reste.indexOf(niveau) + niveau.length).match(/[+\u2212\u2013-]?\s?\d[\d\u202f\u00a0]*(?:,\d+)?\s?(?:%|pb)/)?.[0].trim() || "";
     return {nom: s.slice(0, k).trim(), niveau, variation};

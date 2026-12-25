@@ -22,6 +22,7 @@
 - **Ordinateur** : rail fixe de 88 px, libellés toujours visibles, trait d'or sur la rubrique active. L'aiguille du logo tourne vers la rubrique ouverte.
 - **Téléphone** (moins de 860 px) : barre du haut (logo, À propos, thème) et barre d'onglets en bas, qui respecte la zone de sécurité de l'iPhone.
 - **Vues** : Aujourd'hui (l'édition et sa fraîcheur, la fiche Focus, la révision en cours et son point faible par thème, les cours en direct avec leur courbe et la valeur choisie en grand, les éditions précédentes, le programme de la semaine), Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
+- **Personnalisation** : `valeurs.js` choisit et ordonne 4 à 12 valeurs du catalogue `vercel/valeurs.json` (l'accueil les garde dans le navigateur, le mail dans le modèle enregistré). La page Mail a quatre onglets : Contenu, Valeurs, Apparence, Envoi. `volume()` de `modele.js` reprend les règles de `longueurs()` dans `routine/outils.py` : modifier les deux ensemble.
 - **États** : squelette pendant le chargement, état vide qui dit quoi faire, erreur avec un bouton Réessayer.
 
 ## Fichiers

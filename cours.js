@@ -2,22 +2,10 @@
 // Si le relais ne répond pas, les clôtures de l'édition restent affichées.
 const Cours = (() => {
   const API = "/api/cours", PLAGES = [["1j", "1 jour"], ["1m", "1 mois"], ["1a", "1 an"]];
-  const DEFINITIONS = {
-    cac: "Les 40 valeurs phares de la Bourse de Paris. C'est le thermomètre des actions françaises.",
-    sp500: "500 grandes entreprises américaines. Beaucoup de fonds et d'ETF suivent cet indice.",
-    nasdaq: "Presque toutes les actions cotées au Nasdaq, dont les géants de la technologie.",
-    stoxx: "50 grandes entreprises de la zone euro, surtout françaises et allemandes.",
-    eurusd: "Le nombre de dollars pour un euro. S'il baisse, tes placements en dollars valent plus en euros.",
-    oat: "Le taux auquel la France emprunte sur 10 ans, un repère pour les crédits immobiliers. Quand il monte, les obligations déjà émises perdent de la valeur.",
-    bund: "Le taux auquel l'Allemagne emprunte sur 10 ans, la référence de la zone euro. L'écart avec l'OAT mesure le supplément demandé à la France.",
-    or: "Une valeur refuge qui ne verse aucun revenu. Des taux élevés la rendent souvent moins attirante.",
-    brent: "Le pétrole de référence en Europe. Sa hausse renchérit l'énergie et peut pousser l'inflation.",
-    btc: "La première cryptomonnaie, échangée jour et nuit. Ses variations sont très fortes."};
-  let donnees = {}, choisi = "cac", plage = "1j", minuteur = null, largeur = 0;
+  let donnees = {}, choisi = "cac", plage = "1j", minuteur = null, attente = null, largeur = 0;
 
   const nombre = (x, d) => x.toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
-  const decimales = v => v.id === "eurusd" ? 4 : 2;
-  const niveau = (v, x = v.prix) => `${nombre(x, decimales(v))}${/^[$%]/.test(v.unite) ? `\u202f${v.unite[0]}` : ""}`;
+  const niveau = (v, x = v.prix) => `${nombre(x, v.decimales)}${/^[$%€£¥]/.test(v.unite) ? `\u202f${v.unite[0]}` : ""}`;
   // Taux : variation en points de base ; le reste en %
   function variation(v) {
     const brut = v.unite === "%" ? (v.prix - v.reference) * 100 : (v.prix / v.reference - 1) * 100;
@@ -70,17 +58,19 @@ const Cours = (() => {
     if (!zone || !d) return;
     if (!d.valeurs.some(v => v.id === choisi)) choisi = d.valeurs[0].id;
     if (!zone.querySelector(".direct")) {
-      const lien = zone.querySelector(".tete .lien")?.outerHTML || "", lecture = zone.querySelector(".lecture-marches")?.outerHTML || "";
-      zone.innerHTML = `<div class="tete"><h2 id="titre-marches">Marchés<span class="date" id="maj-cours"></span></h2>${lien}</div>
+      const lien = zone.querySelector(".tete .lien")?.outerHTML.replace(/>[^<]*</, ">L'analyse du jour<") || "", lecture = zone.querySelector(".lecture-marches")?.outerHTML || "";
+      zone.innerHTML = `<div class="tete"><h2 id="titre-marches">Marchés<span class="date" id="maj-cours"></span></h2><div class="outils"><button class="btn" type="button" data-choisir-valeurs>Choisir mes valeurs</button>${lien}</div></div>
         <ul class="tuiles direct"></ul><div class="courbe" id="courbe"></div>${lecture}
-        <p class="note">Cours Yahoo Finance et CNBC, relus chaque minute, avec jusqu'à 15 minutes de retard. Le point vert signale une séance en cours.</p>`;
+        <p class="note">Cours Yahoo Finance et CNBC, relus chaque minute, avec jusqu'à 15 minutes de retard. Le point vert signale une séance en cours. <span id="manque-cours"></span></p>`;
       zone.hidden = false; zone.closest(".jour")?.classList.add("avec-marches");
     }
     $("#maj-cours").textContent = `, relevés à ${heure(d.lu)}`;
+    const manque = d.demandees ? Math.max(0, d.demandees - d.valeurs.length) : 0;
+    $("#manque-cours").textContent = manque ? `${pluriel(manque, "valeur indisponible", "valeurs indisponibles")} pour l'instant.` : "";
     const ul = zone.querySelector(".direct"), focus = document.activeElement?.dataset?.cours;
     const avant = Object.fromEntries([...ul.querySelectorAll("[data-cours]")].map(b => [b.dataset.cours, +b.querySelector("strong").dataset.prix]));
     if (premier) { ul.classList.add("arrive"); vue.observe(ul); } else if (!aTracer(ul)) ul.classList.remove("arrive");
-    ul.innerHTML = d.valeurs.map(tuile).join("");
+    ul.innerHTML = d.valeurs.map(tuile).join("") + (d.attendues || []).map(n => `<li class="attendue"><span class="nom">${echap(n)}</span><span class="note">Chargement</span></li>`).join("");
     if (focus) ul.querySelector(`[data-cours="${focus}"]`)?.focus({preventScroll: true});
     d.valeurs.forEach(v => animer(ul.querySelector(`[data-cours="${v.id}"] strong`), v, avant[v.id]));
     panneau(premier);
@@ -97,7 +87,7 @@ const Cours = (() => {
         <p class="courbe-prix"><strong>${niveau(base)}</strong>${x ? `<span class="var ${x.sens}">${x.texte}</span> <span class="note">${depuis}</span>` : ""}</p></div>
       <div class="durees" role="group" aria-label="Durée affichée">${PLAGES.map(([p, l]) => `<button type="button" data-plage="${p}" aria-pressed="${p === plage}">${l}</button>`).join("")}</div></div>
       <div class="graphe${arrive ? " arrive" : ""}" id="graphe"></div>
-      <p class="courbe-def">${DEFINITIONS[base.id] || ""}</p>
+      <p class="courbe-def">${echap(base.def || "")}</p>
       <p class="note">Dernier cours ${jour(base.heure)} à ${heure(base.heure)}, ${base.ouvert ? "séance en cours" : "séance terminée"}.${base.echeance ? " L'édition donne le prix officiel de règlement, qui peut différer un peu du dernier échange." : ""}</p>`;
     if (focus) zone.querySelector(`[data-plage="${focus}"]`)?.focus({preventScroll: true});
     graphe(v);
@@ -136,12 +126,16 @@ const Cours = (() => {
     svg.addEventListener("keydown", ev => { const s = {ArrowLeft: -1, ArrowRight: 1}[ev.key]; if (s) { ev.preventDefault(); viser(k + s); } });
   }
 
-  async function lire(p) {
-    const r = await fetch(`${API}?plage=${p}`);
+  async function demander(p, ids) {
+    const r = await fetch(`${API}?plage=${p}${ids ? `&ids=${ids.join(",")}` : ""}`);
     if (!r.ok) throw new Error(`cours ${p} : ${r.status}`);
     const d = await r.json();
     if (!d.valeurs?.length) throw new Error(`cours ${p} : réponse vide`);
-    donnees[p] = {...d, lu: Date.now()};
+    return d.valeurs;
+  }
+  async function lire(p) {
+    const ids = Valeurs.lire(), valeurs = await demander(p, ids);
+    if (String(ids) === String(Valeurs.lire())) donnees[p] = {valeurs, demandees: ids?.length, lu: Date.now()}; // la sélection a pu changer entre-temps
   }
   async function actualiser(premier = false) {
     if (!$("#marches-jour")) return arreter();
@@ -155,7 +149,25 @@ const Cours = (() => {
     return actualiser(true);
   }
 
+  // Une nouvelle sélection : retraits et ordre s'affichent aussitôt, puis un seul appel pour les valeurs ajoutées
+  let connues = {};
+  async function changer() {
+    const d = donnees["1j"]; if (!d) return;
+    for (const v of d.valeurs) connues[v.id] = v;
+    const {valeurs: liste, defaut} = await Valeurs.catalogue(), nom = Object.fromEntries(liste.map(v => [v.id, v.nom]));
+    const poser = () => { const ids = Valeurs.lire() || defaut; Object.assign(d, {demandees: 0, valeurs: ids.map(id => connues[id]).filter(Boolean), attendues: ids.filter(id => !connues[id]).map(id => nom[id])}); donnees = {"1j": d}; if (d.valeurs.length) afficher(); return ids.filter(id => !connues[id]); };
+    poser();
+    clearTimeout(attente);
+    attente = setTimeout(async () => {
+      const ids = poser();
+      if (ids.length) try { for (const v of await demander("1j", ids)) connues[v.id] = v; } catch (e) { console.warn(e.message); }
+      poser(); d.attendues = []; d.demandees = (Valeurs.lire() || defaut).length; afficher();
+      if (plage !== "1j") { try { await lire(plage); } catch (e) { console.warn(e.message); } panneau(false); }
+    }, 350);
+  }
+
   document.addEventListener("click", async ev => {
+    if (ev.target.closest("[data-choisir-valeurs]")) return Valeurs.ouvrir(changer);
     const c = ev.target.closest("[data-cours]"), p = ev.target.closest("[data-plage]");
     if (c) {
       choisi = c.dataset.cours;
@@ -173,5 +185,5 @@ const Cours = (() => {
   });
   document.addEventListener("visibilitychange", () => { if (minuteur && !document.hidden) actualiser(); });
   addEventListener("resize", () => { const g = $("#graphe"); if (g && g.clientWidth !== largeur) panneau(false); });
-  return {demarrer};
+  return {demarrer, API, ligne: v => `${echap(v.nom)} : ${niveau(v)} ; ${variation(v).texte}`};
 })();
