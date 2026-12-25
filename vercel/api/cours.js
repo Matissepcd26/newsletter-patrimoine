@@ -1,12 +1,18 @@
-// Le Coffre : cours des 10 actifs et leur courbe. GET ?plage=1j|1m|1a. Même sources que routine/marches.py (Yahoo Finance, CNBC),
-// relayées ici parce qu'elles refusent les appels directs d'un navigateur. Réponse gardée une minute par Vercel.
-const ACTIFS = [["cac", "CAC 40", "^FCHI", "pts"], ["sp500", "S&P 500", "^GSPC", "pts"], ["nasdaq", "Nasdaq Composite", "^IXIC", "pts"],
-  ["stoxx", "Euro Stoxx 50", "^STOXX50E", "pts"], ["eurusd", "EUR/USD", "EURUSD=X", "$"], ["oat", "OAT 10 ans", "FR10Y-FR", "%"],
-  ["bund", "Bund 10 ans", "DE10Y-DE", "%"], ["or", "Or", "GC", "$/once"], ["brent", "Brent", "BZ", "$/baril"], ["btc", "Bitcoin", "BTC-USD", "$"]];
+// Le Coffre : cours des valeurs choisies et leur courbe. GET ?plage=1j|1m|1a&ids=cac,or (dix valeurs par défaut) ; GET ?catalogue=1 : la liste proposée.
+// Même sources que routine/marches.py (Yahoo Finance, CNBC), relayées ici parce qu'elles refusent les appels directs d'un navigateur.
+import { createRequire } from "node:module";
+export const CATALOGUE = createRequire(import.meta.url)("../valeurs.json"); // liste unique, lue aussi par api/modele.js et la routine
+export const DEFAUT = ["cac", "sp500", "nasdaq", "stoxx", "eurusd", "oat", "bund", "or", "brent", "btc"];
+export const MIN = 4, MAX = 12;
+// Seules les valeurs du catalogue passent, sans doublon ; moins de min ou plus de MAX : la sélection par défaut
+export function choisir(ids, min = MIN) {
+  const v = [...new Set(Array.isArray(ids) ? ids : [])].filter(id => CATALOGUE.some(x => x.id === id));
+  return v.length >= min && v.length <= MAX ? v : DEFAUT;
+}
 const PLAGES = {"1j": ["5d", "5m", "1D"], "1m": ["1mo", "1d", "1M"], "1a": ["1y", "1d", "1Y"]};
 // Contrats à terme, même règle que marches.py : l'échéance la plus échangée pour l'or, la plus proche encore cotée pour le Brent.
 // Les symboles continus de Yahoo (GC=F, BZ=F) sautent d'un contrat à l'autre et faussent la variation.
-const CONTRATS = {GC: {place: "CMX", cote: m => m % 2 === 0, actif: true}, BZ: {place: "NYM", cote: () => true, actif: false}};
+const CONTRATS = {SI: {place: "CMX", cote: m => [3, 5, 7, 9, 12].includes(m), actif: true}, GC: {place: "CMX", cote: m => m % 2 === 0, actif: true}, BZ: {place: "NYM", cote: () => true, actif: false}};
 const DUREES = {"1m": 31 * 864e5, "1a": 366 * 864e5};
 const OUVERT = 30 * 60e3; // un cours de moins de 30 minutes : la séance est en cours (certains indices ont 15 minutes de retard)
 
@@ -53,7 +59,7 @@ async function yahoo(symbole, plage) {
   const [g, jours] = await Promise.all([graphe(c.symbole, range, interval), plage === "1j" ? graphe(c.symbole, "1mo", "1d") : null]);
   const prix = g.meta.regularMarketPrice, heure = g.meta.regularMarketTime * 1000;
   // Change : la « clôture » quotidienne de Yahoo est un cours d'ouverture, on prend le dernier cours de la veille
-  const s = jours ? seance(g.points, symbole === "EURUSD=X" ? g.points : jours.points, heure, g.meta.exchangeTimezoneName) : {points: g.points, reference: g.points[0]?.[1]};
+  const s = jours ? seance(g.points, /^EUR.*=X$/.test(symbole) ? g.points : jours.points, heure, g.meta.exchangeTimezoneName) : {points: g.points, reference: g.points[0]?.[1]};
   return {prix, heure, echeance: c.echeance, ...s};
 }
 
@@ -72,15 +78,20 @@ async function cnbc(symbole, plage) {
 
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({erreur: "Méthode non permise."});
+  if (req.query.catalogue) {
+    res.setHeader("Cache-Control", "public, max-age=0, s-maxage=3600");
+    return res.status(200).json({defaut: DEFAUT, min: MIN, max: MAX, valeurs: CATALOGUE.map(({id, nom, groupe}) => ({id, nom, groupe}))});
+  }
   const plage = req.query.plage || "1j";
   if (!Object.hasOwn(PLAGES, plage)) return res.status(400).json({erreur: "Plage inconnue : 1j, 1m ou 1a."});
-  const lus = await Promise.allSettled(ACTIFS.map(([, , s]) => (/^(FR|DE)10Y/.test(s) ? cnbc : yahoo)(s, plage)));
-  const valeurs = ACTIFS.flatMap(([id, nom, , unite], i) => {
+  const actifs = choisir(String(req.query.ids || "").split(","), 1).map(id => CATALOGUE.find(v => v.id === id));
+  const lus = await Promise.allSettled(actifs.map(v => (v.source === "cnbc" ? cnbc : yahoo)(v.symbole, plage)));
+  const valeurs = actifs.flatMap(({id, nom, unite, groupe, def}, i) => {
     const v = lus[i].value;
     if (lus[i].status === "rejected") console.error(`cours ${id} : ${lus[i].reason?.message}`);
     // Une valeur sans cours, sans heure ou sans référence est retirée : jamais de variation inventée
     if (!v || ![v.prix, v.heure, v.reference].every(Number.isFinite) || !v.reference) return [];
-    return [{id, nom, unite, echeance: v.echeance, prix: v.prix, reference: v.reference, heure: v.heure, ouvert: Date.now() - v.heure < OUVERT,
+    return [{id, nom, unite, def, decimales: groupe === "Devises" && unite !== "¥" ? 4 : 2, echeance: v.echeance, prix: v.prix, reference: v.reference, heure: v.heure, ouvert: Date.now() - v.heure < OUVERT,
       points: alleger([...v.points.filter(p => p[0] < v.heure), [v.heure, v.prix]])}];
   });
   if (!valeurs.length) { res.setHeader("Cache-Control", "no-store"); return res.status(502).json({erreur: "Cours indisponibles."}); }

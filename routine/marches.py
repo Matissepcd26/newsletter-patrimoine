@@ -1,26 +1,27 @@
-"""Dernières clôtures des 10 actifs de la rubrique marchés, depuis Yahoo Finance (indices, change, matières
-premières, Bitcoin) et CNBC (taux à 10 ans). Pour l'or et le Brent, le contrat suivi est celui que cite la presse,
-comparé à lui-même. Une séance encore ouverte est ignorée : on garde la dernière close.
+"""Dernières clôtures des valeurs choisies par Mathéo (vercel/valeurs.json), depuis Yahoo Finance (indices, actions, matières
+premières, cryptomonnaies), CNBC (taux à 10 ans) et la BCE (devises). Pour l'or, l'argent et le Brent, le contrat suivi est celui
+que cite la presse, comparé à lui-même. Une séance encore ouverte est ignorée : on garde la dernière close.
 
-python3 routine/marches.py   -> une ligne par actif : actif ; clôture ; variation ; date de clôture ; source
+python3 routine/marches.py        -> une ligne par valeur choisie : valeur ; clôture ; variation ; date de clôture ; source
+python3 routine/marches.py tout   -> tout le catalogue, pour vérifier les sources
 """
 import csv
 import io
 import json
+import sys
 import time
 import urllib.request
 from datetime import datetime, time as heure, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-YAHOO = [("CAC 40", "^FCHI", "pts"), ("S&P 500", "^GSPC", "pts"), ("Nasdaq Composite", "^IXIC", "pts"),
-         ("Euro Stoxx 50", "^STOXX50E", "pts")]
+from outils import CATALOGUE, charger_modele
+
 # Futures : racine Yahoo, place, mois d'échéance cotés, unité, règle de la presse (or : échéance la plus
 # active ; Brent : échéance la plus proche encore cotée).
-CONTRATS = [("Or", "GC", "CMX", (2, 4, 6, 8, 10, 12), "$/once", "active", (13, 30)),
-            ("Brent", "BZ", "NYM", range(1, 13), "$/baril", "proche", (14, 30))]  # heure de règlement à New York
+CONTRATS = {"GC": ("CMX", (2, 4, 6, 8, 10, 12), "active", (13, 30)), "SI": ("CMX", (3, 5, 7, 9, 12), "active", (13, 25)),
+            "BZ": ("NYM", range(1, 13), "proche", (14, 30))}  # heure de règlement à New York
 CODES = "FGHJKMNQUVXZ"
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
-CNBC = [("OAT 10 ans", "FR10Y-FR"), ("Bund 10 ans", "DE10Y-DE")]
 
 
 def fr(x, decimales=2, signe=False):
@@ -80,8 +81,6 @@ def yahoo(nom, symbole, unite, reglement_ny=None):
     if datetime.now(ZoneInfo("Europe/Paris")).weekday() >= 5:  # le week-end : variation sur la semaine
         veille, periode = next(c for tt, c in reversed(barres) if tt <= t - 6.5 * 86400), "la semaine"
     date = datetime.fromtimestamp(t, ZoneInfo("America/New_York") if reglement_ny else timezone.utc).strftime("%d/%m/%Y")
-    if symbole == "BTC-USD":
-        date += " à 24 h UTC"  # bougie quotidienne close à minuit UTC
     decimales = 2
     return (f"{nom} ; {fr(cloture, decimales)} {unite} ; {fr(100 * (cloture / veille - 1), 2, True)} % sur {periode} ; clôture du {date} ; "
             f"https://finance.yahoo.com/quote/{symbole.replace('^', '%5E')}/history")
@@ -103,30 +102,35 @@ def reglement(nom, symbole, unite, h, mi):
             f"cours du {jour:%d/%m/%Y} à {h} h {mi:02d} heure de New York (règlement) ; https://finance.yahoo.com/quote/{symbole}/history")
 
 
-def bitcoin():
-    """Bitcoin : clôture de la veille à 24 h UTC, lue sur les barres horaires (la barre quotidienne arrive parfois en retard)."""
-    r = lire("https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=10d&interval=1h")["chart"]["result"][0]
+def crypto(nom, symbole):
+    """Cryptomonnaie : clôture de la veille à 24 h UTC, lue sur les barres horaires (la barre quotidienne arrive parfois en retard)."""
+    r = lire(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbole}?range=10d&interval=1h")["chart"]["result"][0]
     prix = sorted((datetime.fromtimestamp(t, timezone.utc), c) for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c is not None)
     minuit = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     avant = lambda t: next(c for h, c in reversed(prix) if h < t)  # la barre commencée juste avant t se clôt à t
     semaine = datetime.now(ZoneInfo("Europe/Paris")).weekday() >= 5
     cloture, ref = avant(minuit), avant(minuit - timedelta(days=7 if semaine else 1))
-    return (f"Bitcoin ; {fr(cloture)} $ ; {fr(100 * (cloture / ref - 1), 2, True)} % sur {'la semaine' if semaine else 'la séance'} ; "
-            f"clôture du {minuit - timedelta(days=1):%d/%m/%Y} à 24 h UTC ; https://finance.yahoo.com/quote/BTC-USD/history")
+    return (f"{nom} ; {fr(cloture)} $ ; {fr(100 * (cloture / ref - 1), 2, True)} % sur {'la semaine' if semaine else 'la séance'} ; "
+            f"clôture du {minuit - timedelta(days=1):%d/%m/%Y} à 24 h UTC ; https://finance.yahoo.com/quote/{symbole}/history")
 
 
-def bce():
-    """EUR/USD : taux de référence officiel de la BCE (la « clôture » quotidienne de Yahoo est un cours d'ouverture)."""
-    requete = urllib.request.Request("https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A"
+def bce(nom, devise):
+    """Devise contre euro : taux de référence officiel de la BCE (la « clôture » quotidienne de Yahoo est un cours d'ouverture)."""
+    requete = urllib.request.Request(f"https://data-api.ecb.europa.eu/service/data/EXR/D.{devise}.EUR.SP00.A"
                                      "?lastNObservations=6&format=csvdata", headers={"User-Agent": "Mozilla/5.0"})
-    lignes = list(csv.DictReader(io.StringIO(urllib.request.urlopen(requete, timeout=20).read().decode())))
+    try:
+        brut = urllib.request.urlopen(requete, timeout=10).read()
+    except OSError:  # la BCE laisse parfois une requête sans réponse : un second essai suffit le plus souvent
+        time.sleep(2)
+        brut = urllib.request.urlopen(requete, timeout=20).read()
+    lignes = list(csv.DictReader(io.StringIO(brut.decode())))
     semaine = datetime.now(ZoneInfo("Europe/Paris")).weekday() >= 5
     reference, dernier = lignes[0 if semaine else -2], lignes[-1]
     v, r = float(dernier["OBS_VALUE"]), float(reference["OBS_VALUE"])
     date = datetime.strptime(dernier["TIME_PERIOD"], "%Y-%m-%d").strftime("%d/%m/%Y")
-    return (f"EUR/USD (taux de référence BCE) ; {fr(v, 4)} ; {fr(100 * (v / r - 1), 2, True)} % sur "
+    return (f"{nom} (taux de référence BCE) ; {fr(v, 2 if devise == 'JPY' else 4)} ; {fr(100 * (v / r - 1), 2, True)} % sur "
             f"{'la semaine' if semaine else 'la séance'} ; taux du {date} ; "
-            "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html")
+            f"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-{devise.lower()}.fr.html")
 
 
 def cnbc(nom, symbole):
@@ -138,31 +142,25 @@ def cnbc(nom, symbole):
             f"https://www.cnbc.com/quotes/{symbole}")
 
 
+def contrat(nom, racine, unite):
+    place, mois_cotes, regle, (h, mi) = CONTRATS[racine]
+    symbole, echeance = contrat_actif(racine, place, mois_cotes, regle)
+    try:
+        return reglement(f"{nom} (contrat {echeance})", symbole, unite, h, mi)
+    except Exception:
+        return yahoo(f"{nom} (contrat {echeance})", symbole, unite, reglement_ny=15)
+
+
+def ligne(v):
+    nom, symbole, unite = v["nom"], v["symbole"], v["unite"]
+    try:
+        return {"yahoo": lambda: yahoo(nom, symbole.replace("^", "%5E"), unite), "contrat": lambda: contrat(nom, symbole, unite),
+                "crypto": lambda: crypto(nom, symbole), "change": lambda: bce(nom, symbole[3:6]), "cnbc": lambda: cnbc(nom, symbole)}[v["source"]]()
+    except Exception as e:
+        return f"{nom} ; non disponible ({type(e).__name__})"
+
+
 if __name__ == "__main__":
-    for args in YAHOO:
-        try:
-            print(yahoo(*args))
-        except Exception as e:
-            print(f"{args[0]} ; non disponible ({type(e).__name__})")
-    for nom, racine, place, mois_cotes, unite, regle, (h, mi) in CONTRATS:
-        try:
-            symbole, echeance = contrat_actif(racine, place, mois_cotes, regle)
-            try:
-                print(reglement(f"{nom} (contrat {echeance})", symbole, unite, h, mi))
-            except Exception:
-                print(yahoo(f"{nom} (contrat {echeance})", symbole, unite, reglement_ny=15))
-        except Exception as e:
-            print(f"{nom} ; non disponible ({type(e).__name__})")
-    try:
-        print(bitcoin())
-    except Exception as e:
-        print(f"Bitcoin ; non disponible ({type(e).__name__})")
-    try:
-        print(bce())
-    except Exception as e:
-        print(f"EUR/USD ; non disponible ({type(e).__name__})")
-    for args in CNBC:
-        try:
-            print(cnbc(*args))
-        except Exception as e:
-            print(f"{args[0]} ; non disponible ({type(e).__name__})")
+    ids = [v["id"] for v in CATALOGUE] if sys.argv[1:] == ["tout"] else charger_modele()["contenu"]["valeurs"]
+    for i in ids:
+        print(ligne(next(v for v in CATALOGUE if v["id"] == i)))

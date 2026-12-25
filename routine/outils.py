@@ -28,12 +28,20 @@ MODELE_URL = "https://le-coffre-patrimoine.vercel.app/api/modele"
 OPTIONNELLES = [TITRES[i] for i in (1, 2, 4, 6, 7)]
 POLICES = {"serif": "Georgia,'Times New Roman',serif", "sans": "'Helvetica Neue',Helvetica,Arial,sans-serif",
            "systeme": "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif"}
+CATALOGUE = json.load(open(Path(__file__).resolve().parent.parent / "vercel" / "valeurs.json", encoding="utf-8"))  # valeurs proposées à Mathéo
+VALEURS = ["cac", "sp500", "nasdaq", "stoxx", "eurusd", "oat", "bund", "or", "brent", "btc"]
+LISTE_REPERES = ["Livret A", "LEP", "PEL", "Crédit immobilier", "Taux d'usure", "Taux de dépôt de la BCE", "Inflation en France", "Inflation en zone euro",
+                 "Fonds en euros", "Indice de référence des loyers", "Prix des logements", "Chômage"]
+NIVEAUX = {"simple": "phrases courtes, mots de tous les jours, chaque terme technique expliqué dès sa première apparition, un exemple concret quand il aide",
+           "etudiant": "vocabulaire de M2, avec une explication courte des termes les plus pointus",
+           "expert": "vocabulaire professionnel sans explication des termes courants du métier ; détaille les mécanismes, les textes et les chiffres"}
+POIDS = {"court": .7, "long": 1.35}  # longueur choisie rubrique par rubrique
 DEFAUT = {"style": {"accent": "#111113", "lien": "#9a5b00", "fond": "#f2f2f3", "carte": "#ffffff", "police": "sans", "taille": 16,
                     "largeur": 680, "titres": "numero", "entete": "plein", "arrondis": 12, "densite": "aere", "encadres": True, "marches": "tableau"},
           "contenu": {"format": "standard", "essentiel": True, "bouton": True, "ordre": TITRES[:-1], "masquees": [], "ajouts": [], "suivre": [], "note": "",
                       "jours": list(range(7)), "heure": "09:00", "pause_du": "", "pause_au": "", "question": True}}
 QUESTION = "Réponse à la question d'examen"
-REPERES, MOTS = "Les repères de l'épargnant", "Les mots du jour"  # toujours présentes, hors de l'ordre réglé par Mathéo
+REPERES, MOTS = "Les repères de l'épargnant", "Les mots du jour"  # place fixe, hors de l'ordre réglé par Mathéo
 HEURES = ("08:00", "08:30", "09:00", "09:30")
 # Longueurs du cahier des charges (format complet), réduites selon le format choisi, avec un plancher par rubrique.
 LONGUEURS = {"L'édito": (250, 300), "Les marchés en un coup d'œil": (250, 300), "Banques centrales et macro": (300, 350),
@@ -44,6 +52,13 @@ NON_REDUITES = ("L'essentiel", "Réponse à la question d'examen", REPERES, MOTS
 PLANCHERS = {"Les marchés en un coup d'œil": 160, "Le chiffre du jour": 60, "À surveiller aujourd'hui": 70, "L'essentiel": 45}
 FORMATS = {"condense": .5, "standard": .75, "complet": 1}
 SITE = "https://le-coffre-patrimoine.vercel.app"
+
+
+def choisir(ids):
+    """Valeurs du catalogue, dans l'ordre choisi ; moins de 4 ou plus de 12 : la sélection par défaut (même règle que api/cours.js)."""
+    connues = {v["id"] for v in CATALOGUE}
+    v = list(dict.fromkeys(x for x in ids if isinstance(x, str) and x in connues)) if isinstance(ids, list) else []
+    return v if 4 <= len(v) <= 12 else list(VALEURS)
 
 
 def valider(m):
@@ -64,7 +79,7 @@ def valider(m):
                "titres": choix(s.get("titres"), ("numero", "filet", "bandeau", "simple"), d["titres"]),
                "entete": choix(s.get("entete"), ("plein", "sobre"), d["entete"]), "arrondis": borne(s.get("arrondis"), 0, 20, d["arrondis"]),
                "densite": choix(s.get("densite"), ("aere", "compact"), d["densite"]), "encadres": oui(s.get("encadres"), d["encadres"]),
-               "marches": choix(s.get("marches"), ("tableau", "liste"), d["marches"])},
+               "marches": choix(s.get("marches"), ("tableau", "cartes", "liste"), d["marches"])},
             "contenu": {"format": choix(c.get("format"), FORMATS, "standard"), "essentiel": oui(c.get("essentiel"), True),
                         "bouton": oui(c.get("bouton"), True), "ordre": list(ordre),
                         "masquees": [x for x in OPTIONNELLES if x in (c.get("masquees") or [])],
@@ -73,6 +88,10 @@ def valider(m):
                         "note": texte(c.get("note"), 500),
                         "jours": sorted({j for j in (c.get("jours") or []) if type(j) is int and 0 <= j <= 6}) or list(range(7)),
                         "heure": choix(c.get("heure"), HEURES, "09:00"), "question": oui(c.get("question"), True),
+                        "valeurs": choisir(c.get("valeurs")),
+                        "longueurs": {t: v for t, v in (c.get("longueurs") if isinstance(c.get("longueurs"), dict) else {}).items() if t in TITRES[:-1] and v in ("court", "long")},
+                        "niveau": choix(c.get("niveau"), NIVEAUX, "simple"), "reperes": oui(c.get("reperes"), True), "mots": oui(c.get("mots"), True),
+                        "reperes_choix": [x for x in LISTE_REPERES if x in (c.get("reperes_choix") or [])][:9],
                         "pause_du": c.get("pause_du") if isinstance(c.get("pause_du"), str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.get("pause_du")) else "",
                         "pause_au": c.get("pause_au") if isinstance(c.get("pause_au"), str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.get("pause_au")) else ""}}
 
@@ -91,8 +110,9 @@ def sections(m):
     """Titres attendus, dans l'ordre : rubriques non masquées, rubriques ajoutées, puis Sources."""
     c = m["contenu"]
     corps = [x for x in c["ordre"] if x not in c["masquees"]]
-    corps.insert(corps.index(TITRES[3]) + 1, REPERES)  # après la rubrique France, qui ne se masque pas
-    corps += [a["titre"] for a in c["ajouts"]] + [MOTS]
+    if c["reperes"]:
+        corps.insert(corps.index(TITRES[3]) + 1, REPERES)  # après la rubrique France, qui ne se masque pas
+    corps += [a["titre"] for a in c["ajouts"]] + ([MOTS] if c["mots"] else [])
     return (["L'essentiel"] if c["essentiel"] else []) + corps + ([QUESTION] if c["question"] else []) + ["Sources"]
 
 
@@ -108,8 +128,10 @@ def longueurs(m):
         if nom in NON_REDUITES:
             res[nom] = (bas, haut)
             continue
-        bas = max(round(bas * f), PLANCHERS.get(nom, 0))
-        res[nom] = (bas, max(round(haut * f), bas + 40))
+        p = POIDS.get(m["contenu"]["longueurs"].get(nom), 1)
+        n = len(m["contenu"]["valeurs"]) / 10 if nom == TITRES[1] else 1  # la rubrique marchés suit le nombre de valeurs
+        bas = max(round(bas * f * p * n), round(PLANCHERS.get(nom, 0) * n))
+        res[nom] = (bas, max(round(haut * f * p * n), bas + 40))
     return res
 
 
@@ -258,15 +280,31 @@ def rang_marche(l, st):
             f'<td style="padding:9px 0;{cellule}">{colorer(habiller(reste, st), not clair(st["carte"]))}</td></tr>')
 
 
+def cartes_marche(lignes, st):
+    """Marchés en cartes, deux par ligne : nom, niveau en grand, variation colorée, raison."""
+    texte, cellules, sombre = texte_mail(st), [], not clair(st["carte"])
+    police = f"font-family:{POLICES[st['police']]};color:{texte};"
+    for l in lignes:
+        nom, _, reste = l.partition(" : ")
+        niveau, suite = (re.split(r"\s*;\s*|,\s+", reste, maxsplit=1) + [""])[:2]  # la virgule des décimales n'est pas suivie d'une espace
+        cellules.append(f'<td width="50%" style="padding:12px 14px;border:4px solid {st["carte"]};border-radius:{st["arrondis"] + 4}px;background:{melange(st["lien"], .92) if not sombre else "#232328"};vertical-align:top;">'
+                        f'<div style="{police}font-size:13px;opacity:.75;">{normaliser(nom)}</div><div style="{police}font-size:{st["taille"] + 3}px;font-weight:700;line-height:1.4;">{normaliser(niveau)}</div>'
+                        f'<div style="{police}font-size:13px;line-height:1.45;">{colorer(habiller(suite, st), sombre)}</div></td>')
+    if len(cellules) % 2:
+        cellules.append('<td width="50%"></td>')
+    return "".join(f"<tr>{a}{b}</tr>" for a, b in zip(cellules[::2], cellules[1::2]))
+
+
 def section_mail(titre, corps, n, st):
     texte, r = texte_mail(st), st["arrondis"]
     if titre == "L'essentiel":
         return (f'<div style="background:{melange(st["lien"], .9)};border-left:4px solid {st["lien"]};border-radius:{r}px;padding:16px 18px;">'
                 f'<div style="font-family:{POLICES[st["police"]]};font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:{st["accent"] if clair(st["carte"]) else texte};margin-bottom:8px;">L\'essentiel</div>'
                 f'{habiller(corps, st)}</div>')
-    if (titre.startswith("Les marchés") and st["marches"] == "tableau" or titre == REPERES) and "<li" in corps:
+    if (titre.startswith("Les marchés") and st["marches"] != "liste" or titre == REPERES) and "<li" in corps:
         lignes = re.findall(r"<li[^>]*>(.*?)</li>", corps, re.S)
-        rangs = "".join(rang_marche(l, st) for l in lignes)
+        en_cartes = titre != REPERES and st["marches"] == "cartes"
+        rangs = cartes_marche(lignes, st) if en_cartes else "".join(rang_marche(l, st) for l in lignes)
         reste = re.sub(r"<ul[^>]*>.*?</ul>", "", corps, count=1, flags=re.S)
         corps_html = f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">{rangs}</table>{habiller(reste, st)}'
     else:
@@ -348,6 +386,10 @@ def modele(url=MODELE_URL):
     if c["question"]:
         print(f"QUESTION=oui : le Focus M2 se termine par <p><strong>Question d'examen :</strong> …</p>, une question courte de type partiel de M2 sur le mécanisme du jour ; "
               f"la rubrique <h2>{QUESTION}</h2>, juste avant Sources, donne la réponse rédigée et le raisonnement, avec la référence du texte. Elle n'apparaît pas dans le mail, seulement sur le Coffre")
+    print(f"NIVEAU={c['niveau']} : {NIVEAUX[c['niveau']]}")
+    print("VALEURS=" + " | ".join(next(v["nom"] for v in CATALOGUE if v["id"] == x) for x in c["valeurs"]))
+    if c["reperes"]:
+        print(f"REPERES_CHOIX={' | '.join(c['reperes_choix']) or 'libre, selon le cahier des charges'}")
     for a in c["ajouts"]:
         bas, haut = fourchette(a["mots"])
         print(f"AJOUT={a['titre']} ; {bas}-{haut} mots ; {a['consigne']}")

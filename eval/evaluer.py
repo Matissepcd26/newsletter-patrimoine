@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "routine"))
-from outils import MOTS, REPERES, charger_modele, longueurs  # noqa: E402
+from outils import CATALOGUE, MOTS, REPERES, charger_modele, longueurs  # noqa: E402
 
 FOURCHETTES = [("L'édito", 250, 300), ("Les marchés en un coup d'œil", 250, 300),
                ("Banques centrales et macro", 300, 350), ("France : épargne, fiscalité, immobilier", 350, 400),
@@ -37,6 +37,7 @@ def evaluer(page, objet):
     notes, ecarts = {}, []
     m = charger_modele()  # modèle réglé par Mathéo (/tmp/modele.json), sinon celui d'origine
     fourchettes = [(nom, bas, haut) for nom, (bas, haut) in longueurs(m).items()] + [FOURCHETTES[-1]]
+    choisies = [v for v in CATALOGUE if v["id"] in m["contenu"]["valeurs"]]
     avec_marches = "Les marchés en un coup d'œil" not in m["contenu"]["masquees"]
 
     attendus = [f[0] for f in fourchettes]
@@ -62,10 +63,10 @@ def evaluer(page, objet):
     c3 += 0 if listes_hors else 1
     marches = next((b for t, b in zip(titres, blocs) if t.startswith("Les marchés")), "")
     lignes = len(re.findall(r"<li", marches))
-    c3 += 2 if lignes == 10 or not avec_marches else 0
+    c3 += 2 if lignes == len(choisies) or not avec_marches else 0
     notes["C3"] = c3
-    if listes_hors or (avec_marches and lignes != 10) or "<table" in contenu:
-        ecarts.append(f"format : listes hors marchés/sources {listes_hors}, {lignes} lignes de marché")
+    if listes_hors or (avec_marches and lignes != len(choisies)) or "<table" in contenu:
+        ecarts.append(f"format : listes hors marchés/sources {listes_hors}, {lignes} lignes de marché sur {len(choisies)}")
 
     notes["C4"] = 2 if MENTION in texte(contenu) else 0
     m = re.match(rf"(?:☕|◆) .+ — ({JOURS}) (?:1er|\d{{1,2}}) \w+ \d{{4}} : (.+)$", objet.strip())
@@ -74,13 +75,17 @@ def evaluer(page, objet):
         ecarts.append(f"objet non conforme : {objet}")
 
     lignes_m = [texte(li) for li in re.findall(r"<li[^>]*>(.*?)</li>", marches, re.S)]
-    trouve = lambda cle: next((l for l in lignes_m if l.lower().startswith(cle.lower())), "")
+    trouve = lambda cle: next((l for l in lignes_m if re.match(rf"{re.escape(cle)}\b", l, re.I)), "")
     pb = lambda l: "%" in l and ("pb" in l or "point" in l)
-    formats = [re.search(r"\d,\d{4}", trouve("EUR/USD")), pb(trouve("OAT")), pb(trouve("Bund")), "$" in trouve("Or") and "once" in trouve("Or"),
-               "$" in trouve("Brent") and "baril" in trouve("Brent"), "$" in trouve("Bitcoin")]
-    notes["C7"] = round(2 * sum(bool(f) for f in formats) / 6, 2) if avec_marches else 2
+    def forme(v):  # unité attendue selon la valeur ; les indices n'en ont pas
+        l = trouve(v["nom"].split(" 10 ans")[0].split(" (")[0])
+        if v["source"] == "change":
+            return re.search(r"\d,\d{2}" if v["unite"] == "¥" else r"\d,\d{4}", l)
+        return pb(l) if v["unite"] == "%" else all(u in l for u in v["unite"].split("/"))
+    formats = [forme(v) for v in choisies if v["unite"] != "pts"]
+    notes["C7"] = round(2 * sum(bool(f) for f in formats) / len(formats), 2) if avec_marches and formats else 2
     if notes["C7"] < 2:
-        ecarts.append(f"formats marchés respectés : {sum(bool(f) for f in formats)}/6")
+        ecarts.append(f"formats marchés respectés : {sum(bool(f) for f in formats)}/{len(formats)}")
 
     notes["total_auto"] = round(sum(notes.values()), 2)
     notes["sur"] = 23

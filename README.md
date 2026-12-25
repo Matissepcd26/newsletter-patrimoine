@@ -24,7 +24,9 @@ Mathéo règle l'esthétique (couleurs, police, taille, largeur, titres) et le c
 
 ## Réglages de Mathéo (page Modèle du mail)
 
-Longueur (condensé, standard, complet), ordre et choix des rubriques, deux rubriques ajoutées, bloc L'essentiel, question d'examen (réponse sur le Coffre), bouton vers l'édition complète, en-tête, titres, marchés en tableau, espacement, encadrés, police, couleurs, jours et heure de réception, pause.
+Points de départ (Équilibré, Express, Approfondi, Examens), longueur (condensé, standard, complet) et longueur de chaque rubrique, niveau de vocabulaire, 4 à 12 valeurs de marché parmi 45, choix des repères, mots du jour, ordre et choix des rubriques, deux rubriques ajoutées, bloc L'essentiel, question d'examen (réponse sur le Coffre), bouton vers l'édition complète, en-tête, titres, marchés en tableau, cartes ou liste, espacement, encadrés, police, couleurs, jours et heure de réception, pause.
+
+Les valeurs proposées sont dans `vercel/valeurs.json`, lu par le relais des cours et par la routine : en ajouter une se fait à cet endroit, puis `python3 routine/marches.py tout` vérifie que chaque source répond.
 
 ## Qualité
 
