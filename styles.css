@@ -9,7 +9,7 @@
   --or: #9a5b00; --or-vif: #ffb547; --or-fond: #fbf0d9;
   --primary: #0b0b0d; --on-primary: #ffffff;
   --encre: #0b0b0d; --sur-encre: #f5f5f4; --sur-encre-2: rgb(245 245 244 / .68); --trait-encre: rgb(245 245 244 / .22);
-  --hausse: #177a3a; --baisse: #b42318; --danger: #b42318;
+  --hausse: #177a3a; --baisse: #b42318; --hausse-fond: #d9efe0; --baisse-fond: #f8dedb; --danger: #b42318;
   --ombre: 0 1px 2px rgb(11 11 13 / .05); --ombre-haute: 0 12px 32px rgb(11 11 13 / .08);
   --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -24,7 +24,7 @@
   --or: #ffb547; --or-fond: #2b200c;
   --primary: #f3f3f1; --on-primary: #0b0b0d;
   --encre: #141417;
-  --hausse: #4cc47e; --baisse: #f2867a; --danger: #f2867a;
+  --hausse: #4cc47e; --baisse: #f2867a; --hausse-fond: #173524; --baisse-fond: #3d201d; --danger: #f2867a;
   --ombre: none; --ombre-haute: 0 16px 40px rgb(0 0 0 / .4);
   color-scheme: dark;
 }
@@ -35,7 +35,7 @@
   --or: #ffb547; --or-fond: #2b200c;
   --primary: #f3f3f1; --on-primary: #0b0b0d;
   --encre: #141417;
-  --hausse: #4cc47e; --baisse: #f2867a; --danger: #f2867a;
+  --hausse: #4cc47e; --baisse: #f2867a; --hausse-fond: #173524; --baisse-fond: #3d201d; --danger: #f2867a;
   --ombre: none; --ombre-haute: 0 16px 40px rgb(0 0 0 / .4);
   color-scheme: dark;
 } }
@@ -128,6 +128,55 @@ main:focus { outline: none; }
 .tuiles .var { font: 500 13px var(--mono); font-variant-numeric: tabular-nums; }
 .tuiles .neutre { color: var(--muted); }
 .lecture-marches { display: -webkit-box; overflow: hidden; max-width: 80ch; color: var(--text-2); font-size: 15px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* Les cours en direct : dix valeurs avec leur courbe, puis la valeur choisie en grand */
+.tuiles.direct { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.tuiles.direct li { display: block; padding: 0; }
+.direct button { position: relative; display: grid; gap: 4px; width: 100%; height: 100%; padding: 14px 16px 12px; border: 0; background: none; text-align: left; cursor: pointer; transition: background-color .14s var(--courbe); }
+.direct button:hover, .direct button[aria-pressed="true"] { background: var(--surface-2); }
+.direct button[aria-pressed="true"]::before { content: ""; position: absolute; top: 0; left: 16px; width: 20px; height: 3px; border-radius: 0 0 3px 3px; background: var(--or); }
+.direct strong { color: var(--text); }
+.direct button:focus-visible { outline-offset: -3px; }
+.lu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ouvert { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--hausse); vertical-align: 2px; }
+.mini { display: block; width: 100%; height: 36px; margin-top: 4px; }
+.mini.sans { display: grid; align-items: center; color: var(--muted); font-size: 12px; line-height: 1.3; }
+.hausse { --trace: var(--hausse); } .baisse { --trace: var(--baisse); } .neutre { --trace: var(--muted); }
+.trace { fill: none; stroke: var(--trace); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.mini .trace { stroke-width: 1.5; }
+.aire { fill: var(--trace); opacity: .1; }
+.ref { stroke: var(--line-2); stroke-width: 1; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+.courbe { display: grid; gap: 12px; padding: 20px 24px; border: 1px solid var(--line); border-radius: var(--r-carte); background: var(--surface); }
+.courbe-tete { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 12px 24px; }
+.courbe h3 { margin: 0; font-size: 17px; font-weight: 600; }
+.courbe-prix { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.courbe-prix strong { font: 500 28px/1.3 var(--mono); font-variant-numeric: tabular-nums; }
+.courbe-prix .var { font: 500 15px var(--mono); }
+.durees { display: flex; padding: 3px; border: 1px solid var(--line-2); border-radius: var(--r-champ); background: var(--bg); }
+.durees button { min-height: 34px; padding: 0 12px; border: 0; border-radius: 7px; background: none; color: var(--text-2); font-size: 14px; font-weight: 500; cursor: pointer; }
+.durees button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 0 0 1px var(--line-2), var(--ombre); }
+.graphe { position: relative; min-height: 200px; padding-top: 28px; }
+.graphe svg { display: block; touch-action: pan-y; cursor: crosshair; }
+.fin, .viseur circle { fill: var(--trace); stroke: var(--surface); stroke-width: 2; }
+.viseur[hidden] { display: none; }
+.viseur line { stroke: var(--muted); stroke-width: 1; }
+.lecture-point { position: absolute; top: 0; left: 0; color: var(--text-2); font-size: 13px; line-height: 24px; white-space: nowrap; pointer-events: none; }
+.lecture-point strong { color: var(--text); font: 500 14px var(--mono); }
+.axe { display: flex; justify-content: space-between; padding-top: 8px; color: var(--muted); font: 400 12px var(--mono); }
+.bornes { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 12px 0 0; }
+.bornes dt { color: var(--muted); font-size: 13px; }
+.bornes dd { margin: 0; font: 500 15px var(--mono); }
+.courbe-def { max-width: 72ch; color: var(--text-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .arrive .mini, .graphe.arrive .dessin { animation: tracer .9s var(--courbe) backwards; }
+  .arrive li:nth-child(n+2) .mini { animation-delay: .06s; } .arrive li:nth-child(n+5) .mini { animation-delay: .14s; } .arrive li:nth-child(n+8) .mini { animation-delay: .22s; }
+  .graphe.arrive .fin { animation: poser .3s var(--courbe) .7s backwards; }
+  .marches-jour:not(.vu) :is(.mini, .dessin, .fin) { animation-play-state: paused; } /* la courbe se trace quand on arrive dessus */
+  .ouvert { animation: battre 2s ease-in-out infinite; }
+}
+@keyframes tracer { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes poser { from { opacity: 0; } }
+@keyframes battre { 50% { opacity: .35; } }
 
 /* La révision en cours : trois compteurs et leur répartition */
 .revision-jour { display: grid; gap: 16px; padding: 20px 24px; border: 1px solid var(--line); border-radius: var(--r-panneau); background: var(--surface); box-shadow: var(--ombre); }
@@ -417,7 +466,8 @@ main:focus { outline: none; }
   .entete { margin-bottom: 24px; }
   .registre a { grid-template-columns: 56px minmax(0, 1fr); }
   .registre .theme { display: none; }
-  .tuiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tuiles, .tuiles.direct { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .courbe { padding: 16px; }
   .fil .outils .btn span { display: none; }
   .fil .outils .btn { width: 40px; padding: 0; }
   .article { font-size: 16px; }

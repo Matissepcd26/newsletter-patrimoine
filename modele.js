@@ -8,7 +8,7 @@ const PALETTES = {Coffre: ["#111113", "#9a5b00", "#f2f2f3", "#ffffff"], Marine: 
   Forêt: ["#1f4d3a", "#1f6f8b", "#eef2ec", "#ffffff"], Bordeaux: ["#6b1d2a", "#8a2a3a", "#f6f0ee", "#ffffff"], Nuit: ["#ffb547", "#7cb4ff", "#0b0b0d", "#16161a"]};
 const ORIGINE = {style: {accent: "#111113", lien: "#9a5b00", fond: "#f2f2f3", carte: "#ffffff", police: "sans", taille: 16, largeur: 680, titres: "numero",
     entete: "plein", arrondis: 12, densite: "aere", encadres: true, marches: "tableau"},
-  contenu: {format: "condense", essentiel: true, bouton: true, ordre: RUBRIQUES, masquees: [], ajouts: [], suivre: [], note: "",
+  contenu: {format: "standard", essentiel: true, bouton: true, ordre: RUBRIQUES, masquees: [], ajouts: [], suivre: [], note: "",
     jours: [0, 1, 2, 3, 4, 5, 6], heure: "09:00", pause_du: "", pause_au: "", question: true}};
 const EXEMPLES = {
   "L'essentiel": "<ul><li>La Fed garde ses taux, mais deux membres voulaient déjà les relever.</li><li>À Paris, le CAC 40 finit stable avant la BCE.</li><li>Focus : la duration, ou pourquoi une obligation perd quand les taux montent.</li></ul>",
@@ -21,6 +21,9 @@ const EXEMPLES = {
   "Le chiffre du jour": "<p><strong>3,8 %</strong> : l'inflation de la zone euro en septembre, son plus haut depuis deux ans.</p>",
   "À surveiller aujourd'hui": "<ul><li>14 h 15 : décision de la BCE, conférence de presse à 14 h 45</li></ul>",
 };
+const AJOUTEES = {
+  "Les repères de l'épargnant": "<ul><li>Livret A : taux en vigueur ; date du dernier changement</li><li>Crédit immobilier : taux moyen ; mois de la mesure</li></ul>",
+  "Les mots du jour": "<ul><li><strong>Point de base</strong> : un centième de point. Un taux qui passe de 3,00 % à 3,25 % monte de 25 points de base.</li></ul>"};
 let modele = null, modeleDate = null, cleSession = "";
 
 const melange = (h, t) => "#" + [1, 3, 5].map(i => { const v = parseInt(h.slice(i, i + 2), 16); return Math.round(v + (255 - v) * t).toString(16).padStart(2, "0"); }).join("");
@@ -54,7 +57,7 @@ function sectionMail(titre, corps, n, st) {
   if (titre === "L'essentiel") return `<div style="background:${melange(st.lien, .9)};border-left:4px solid ${st.lien};border-radius:${r}px;padding:16px 18px;">
     <div style="font-family:${police};font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:${clair(st.carte) ? st.accent : texte};margin-bottom:8px;">L'essentiel</div>${habiller(corps, st)}</div>`;
   let html;
-  if (titre.startsWith("Les marchés") && st.marches === "tableau") {
+  if (titre.startsWith("Les marchés") && st.marches === "tableau" || titre.startsWith("Les repères")) {
     const rangs = [...corps.matchAll(/<li[^>]*>(.*?)<\/li>/gs)].map(([, l]) => `<tr><td style="padding:9px 10px 9px 0;border-bottom:1px solid ${ligne};font-family:${police};font-size:${st.taille - 1}px;font-weight:700;color:${texte};vertical-align:top;width:32%;">${sansBalises(l).split(" : ")[0]}</td>
       <td style="padding:9px 0;border-bottom:1px solid ${ligne};font-family:${police};font-size:${st.taille - 1}px;line-height:1.5;color:${texte};">${colorer(habiller(l.split(" : ").slice(1).join(" : ") || l, st), !clair(st.carte))}</td></tr>`).join("");
     html = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;">${rangs}</table>${habiller(corps.replace(/<ul[^>]*>.*?<\/ul>/s, ""), st)}`;
@@ -75,7 +78,8 @@ function mailApercu(m) {
   const liste = [...(c.essentiel ? ["L'essentiel"] : []), ...c.ordre.filter(t => !c.masquees.includes(t))];
   let n = 0;
   const exemple = t => t === "Focus M2" && c.question ? EXEMPLES[t] + "<p><strong>Question d'examen :</strong> pourquoi une obligation à duration longue perd-elle plus quand les taux montent ?</p>" : EXEMPLES[t];
-  const rubriques = [...liste.map(t => [t, exemple(t)]), ...c.ajouts.filter(a => a.titre).map(a => [echap(a.titre), `<p>Environ ${a.mots} mots. ${echap(a.consigne || "Consigne à préciser.")}</p>`])]
+  const [reperes, mots] = Object.entries(AJOUTEES);
+  const rubriques = [...liste.flatMap(t => t.startsWith("France") ? [[t, exemple(t)], reperes] : [[t, exemple(t)]]), ...c.ajouts.filter(a => a.titre).map(a => [echap(a.titre), `<p>Environ ${a.mots} mots. ${echap(a.consigne || "Consigne à préciser.")}</p>`]), mots]
     .map(([t, corps], i) => `<tr><td style="padding:${i ? marge : pad}px ${pad}px 0;">${sectionMail(t, corps, t === "L'essentiel" ? 0 : ++n, st)}</td></tr>`).join("");
   const pied = clair(st.carte) ? "#6b6b70" : "#a1a1aa";
   const question = c.question ? `<tr><td style="padding:${marge}px ${pad}px 0;"><div style="${police}font-size:${st.taille - 1}px;line-height:1.5;color:${texte};padding:14px 16px;border:1px dashed ${clair(st.carte) ? melange(texte, .7) : "#444"};border-radius:${st.arrondis}px;"><b>Question d'examen :</b> la réponse et le raisonnement sont sur le Coffre. <a href="#" style="color:${st.lien};">Voir la réponse</a></div></td></tr>` : "";
@@ -112,7 +116,7 @@ function vueModele() {
       <p class="meta" id="v-format"></p>
       ${caseACocher("essentiel", "Bloc « L'essentiel » en tête : les trois faits à retenir")}${caseACocher("bouton", "Bouton vers l'édition complète et ses sources")}${caseACocher("question", "Question d'examen à la fin du Focus, réponse sur le Coffre")}
       <div class="champ">Rubriques : coche celles à garder, ordonne avec les flèches<ol class="ordre" id="ordre"></ol></div>
-      <p class="meta">L'édito, la France et le Focus M2 restent toujours. Les sources sont sur le Coffre, plus dans le mail.</p></fieldset>
+      <p class="meta">L'édito, la France et le Focus M2 restent toujours. Les repères de l'épargnant et les mots du jour aussi. Les sources sont sur le Coffre, pas dans le mail.</p></fieldset>
     <fieldset><legend>Couleurs</legend>
       <div class="palettes">${Object.entries(PALETTES).map(([n, c]) => `<button type="button" data-palette="${n}"><span style="background:linear-gradient(90deg, ${c[0]} 50%, ${c[1]} 50%)"></span>${n}</button>`).join("")}</div>
       <div class="couleurs">${[["accent", "En-tête"], ["lien", "Repères"], ["fond", "Fond"], ["carte", "Carte"]].map(([k, l]) => `<label><input type="color" name="${k}">${l}</label>`).join("")}</div>
@@ -147,8 +151,8 @@ function lireForm() {
       jours: [...f.querySelectorAll("[name=jour]:checked")].map(x => +x.value), heure: radio("heure"), pause_du: v("pause_du"), pause_au: v("pause_au")}};
 }
 
-const MOTS_FORMAT = {condense: "Environ 1 200 à 1 600 mots, 6 minutes de lecture.", standard: "Environ 1 800 à 2 100 mots, 9 minutes de lecture.",
-  complet: "Environ 2 300 à 2 600 mots, 12 minutes de lecture."};
+const MOTS_FORMAT = {condense: "Environ 1 400 à 2 000 mots, 8 minutes de lecture.", standard: "Environ 1 900 à 2 500 mots, 10 minutes de lecture.",
+  complet: "Environ 2 400 à 3 100 mots, 13 minutes de lecture."};
 
 function majApercu() {
   lireForm();

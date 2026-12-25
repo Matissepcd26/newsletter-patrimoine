@@ -15,13 +15,13 @@
 - **Typographie** : Geist pour le texte et les titres, Geist Mono pour les dates, compteurs et chiffres. Poids 400 à 600, casse de phrase partout, pas d'italique d'emphase, pas de capitales espacées. Polices hébergées dans `polices/`.
 - **Espace** : grille de 4 px. Rayons : champs 10 px, cartes 14 px, panneaux 18 px. Aucun bouton en pilule.
 - **Icônes** : Phosphor (regular), en sprite SVG dans `index.html`, 18 px, couleur du texte.
-- **Mouvement** : une seule courbe, `cubic-bezier(.22, 1, .36, 1)`, de 120 à 320 ms, sur `transform` et `opacity` seulement. Les animations s'arrêtent si le système en demande moins.
+- **Mouvement** : une seule courbe, `cubic-bezier(.22, 1, .36, 1)`, de 120 à 320 ms, sur `transform` et `opacity` seulement. Exception : les courbes des marchés se tracent en 900 ms, et le point vert bat tant que la séance est ouverte. Les animations s'arrêtent si le système en demande moins.
 - **Textes** : aucun tiret long, aucun point d'exclamation, pas de point final sur les libellés courts.
 
 ## Structure
 - **Ordinateur** : rail fixe de 88 px, libellés toujours visibles, trait d'or sur la rubrique active. L'aiguille du logo tourne vers la rubrique ouverte.
 - **Téléphone** (moins de 860 px) : barre du haut (logo, À propos, thème) et barre d'onglets en bas, qui respecte la zone de sécurité de l'iPhone.
-- **Vues** : Aujourd'hui (l'édition et sa fraîcheur, la fiche Focus, la révision en cours et son point faible par thème, les marchés du jour, les éditions précédentes, le programme de la semaine), Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
+- **Vues** : Aujourd'hui (l'édition et sa fraîcheur, la fiche Focus, la révision en cours et son point faible par thème, les cours en direct avec leur courbe et la valeur choisie en grand, les éditions précédentes, le programme de la semaine), Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
 - **États** : squelette pendant le chargement, état vide qui dit quoi faire, erreur avec un bouton Réessayer.
 
 ## Fichiers

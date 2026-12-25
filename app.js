@@ -225,6 +225,7 @@ async function initJour() {
     const k = ed.sections.findIndex(s => /^Les marchés/.test(s.titre));
     if (k >= 0) remplirMarches(e.date, ed.sections[k].html, `s${k}`); // même ancre que la rubrique dans le lecteur
   } catch { $("#essentiel")?.remove(); }
+  Cours.demarrer();
   try {
     const f = await (await fetch(`archives/${e.date}.faits.json`)).json(), p = $("#preuves-jour");
     if (p && f.length) { p.innerHTML = `${icone("check")}<span>${pluriel(f.length, "fait vérifié", "faits vérifiés")}</span>`; p.hidden = false; }
@@ -367,7 +368,7 @@ async function chargerEdition(date, ancre) {
     const id = (s, k) => /^Focus/.test(s.titre) ? "focus" : `s${k}`;
     zone.innerHTML = `<nav class="sommaire" aria-label="Sommaire">${ed.sections.map((s, k) => `<a href="#/n/${date}" data-ancre="${id(s, k)}">${echap(s.titre)}</a>`).join("")}<a href="#/n/${date}" data-ancre="verifs">Vérifications</a></nav>
       <div class="article">${ed.sections.map((s, k) => {
-        let html = /^Les marchés/.test(s.titre) ? marches(s.html) : s.html;
+        let html = /^Les (marchés|repères)/.test(s.titre) ? marches(s.html) : s.html;
         if (id(s, k) === "focus" && ed.reponse) html += `<details class="reponse"><summary>Voir la réponse</summary><div class="reponse-corps">${ed.reponse}</div></details>`;
         return `<section id="${id(s, k)}"${id(s, k) === "focus" ? ' class="fiche"' : ""}><h2>${echap(s.titre)}</h2>${html}</section>`;
       }).join("")}${verifications(faits)}</div>`;
