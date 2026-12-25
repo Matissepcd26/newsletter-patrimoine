@@ -76,7 +76,8 @@ function route() {
 }
 
 function clic(ev) {
-  const t = ev.target;
+  const t = ev.target, r = t.closest("[data-theme-revision]");
+  if (r) Revision.filtrer(r.dataset.themeRevision); // le lien ouvre ensuite Réviser sur ce thème
   if (t.closest("#oublier")) return oublier();
   if (t.closest("#theme")) return changerTheme();
   if (t.closest("#signaler")) return formulaireSignalement();
@@ -197,6 +198,7 @@ function aujourdhui() {
         <div class="tete"><h2 id="titre-revision">Révision</h2><a class="btn" href="#/reviser">${b.revoir + b.sues ? "Reprendre" : "Commencer"}</a></div>
         <div class="compteurs">${compteurs.map(([c, l, n]) => `<p class="${c}"><span>${l}</span><strong>${n}</strong></p>`).join("")}</div>
         <div class="repartition" role="img" aria-label="${b.revoir} à revoir, ${b.sues} sues, ${b.nouvelles} nouvelles">${compteurs.slice(0, 2).map(([c, , n]) => `<i class="${c}" style="width: ${(n / total * 100).toFixed(1)}%"></i>`).join("")}</div>
+        ${b.faibles.length ? `<div class="faibles"><p class="note">À reprendre en priorité</p><ul>${b.faibles.map(f => `<li><a href="#/reviser" data-theme-revision="${echap(f.theme)}"><span>${echap(f.theme)}</span><span class="mono">${f.revoir} à revoir</span></a></li>`).join("")}</ul></div>` : ""}
       </section>
     </aside>
     <section class="marches-jour" id="marches-jour" aria-labelledby="titre-marches" hidden></section>

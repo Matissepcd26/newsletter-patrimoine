@@ -116,10 +116,17 @@ const Revision = (() => {
   }
 
   // Pour l'accueil. shortcut : une édition pas encore lue compte comme une question nouvelle (vrai pour le format actuel) ; exact après une visite de Réviser
+  // Le point faible : les thèmes qui comptent le plus de questions à revoir, à égalité la plus forte part à revoir
   function bilan(entrees) {
-    const avec = entrees.filter(e => questions[e.date] !== 0), n = v => avec.filter(e => etats[e.date]?.etat === v).length;
-    return {revoir: n("revoir"), sues: n("su"), nouvelles: avec.filter(e => !etats[e.date]).length};
+    const avec = entrees.filter(e => questions[e.date] !== 0), n = v => avec.filter(e => etats[e.date]?.etat === v).length, t = {};
+    for (const e of avec) { const s = etats[e.date]?.etat; if (s === "su" || s === "revoir") (t[e.theme] ||= {revoir: 0, su: 0})[s]++; }
+    const part = c => c.revoir / (c.revoir + c.su);
+    const faibles = Object.entries(t).filter(([, c]) => c.revoir).sort(([, a], [, b]) => b.revoir - a.revoir || part(b) - part(a)).slice(0, 3).map(([theme, c]) => ({theme, revoir: c.revoir}));
+    return {revoir: n("revoir"), sues: n("su"), nouvelles: avec.filter(e => !etats[e.date]).length, faibles};
   }
 
-  return {analyser, vue, demarrer, touche, bilan, question: d => questions[d] || null};
+  // Depuis l'accueil : ouvrir Réviser sur un thème, les questions à revoir en tête
+  const filtrer = t => { theme = THEMES.includes(t) ? t : "Tous"; mode = "toutes"; };
+
+  return {analyser, vue, demarrer, touche, bilan, filtrer, question: d => questions[d] || null};
 })();

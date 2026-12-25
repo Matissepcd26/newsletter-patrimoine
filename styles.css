@@ -141,6 +141,11 @@ main:focus { outline: none; }
 .compteurs .su span::before, .repartition .su { background: var(--text-2); }
 .compteurs strong { font: 500 24px/1.1 var(--mono); font-variant-numeric: tabular-nums; }
 .repartition { display: flex; height: 6px; overflow: hidden; border-radius: 3px; background: var(--surface-3); }
+.faibles { display: grid; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+.faibles ul { list-style: none; padding: 0; display: grid; gap: 2px; }
+.faibles a { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 6px 8px; margin: 0 -8px; border-radius: 8px; color: var(--text); font-size: 14px; text-decoration: none; transition: background-color .14s var(--courbe); }
+.faibles a:hover { background: var(--surface-2); }
+.faibles .mono { flex: none; color: var(--or); font-size: 13px; }
 
 /* Le cadran de la semaine : sept secteurs, un thème par jour, l'aiguille indique le choix */
 .cadran-semaine { position: relative; width: min(100%, 360px); aspect-ratio: 1; margin-inline: auto; }
