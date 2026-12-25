@@ -501,7 +501,7 @@ main:focus { outline: none; }
 .e-jour text { fill: var(--muted); font: 500 7.5px var(--sans); text-anchor: middle; dominant-baseline: central; transition: fill .2s var(--courbe); }
 .e-jour:hover text { fill: var(--text-2); }
 .e-jour[aria-pressed="true"] text { fill: var(--text); }
-.e-moyeu { fill: var(--or-vif); mix-blend-mode: multiply; pointer-events: none; }
+.e-moyeu { fill: var(--or-vif); mix-blend-mode: multiply; opacity: .6; pointer-events: none; }
 .e-cadran .aiguille { transition: transform .5s var(--courbe); }
 .e-cadran .aiguille rect { fill: var(--or-vif); }
 .e-theme { position: relative; display: grid; justify-items: center; gap: 2px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
