@@ -1,7 +1,7 @@
 // Le Coffre : cours des valeurs choisies et leur courbe. GET ?plage=1j|1m|1a&ids=cac,or (dix valeurs par défaut) ; GET ?catalogue=1 : la liste proposée.
 // Même sources que routine/marches.py (Yahoo Finance, CNBC), relayées ici parce qu'elles refusent les appels directs d'un navigateur.
-import { createRequire } from "node:module";
-export const CATALOGUE = createRequire(import.meta.url)("../valeurs.json"); // liste unique, lue aussi par api/modele.js et la routine
+import CATALOGUE from "../valeurs.json" with {type: "json"}; // import standard : Vercel n'embarque pas un fichier lu autrement
+export { CATALOGUE }; // liste unique, lue aussi par api/modele.js et la routine
 export const DEFAUT = ["cac", "sp500", "nasdaq", "stoxx", "eurusd", "oat", "bund", "or", "brent", "btc"];
 export const MIN = 4, MAX = 12;
 // Seules les valeurs du catalogue passent, sans doublon ; moins de min ou plus de MAX : la sélection par défaut
