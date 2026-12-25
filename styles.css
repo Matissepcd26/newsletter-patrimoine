@@ -269,6 +269,7 @@ main:focus { outline: none; }
 /* Lecteur : une colonne de lecture, le sommaire à côté, la fiche Focus en carte */
 .fil { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 24px; }
 .outils { display: flex; flex-wrap: wrap; gap: 4px; }
+#marches-jour .outils { align-items: center; gap: 8px 16px; }
 .lecteur-tete { display: grid; gap: 12px; margin-bottom: 32px; max-width: 72ch; }
 .lecteur-tete h1 { font-size: clamp(32px, 3.6vw, 48px); }
 .lecteur-tete .focus-lien { color: var(--text-2); }
