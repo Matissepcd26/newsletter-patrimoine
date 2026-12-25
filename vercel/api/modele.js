@@ -10,7 +10,7 @@ const OPTIONNELLES = ["Les marchés en un coup d'œil", "Banques centrales et ma
 const ORDRE = ["L'édito", OPTIONNELLES[0], OPTIONNELLES[1], "France : épargne, fiscalité, immobilier", OPTIONNELLES[2], "Focus M2", OPTIONNELLES[3], OPTIONNELLES[4]];
 const DEFAUT = {style: {accent: "#111113", lien: "#9a5b00", fond: "#f2f2f3", carte: "#ffffff", police: "sans", taille: 16, largeur: 680, titres: "numero",
     entete: "plein", arrondis: 12, densite: "aere", encadres: true, marches: "tableau"},
-  contenu: {format: "condense", essentiel: true, bouton: true, ordre: ORDRE, masquees: [], ajouts: [], suivre: [], note: "",
+  contenu: {format: "standard", essentiel: true, bouton: true, ordre: ORDRE, masquees: [], ajouts: [], suivre: [], note: "",
     jours: [0, 1, 2, 3, 4, 5, 6], heure: "09:00", pause_du: "", pause_au: "", question: true}};
 const jour = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : "";
 
@@ -23,14 +23,14 @@ const oui = (v, d) => typeof v === "boolean" ? v : d;
 
 function valider(m) {
   const s = m?.style || {}, c = m?.contenu || {}, d = DEFAUT.style;
-  const pris = [...FIXES, ...OPTIONNELLES].map(t => t.toLowerCase());
+  const pris = [...FIXES, ...OPTIONNELLES, "Les repères de l'épargnant", "Les mots du jour"].map(t => t.toLowerCase());
   return {
     style: {accent: hex(s.accent, d.accent), lien: hex(s.lien, d.lien), fond: hex(s.fond, d.fond), carte: hex(s.carte, d.carte),
       police: ["serif", "sans", "systeme"].includes(s.police) ? s.police : d.police, taille: borne(s.taille, 15, 18, d.taille),
       largeur: borne(s.largeur, 560, 720, d.largeur), titres: choix(s.titres, ["numero", "filet", "bandeau", "simple"], d.titres),
       entete: choix(s.entete, ["plein", "sobre"], d.entete), arrondis: borne(s.arrondis, 0, 20, d.arrondis),
       densite: choix(s.densite, ["aere", "compact"], d.densite), encadres: oui(s.encadres, d.encadres), marches: choix(s.marches, ["tableau", "liste"], d.marches)},
-    contenu: {format: choix(c.format, ["condense", "standard", "complet"], "condense"), essentiel: oui(c.essentiel, true), bouton: oui(c.bouton, true),
+    contenu: {format: choix(c.format, ["condense", "standard", "complet"], "standard"), essentiel: oui(c.essentiel, true), bouton: oui(c.bouton, true),
       ordre: liste(c.ordre).length === ORDRE.length && [...c.ordre].sort().join("|") === [...ORDRE].sort().join("|") ? [...c.ordre] : ORDRE,
       masquees: OPTIONNELLES.filter(t => liste(c.masquees).includes(t)),
       ajouts: liste(c.ajouts).slice(0, 2).map(a => ({titre: texte(a?.titre, 60), consigne: texte(a?.consigne, 400), mots: borne(a?.mots, 60, 250, 120)}))

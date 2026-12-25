@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "routine"))
-from outils import charger_modele, longueurs  # noqa: E402
+from outils import MOTS, REPERES, charger_modele, longueurs  # noqa: E402
 
 FOURCHETTES = [("L'édito", 250, 300), ("Les marchés en un coup d'œil", 250, 300),
                ("Banques centrales et macro", 300, 350), ("France : épargne, fiscalité, immobilier", 350, 400),
@@ -58,7 +58,7 @@ def evaluer(page, objet):
     ecarts.append(f"total : {total} mots hors Sources")
 
     c3 = 0 if "<table" in contenu else 1
-    listes_hors = [t for t, b in zip(titres, blocs) if "<ul" in b and not t.startswith(("Les marchés", "Sources", "L'essentiel", "Réponse à la question"))]
+    listes_hors = [t for t, b in zip(titres, blocs) if "<ul" in b and not t.startswith(("Les marchés", "Sources", "L'essentiel", "Réponse à la question", REPERES, MOTS))]
     c3 += 0 if listes_hors else 1
     marches = next((b for t, b in zip(titres, blocs) if t.startswith("Les marchés")), "")
     lignes = len(re.findall(r"<li", marches))

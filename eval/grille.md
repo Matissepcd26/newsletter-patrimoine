@@ -13,9 +13,9 @@ Objectif de la boucle : au moins 95/100 sur deux newsletters de test consécutiv
 - **B3 Statut des textes (3)** : chaque mesure fiscale précise son stade (en vigueur, voté, projet, amendement).
 
 ## C. Cahier des charges — 25 points (`eval/evaluer.py`, automatique)
-- **C1 (5)** : les 9 titres `<h2>` exacts, dans l'ordre.
-- **C2 (8)** : 4 points pour un total de 2 300 à 2 600 mots hors Sources, et 4 points au prorata des sections dans leur fourchette.
-- **C3 (4)** : aucun tableau, des listes seulement pour les marchés et les sources, exactement 10 lignes de marché.
+- **C1 (5)** : les 11 titres `<h2>` exacts, dans l'ordre.
+- **C2 (8)** : 4 points pour un total dans la fourchette du format choisi, hors Sources, et 4 points au prorata des sections dans leur fourchette.
+- **C3 (4)** : aucun tableau, des listes seulement pour les marchés, les repères, les mots du jour et les sources, exactement 10 lignes de marché.
 - **C4 (2)** : la mention finale exacte.
 - **C5 (2)** : un objet au format « ☕ NOM — jour date : titre », avec un titre de moins de 8 mots.
 - **C6 (2)** : le Focus suit la rotation du jour et ne reprend aucun Focus des 30 derniers jours.

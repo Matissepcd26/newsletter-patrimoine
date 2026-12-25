@@ -30,15 +30,17 @@ POLICES = {"serif": "Georgia,'Times New Roman',serif", "sans": "'Helvetica Neue'
            "systeme": "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif"}
 DEFAUT = {"style": {"accent": "#111113", "lien": "#9a5b00", "fond": "#f2f2f3", "carte": "#ffffff", "police": "sans", "taille": 16,
                     "largeur": 680, "titres": "numero", "entete": "plein", "arrondis": 12, "densite": "aere", "encadres": True, "marches": "tableau"},
-          "contenu": {"format": "condense", "essentiel": True, "bouton": True, "ordre": TITRES[:-1], "masquees": [], "ajouts": [], "suivre": [], "note": "",
+          "contenu": {"format": "standard", "essentiel": True, "bouton": True, "ordre": TITRES[:-1], "masquees": [], "ajouts": [], "suivre": [], "note": "",
                       "jours": list(range(7)), "heure": "09:00", "pause_du": "", "pause_au": "", "question": True}}
 QUESTION = "Réponse à la question d'examen"
+REPERES, MOTS = "Les repères de l'épargnant", "Les mots du jour"  # toujours présentes, hors de l'ordre réglé par Mathéo
 HEURES = ("08:00", "08:30", "09:00", "09:30")
 # Longueurs du cahier des charges (format complet), réduites selon le format choisi, avec un plancher par rubrique.
 LONGUEURS = {"L'édito": (250, 300), "Les marchés en un coup d'œil": (250, 300), "Banques centrales et macro": (300, 350),
              "France : épargne, fiscalité, immobilier": (350, 400), "Monde et sujets sensibles": (300, 350), "Focus M2": (500, 600),
-             "Le chiffre du jour": (80, 120), "À surveiller aujourd'hui": (120, 150), "L'essentiel": (45, 130), "Réponse à la question d'examen": (50, 130)}
-NON_REDUITES = ("L'essentiel", "Réponse à la question d'examen")  # longueur fixe, quel que soit le format
+             "Le chiffre du jour": (80, 120), "À surveiller aujourd'hui": (120, 150), "L'essentiel": (45, 130), "Réponse à la question d'examen": (50, 130),
+             REPERES: (90, 180), MOTS: (70, 140)}
+NON_REDUITES = ("L'essentiel", "Réponse à la question d'examen", REPERES, MOTS)  # longueur fixe, quel que soit le format
 PLANCHERS = {"Les marchés en un coup d'œil": 160, "Le chiffre du jour": 60, "À surveiller aujourd'hui": 70, "L'essentiel": 45}
 FORMATS = {"condense": .5, "standard": .75, "complet": 1}
 SITE = "https://le-coffre-patrimoine.vercel.app"
@@ -50,7 +52,7 @@ def valider(m):
     hexa = lambda v, x: v.lower() if isinstance(v, str) and re.fullmatch(r"#[0-9a-fA-F]{6}", v) else x
     borne = lambda v, a, b, x: v if type(v) is int and a <= v <= b else x
     texte = lambda v, n: " ".join(re.sub(r"[<>{}\x00-\x1f]", " ", str(v or "")).split())[:n]
-    pris = [x.lower() for x in TITRES]
+    pris = [x.lower() for x in (*TITRES, REPERES, MOTS)]
     ajouts = [{"titre": texte(a.get("titre"), 60), "consigne": texte(a.get("consigne"), 400), "mots": borne(a.get("mots"), 60, 250, 120)}
               for a in (c.get("ajouts") or [])[:2] if isinstance(a, dict)]
     choix = lambda v, permis, x: v if v in permis else x
@@ -63,7 +65,7 @@ def valider(m):
                "entete": choix(s.get("entete"), ("plein", "sobre"), d["entete"]), "arrondis": borne(s.get("arrondis"), 0, 20, d["arrondis"]),
                "densite": choix(s.get("densite"), ("aere", "compact"), d["densite"]), "encadres": oui(s.get("encadres"), d["encadres"]),
                "marches": choix(s.get("marches"), ("tableau", "liste"), d["marches"])},
-            "contenu": {"format": choix(c.get("format"), FORMATS, "condense"), "essentiel": oui(c.get("essentiel"), True),
+            "contenu": {"format": choix(c.get("format"), FORMATS, "standard"), "essentiel": oui(c.get("essentiel"), True),
                         "bouton": oui(c.get("bouton"), True), "ordre": list(ordre),
                         "masquees": [x for x in OPTIONNELLES if x in (c.get("masquees") or [])],
                         "ajouts": [a for a in ajouts if a["titre"] and a["consigne"] and not any(a["titre"].lower().startswith(p) for p in pris)],
@@ -88,7 +90,9 @@ def charger_modele():
 def sections(m):
     """Titres attendus, dans l'ordre : rubriques non masquées, rubriques ajoutées, puis Sources."""
     c = m["contenu"]
-    corps = [x for x in c["ordre"] if x not in c["masquees"]] + [a["titre"] for a in c["ajouts"]]
+    corps = [x for x in c["ordre"] if x not in c["masquees"]]
+    corps.insert(corps.index(TITRES[3]) + 1, REPERES)  # après la rubrique France, qui ne se masque pas
+    corps += [a["titre"] for a in c["ajouts"]] + [MOTS]
     return (["L'essentiel"] if c["essentiel"] else []) + corps + ([QUESTION] if c["question"] else []) + ["Sources"]
 
 
@@ -260,7 +264,7 @@ def section_mail(titre, corps, n, st):
         return (f'<div style="background:{melange(st["lien"], .9)};border-left:4px solid {st["lien"]};border-radius:{r}px;padding:16px 18px;">'
                 f'<div style="font-family:{POLICES[st["police"]]};font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:{st["accent"] if clair(st["carte"]) else texte};margin-bottom:8px;">L\'essentiel</div>'
                 f'{habiller(corps, st)}</div>')
-    if titre.startswith("Les marchés") and st["marches"] == "tableau" and "<li" in corps:
+    if (titre.startswith("Les marchés") and st["marches"] == "tableau" or titre == REPERES) and "<li" in corps:
         lignes = re.findall(r"<li[^>]*>(.*?)</li>", corps, re.S)
         rangs = "".join(rang_marche(l, st) for l in lignes)
         reste = re.sub(r"<ul[^>]*>.*?</ul>", "", corps, count=1, flags=re.S)
@@ -505,7 +509,7 @@ def archiver(site, objet, focus):
     recherche = dossier / "recherche.json"
     textes = json.loads(recherche.read_text(encoding="utf-8")) if recherche.exists() else {}
     fragment = open("/tmp/fragment.html", encoding="utf-8").read() if Path("/tmp/fragment.html").exists() else ""
-    textes[date] = " ".join(normaliser(c) for t, c in blocs(fragment) if t.startswith(("Focus M2", QUESTION)))[:6000]
+    textes[date] = " ".join(normaliser(c) for t, c in blocs(fragment) if t.startswith(("Focus M2", MOTS, QUESTION)))[:6000]
     recherche.write_text(json.dumps(textes, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"ARCHIVE={date}.html ; {len(entrees)} newsletter(s) archivée(s)")
 

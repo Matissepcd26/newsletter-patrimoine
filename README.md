@@ -28,6 +28,8 @@ Longueur (condensé, standard, complet), ordre et choix des rubriques, deux rubr
 
 ## Qualité
 
+- `routine/sources.py` relève avant toute recherche les publications du matin (BCE, Fed, INSEE, BOFiP, Parlement, presse) et les repères officiels.
+- `vercel/api/cours.js` relaie les cours et leur courbe pour l'accueil du Coffre ; test : `node vercel/cours.test.js`.
 - `routine/marches.py` lit les 10 dernières clôtures de marché (Yahoo Finance, CNBC) avant toute recherche.
 - `routine/outils.py chiffres` refuse tout chiffre de la newsletter absent du journal des faits. `routine/outils.py journal` refuse tout fait dont l'extrait cité ne contient pas la valeur.
 - Avant l'envoi, un sous-agent neuf revérifie chaque fait, et `eval/evaluer.py` contrôle le cahier des charges.
