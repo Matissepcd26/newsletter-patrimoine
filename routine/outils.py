@@ -298,7 +298,7 @@ def cartes_marche(lignes, st):
 def section_mail(titre, corps, n, st):
     texte, r = texte_mail(st), st["arrondis"]
     if titre == "L'essentiel":
-        return (f'<div style="background:{melange(st["lien"], .9)};border-left:4px solid {st["lien"]};border-radius:{r}px;padding:16px 18px;">'
+        return (f'<div style="background:{melange(st["lien"], .9) if clair(st["carte"]) else "#232328"};border-left:4px solid {st["lien"]};border-radius:{r}px;padding:16px 18px;">'
                 f'<div style="font-family:{POLICES[st["police"]]};font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:{st["accent"] if clair(st["carte"]) else texte};margin-bottom:8px;">L\'essentiel</div>'
                 f'{habiller(corps, st)}</div>')
     if (titre.startswith("Les marchés") and st["marches"] != "liste" or titre == REPERES) and "<li" in corps:
@@ -358,7 +358,7 @@ def mail(nom, objet, focus, fragment, st, contenu, jour_iso, entete_date):
 <tr><td class="int" style="padding:{pad + 4}px {pad}px {pad}px;background:{fond_tete};{'' if plein else f'border-bottom:1px solid {melange(texte, .85)};'}{police}">
 <div style="font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:{texte_tete};"><span style="color:{st['lien'] if not plein else '#ffb547'};">◆</span> {html.escape(nom)}</div>
 <div style="font-size:14px;color:{texte_tete};opacity:.75;margin-top:6px;">{entete_date}</div>
-<div style="display:inline-block;margin-top:12px;padding:6px 12px;border-radius:999px;background:{'rgba(255,255,255,.12)' if plein and not clair(st['accent']) else melange(st['lien'], .88)};color:{texte_tete};font-size:13px;font-weight:600;">Focus du jour : {html.escape(focus)}</div></td></tr>
+<div style="display:inline-block;margin-top:12px;padding:6px 12px;border-radius:999px;background:{'rgba(255,255,255,.12)' if plein and not clair(st['accent']) else '#232328' if not plein and not clair(st['carte']) else melange(st['lien'], .88)};color:{texte_tete};font-size:13px;font-weight:600;">Focus du jour : {html.escape(focus)}</div></td></tr>
 {''.join(rubriques)}{bouton}
 <tr><td class="int" style="padding:{marge}px {pad}px {pad}px;{police}font-size:12px;line-height:1.6;color:{pied_couleur};">
 {re.sub(r'<p[^>]*>', f'<p style="margin:0 0 8px;{police}font-size:12px;line-height:1.6;color:{pied_couleur};">', mention)}
