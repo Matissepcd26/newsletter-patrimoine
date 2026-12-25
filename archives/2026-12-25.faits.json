@@ -1,0 +1,1055 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 24/12",
+  "valeur": "8 382,20",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +0,32 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "+0,32 %",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +0,32 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 hausse en points (Boursorama/AFP)",
+  "valeur": "26,52",
+  "extrait": "L'indice vedette CAC 40 a gagné 0,32 %, soit 26,52 points",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 semaine",
+  "valeur": "2,79 %",
+  "extrait": "Sur la semaine, écourtée par Noël, il a pris 2,79 %",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC volumes",
+  "valeur": "700 millions",
+  "extrait": "Les volumes d'échanges ont été particulièrement maigres, à moins de 700 millions d'euros",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Renault",
+  "valeur": "2,06 %",
+  "extrait": "Renault: +2.06% at €29.20, following its Japanese partner Nissan",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC sixième séance de hausse",
+  "valeur": "sixième",
+  "extrait": "CAC 40 : +0,32 % à 8 382,2 points, sa sixième séance consécutive en hausse",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Allemagne Italie Suisse fermées",
+  "valeur": "fermés",
+  "extrait": "Les marchés financiers en Allemagne, en Suisse et en Italie sont restés fermés ce jeudi",
+  "media": "Zonebourse (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.zonebourse.com/actualite-bourse/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-ce7959dbd881f327",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 430,93",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +0,71 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "+0,71 %",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +0,71 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "25 187,15",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +0,63 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "+0,63 %",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +0,63 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Wall Street séance écourtée 13 h",
+  "valeur": "13",
+  "extrait": "Wall Street closed higher on Christmas Eve 2026, Thursday, December 24, in a shortened session that ended at 1 p.m. ET (13 h heure de New York)",
+  "media": "CNBC",
+  "titre": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+  "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Hausse large S&P 4 contre 1",
+  "valeur": "quatre",
+  "extrait": "advancing S&P 500 stocks outnumbering decliners four to one (quatre contre un)",
+  "media": "CNBC",
+  "titre": "Christmas Eve rally lifts our stocks — and why we're not sweating Meta's glasses setback",
+  "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 257,19",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +0,25 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "+0,25 %",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +0,25 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0695",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; +0,16 % sur la séance ; taux du 24/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar US",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "+0,16 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; +0,16 % sur la séance ; taux du 24/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar US",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro plus bas annuel",
+  "valeur": "1,0686",
+  "extrait": "Euro : +0,19 % à 1,0694 dollar, proche de son plus bas annuel (1,0686)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro baisse annuelle 9 % 11 ans",
+  "valeur": "9 %",
+  "extrait": "Il s'apprête à réaliser sa plus forte baisse annuelle face au dollar depuis 11 ans, soit plus de 9 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro baisse 11 ans",
+  "valeur": "11",
+  "extrait": "Il s'apprête à réaliser sa plus forte baisse annuelle face au dollar depuis 11 ans, soit plus de 9 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Dollar +8 % sur l'année",
+  "valeur": "8 %",
+  "extrait": "Dollar (indice) : -0,13 %. Il pourrait néanmoins grimper de plus de 8 % sur l'année",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 24/12",
+  "valeur": "4,69",
+  "extrait": "France 10-Year Bond Yield, Dec 24, 2026 : 4.690 (4,69 %), Dec 23, 2026 : 4.699",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT variation pb",
+  "valeur": "-1 pb",
+  "extrait": "4.690 − 4.699 = −0,9 pb, arrondi à -1 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT 23/12 Boursorama",
+  "valeur": "4,70",
+  "extrait": "le rendement de l'OAT à dix ans a pris 4,9 points de base à 4,7007% (4,70)",
+  "media": "Boursorama",
+  "titre": "L'Europe finit en nette hausse, semaine raccourcie pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-hausse-semaine-raccourcie-pour-noel-902f46d30c5d975a2f28e7848173412b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3,26",
+  "extrait": "Bund allemand à 10 ans : quasiment inchangé à 3,26 %",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund Investing",
+  "valeur": "0 pb",
+  "extrait": "Germany 10-Year Bond Yield, Dec 24, 2026 : 3.2567, Dec 23, 2026 : 3.2568, variation 0.00% (0 pb)",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "143",
+  "extrait": "4,69 − 3,26 = 1,43 point, soit 143 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 646,10",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; +0,78 % sur la séance ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "+0,78 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; +0,78 % sur la séance ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or contrat février",
+  "valeur": "2027",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "90,23",
+  "extrait": "Brent (contrat févr. 2027) ; 90,23 $/baril ; -0,44 % sur la séance ; cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "-0,44 %",
+  "extrait": "Brent (contrat févr. 2027) ; 90,23 $/baril ; -0,44 % sur la séance ; cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "49 181,67",
+  "extrait": "Bitcoin ; 49 181,67 $ ; +4,64 % sur la séance ; clôture du 24/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "+4,64 %",
+  "extrait": "Bitcoin ; 49 181,67 $ ; +4,64 % sur la séance ; clôture du 24/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin baisse annuelle près de 50 %",
+  "valeur": "50 %",
+  "extrait": "bitcoin is down nearly 50% for the year",
+  "media": "CNBC",
+  "titre": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+  "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin 50 000 non atteint",
+  "valeur": "50 000",
+  "extrait": "Live updates: Bitcoin fails to reach $50,000 (50 000 dollars) after earlier push",
+  "media": "CoinDesk",
+  "titre": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+  "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Taux 10 ans US",
+  "valeur": "5,03 %",
+  "extrait": "Ten-year US Treasury yields were up on the day at 5.03%",
+  "media": "Investing.com (Reuters)",
+  "titre": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+  "url": "https://investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or au comptant",
+  "valeur": "0,30 %",
+  "extrait": "Spot gold was last trading at $3,635.80 an ounce, up $10.90, or 0.30%",
+  "media": "Kitco",
+  "titre": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+  "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Dollar index 106",
+  "valeur": "106",
+  "extrait": "The key outside markets today see the U.S. dollar index lower and trading around 106.10",
+  "media": "Kitco",
+  "titre": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+  "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PCE sous-jacent novembre",
+  "valeur": "3,4 %",
+  "extrait": "November core PCE inflation reached 3.4% year-over-year, its highest level in three years",
+  "media": "Kitco",
+  "titre": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+  "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Probabilité hausse Fed janvier",
+  "valeur": "85 %",
+  "extrait": "an approximately 85% probability of another quarter-point interest rate increase at the Federal Reserve's January meeting",
+  "media": "Kitco",
+  "titre": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+  "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Probabilité avant PCE",
+  "valeur": "83 %",
+  "extrait": "up from 83% before Wednesday's PCE inflation release",
+  "media": "Kitco",
+  "titre": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+  "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Stournaras pause BCE",
+  "valeur": "pause",
+  "extrait": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Prochaine réunion BCE",
+  "valeur": "3 et 4 février",
+  "extrait": "La prochaine réunion de la BCE est prévue les 3 et 4 février",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Citation Stournaras",
+  "valeur": "énergiques",
+  "extrait": "Nous n'avons pas l'intention de prendre des mesures énergiques à ce stade",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Marché 60 % hausse d'ici mars",
+  "valeur": "60 %",
+  "extrait": "Les marchés attribuent une probabilité de 60 % à une hausse des taux d'ici mars",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "BCE inflation 3,1 %",
+  "valeur": "3,1 %",
+  "extrait": "La BCE table sur une inflation moyenne de 3,1 % cette année et l'année prochaine, puis de 2,3 % en 2028",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "BCE inflation 2028",
+  "valeur": "2,3 %",
+  "extrait": "La BCE table sur une inflation moyenne de 3,1 % cette année et l'année prochaine, puis de 2,3 % en 2028",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE depuis 23/12",
+  "valeur": "2,75",
+  "extrait": "23 Dec. 2026 ; Deposit facility 2.75 ; Main refinancing operations 2.90 ; Marginal lending 3.15",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "PEL 2,50 % plans ouverts dès 1er janvier 2027",
+  "valeur": "2,50 %",
+  "extrait": "Les plans ouverts à compter du 1er janvier 2027 rapporteront 2,50% brut, contre 2% actuellement",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL 2 % actuel",
+  "valeur": "2 %",
+  "extrait": "Les plans ouverts à compter du 1er janvier 2027 rapporteront 2,50% brut, contre 2% actuellement",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Arrêté PEL du 18 décembre au JO 24 décembre",
+  "valeur": "18 décembre",
+  "extrait": "JORF n° 0300 du 24 décembre 2026 : Arrêté du 18 décembre 2026 relatif au taux d'intérêt des plans d'épargne-logement ouverts à compter du 1er janvier 2027",
+  "media": "Légifrance",
+  "titre": "JORF n° 0300 du 24 décembre 2026",
+  "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/24/0300",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL taux fixé à l'ouverture",
+  "valeur": "2,5 %",
+  "extrait": "2,5% pour les PEL ouverts à partir du 1er janvier 2027, 2 % pour les PEL ouverts à partir du 1er janvier 2026, 1,75 % pour les PEL ouverts à partir du 1er janvier 2025",
+  "media": "economie.gouv.fr",
+  "titre": "Plan épargne logement (PEL) : comment ça marche ?",
+  "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/plan-epargne-logement-pel-comment-ca-marche",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL net après flat tax",
+  "valeur": "1,75 %",
+  "extrait": "soit 1,75 % net après la flat tax de 30 %",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Virements instantanés coupure",
+  "valeur": "28 décembre à 9h",
+  "extrait": "les virements instantanés, y compris via Wero, seront indisponibles du 24 décembre à 22h au 28 décembre à 9h",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Seconde coupure",
+  "valeur": "4 janvier à 9h",
+  "extrait": "Une seconde coupure est prévue du 31 décembre à 18h au 4 janvier à 9h",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "T2 fermé 25-27 décembre",
+  "valeur": "25 au 27 décembre",
+  "extrait": "le système européen de règlement interbancaire T2 sera également fermé du 25 au 27 décembre inclus",
+  "media": "MoneyVox",
+  "titre": "Pas de virement instantané, ni de Wero pendant les fêtes : la liste des banques concernées",
+  "url": "https://www.moneyvox.fr/banque/actualites/111869/pas-de-virement-instantane-ni-de-wero-pendant-les-fetes-la-liste-des-banques-concernees",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Banques concernées",
+  "valeur": "CIC",
+  "extrait": "client du CIC, de plusieurs fédérations du Crédit Mutuel ou encore de Fortuneo",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "ARS plafond 1 enfant",
+  "valeur": "29 216",
+  "extrait": "Ils atteindront 29 216 euros pour une famille avec un enfant à charge",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "LF adoptée définitivement 18 décembre",
+  "valeur": "18 décembre",
+  "extrait": "Loi de finances : adoptée définitivement le 18 décembre, selon l'article",
+  "media": "Idéal Investisseur",
+  "titre": "Budget 2027 : Bercy reporte les grands engagements de l'État après l'élection présidentielle",
+  "url": "https://www.ideal-investisseur.fr/eco-politique/budget-2027-bercy-reporte-les-grands-engagements-de-letat-apres-lelection-presidentielle-34325.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trêve commerciale 6 mois 10 juillet",
+  "valeur": "10 juillet",
+  "extrait": "The deal extends the 2025 accord by six months (six mois) to July 10 (10 juillet)",
+  "media": "Yahoo News (Reuters)",
+  "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
+  "url": "https://sg.news.yahoo.com/china-says-keep-talking-trade-063546225.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trêve six mois",
+  "valeur": "six mois",
+  "extrait": "prolongation de la trêve commerciale entre les États-Unis et la Chine jusqu'au 10 juillet 2027 ; Scott Bessent a annoncé une prolongation de six mois",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Pékin déviation grave",
+  "valeur": "déviation",
+  "extrait": "China called it \"a serious deviation (déviation grave) from the important consensus reached by the two heads of state\"",
+  "media": "Yahoo News (Reuters)",
+  "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
+  "url": "https://sg.news.yahoo.com/china-says-keep-talking-trade-063546225.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bessent citation",
+  "valeur": "perturbation",
+  "extrait": "Bessent said the extension \"avoids unnecessary disruption (perturbation inutile) to the economy\"",
+  "media": "Yahoo News (Reuters)",
+  "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
+  "url": "https://sg.news.yahoo.com/china-says-keep-talking-trade-063546225.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trump signera loi puces",
+  "valeur": "sign",
+  "extrait": "Trump says he will sign AI chip export bill",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Loi puces vote Chambre 331-0",
+  "valeur": "331",
+  "extrait": "the House then approved it 331-0 on Monday",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Loi puces 18 mois Blackwell",
+  "valeur": "18 mois",
+  "extrait": "the ban on exports of Nvidia's Blackwell chips and similarly powerful processors to China stays in place for at least 18 months (18 mois)",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Date limite 1er janvier",
+  "valeur": "1er janvier",
+  "extrait": "Trump received the bill on December 21, and his deadline to decide whether to approve or veto it is January 1 (1er janvier)",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Ambassade de Chine contre-mesures",
+  "valeur": "contre-mesures",
+  "extrait": "Otherwise, China will respond with resolute countermeasures (contre-mesures résolues)",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Deux pétroliers attaqués au large d'Oman",
+  "valeur": "deux",
+  "extrait": "Two tankers (deux pétroliers) were attacked off Oman. The United Kingdom Maritime Trade Operations agency said one strike caused multiple casualties",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Houthis Jazan Aramco",
+  "valeur": "Jazan",
+  "extrait": "the Iran-aligned Houthis claimed attacks on the port of Jazan in southwest Saudi Arabia, the Uthmaniyah gas plant in the eastern kingdom, and Saudi Aramco facilities in Riyadh",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trump pas de plan immédiat",
+  "valeur": "immediate plan",
+  "extrait": "Trump said on Tuesday that the U.S. had no \"immediate plan\" for new action on Iran, after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Richard Price Energy Aspects",
+  "valeur": "prime de risque",
+  "extrait": "Richard Price, Energy Aspects: \"Oil prices are unwinding some of the geopolitical risk premium (prime de risque) accrued this week\"",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Linh Tran XS.com",
+  "valeur": "trop tôt",
+  "extrait": "Linh Tran, XS.com: \"I believe it is still too early (trop tôt) to expect oil prices to enter a deep and prolonged decline\"",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bourses fermées 25 décembre, reprise lundi 28",
+  "valeur": "28 décembre",
+  "extrait": "Demain, vendredi 25 décembre, les Bourses de Paris et de Wall Street resteront fermées pour Noël ; la cote reprend le lundi 28 décembre",
+  "media": "MoneyVox",
+  "titre": "Rallye de Noël pour le CAC 40 : le Journal de la bourse du jeudi 24 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111897/rallye-de-noel-pour-le-cac-40-le-journal-de-la-bourse-du-jeudi-24-decembre-2026",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "790 G montant",
+  "valeur": "31 865 €",
+  "extrait": "L'exonération de DMTG est limitée à la transmission d'une somme d'argent d'un montant qui s'élève à 31 865 €.",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G quinze ans",
+  "valeur": "quinze ans",
+  "extrait": "L'exonération est applicable tous les quinze ans entre un même donateur et un même donataire.",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G 15 ans",
+  "valeur": "15 ans",
+  "extrait": "Le montant exonéré est limité à 31 865 €, renouvelable tous les 15 ans",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "790 G âge donateur",
+  "valeur": "80 ans",
+  "extrait": "le donateur doit être âgé de moins de quatre-vingts ans (80 ans), au jour de la transmission",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G donataire majeur ou émancipé",
+  "valeur": "majeur",
+  "extrait": "le bénéficiaire du don doit être majeur ; une personne émancipée à la date de la transmission peut aussi bénéficier du dispositif",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G pleine propriété",
+  "valeur": "pleine propriété",
+  "extrait": "L'exonération de DMTG s'applique aux seuls dons de sommes d'argent réalisés en pleine propriété.",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G formes",
+  "valeur": "chèque",
+  "extrait": "Sont admis au bénéfice de l'exonération les dons effectués par chèque, par virement, par mandat ou par remise d'espèces.",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G bénéficiaires",
+  "valeur": "neveu",
+  "extrait": "Ce dispositif est réservé aux dons de sommes d'argent effectués au profit d'un enfant, d'un petit-enfant, d'un arrière-petit-enfant ou, à défaut, au profit d'un neveu ou d'une nièce (ou, par représentation, d'un petit-neveu ou d'une petite-nièce)",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G cumul 779",
+  "valeur": "779",
+  "extrait": "l'exonération se cumule avec les abattements prévus aux I, II et V de l'article 779 du CGI",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G cumul 790 B",
+  "valeur": "790 B",
+  "extrait": "elle se cumule avec les abattements prévus aux I, II et V de l'article 779 et aux articles 790 B et 790 D",
+  "media": "Légifrance",
+  "titre": "Article 790 G - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048838931",
+  "date": "2025-02-15"
+ },
+ {
+  "affirmation": "790 G pas de rappel",
+  "valeur": "rappel",
+  "extrait": "les règles fiscales relatives au rappel des donations passées depuis moins de quinze ans ne sont pas applicables",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 G déclaration un mois",
+  "valeur": "mois",
+  "extrait": "Cette déclaration doit être déposée dans le mois qui suit la date du don.",
+  "media": "BOFiP",
+  "titre": "ENR - Mutations à titre gratuit de meubles ou d'immeubles - Donations - Régimes spéciaux et exonérations - Exonérations",
+  "url": "https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904",
+  "date": "2025-09-04"
+ },
+ {
+  "affirmation": "790 B abattement petit-enfant",
+  "valeur": "31 865 €",
+  "extrait": "Petit-enfant : Vous devez déduire de la somme un abattement de 31 865 €",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "790 B Légifrance",
+  "valeur": "790 B",
+  "extrait": "Article 790 B : Pour les donations entre vifs, il est effectué un abattement de 31 865 € sur la part de chacun des petits-enfants",
+  "media": "Légifrance",
+  "titre": "Article 790 B - Code général des impôts",
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026292596",
+  "date": "2012-08-18"
+ },
+ {
+  "affirmation": "Abattement enfant 100 000",
+  "valeur": "100 000 €",
+  "extrait": "Enfant : Vous devez déduire de la somme un abattement de 100 000 €",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "Cumul enfant 131 865",
+  "valeur": "131 865 €",
+  "extrait": "un enfant majeur peut recevoir 31 865 € de don familial plus 100 000 € d'abattement, soit 131 865 € exonérés",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "Barème 5 % jusqu'à 8 072",
+  "valeur": "8 072",
+  "extrait": "Jusqu'à 8 072 € : 5 % ; De 8 073 € à 12 109 € : 10 % ; De 12 110 € à 15 932 € : 15 % ; De 15 933 € à 552 324 € : 20 %",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "Barème 12 109",
+  "valeur": "12 109",
+  "extrait": "Jusqu'à 8 072 € : 5 % ; De 8 073 € à 12 109 € : 10 % ; De 12 110 € à 15 932 € : 15 % ; De 15 933 € à 552 324 € : 20 %",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "Barème 15 932",
+  "valeur": "15 932",
+  "extrait": "Jusqu'à 8 072 € : 5 % ; De 8 073 € à 12 109 € : 10 % ; De 12 110 € à 15 932 € : 15 % ; De 15 933 € à 552 324 € : 20 %",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "Barème 552 324",
+  "valeur": "552 324",
+  "extrait": "Jusqu'à 8 072 € : 5 % ; De 8 073 € à 12 109 € : 10 % ; De 12 110 € à 15 932 € : 15 % ; De 15 933 € à 552 324 € : 20 %",
+  "media": "service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2026-05-13"
+ },
+ {
+  "affirmation": "LF 2027 adoptée définitivement et saisine du Conseil constitutionnel",
+  "valeur": "soixante",
+  "extrait": "considéré comme adopté définitivement par l'Assemblée nationale le 18 décembre 2026. Saisine en date du 18 décembre 2026 par le Premier ministre, au moins soixante sénateurs et au moins soixante députés.",
+  "media": "Sénat",
+  "titre": "Budget 2027 - Sénat",
+  "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Exemple : don 60 000 €",
+  "valeur": "60 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : reste après 790 G",
+  "valeur": "28 135",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 4 037 tranche 10 %",
+  "valeur": "4 037",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 3 823 tranche 15 %",
+  "valeur": "3 823",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 12 203 tranche 20 %",
+  "valeur": "12 203",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 403,60",
+  "valeur": "403,60",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 403,70",
+  "valeur": "403,70",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 573,45",
+  "valeur": "573,45",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : 2 440,60",
+  "valeur": "2 440,60",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : droits cas 2",
+  "valeur": "3 821,35",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : don 40 000 €",
+  "valeur": "40 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : taxable 8 135",
+  "valeur": "8 135",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : 63 € à 10 %",
+  "valeur": "63",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : 6,30",
+  "valeur": "6,30",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : droits 409,90",
+  "valeur": "409,90",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : âges 78 81 24 17 79 25 janvier",
+  "valeur": "78 81 24 17 79 25 janvier 2027",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT variation exacte",
+  "valeur": "-0,9 pb",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "0,0 pb",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "PEL écart 0,5 point",
+  "valeur": "0,5",
+  "extrait": "2,50 − 2 = 0,5 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Pékin menace de riposter fermement",
+  "valeur": "riposter fermement",
+  "extrait": "Beijing threatened to \"riposter fermement\" if Washington applies a chip-export bill passed by Congress",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ }
+]
