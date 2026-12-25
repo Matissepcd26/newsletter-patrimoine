@@ -46,7 +46,7 @@ const changerTheme = () => appliquerTheme(MODES[(MODES.indexOf(document.document
 async function init() {
   let m = "auto"; try { m = localStorage.getItem("coffre-theme") || "auto"; } catch {}
   appliquerTheme(m);
-  if ("serviceWorker" in navigator && !window.DEMO_PUBLIQUE) navigator.serviceWorker.register("sw.js").catch(() => {});
+  try { if ("serviceWorker" in navigator && !window.DEMO_PUBLIQUE) navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {} // dans un cadre isolé, lire navigator.serviceWorker peut lever
   $("#cadran-rail").innerHTML = cadranRail();
   $("#cadran-entree").innerHTML = cadranEntree();
   addEventListener("hashchange", route);
