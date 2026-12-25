@@ -80,7 +80,7 @@ function cartesMail(corps, st) {
 
 function sectionMail(titre, corps, n, st) {
   const texte = texteMail(st), r = st.arrondis, police = POLICES_MAIL[st.police], ligne = clair(st.carte) ? melange(texte, .85) : "#333";
-  if (titre === "L'essentiel") return `<div style="background:${melange(st.lien, .9)};border-left:4px solid ${st.lien};border-radius:${r}px;padding:16px 18px;">
+  if (titre === "L'essentiel") return `<div style="background:${clair(st.carte) ? melange(st.lien, .9) : "#232328"};border-left:4px solid ${st.lien};border-radius:${r}px;padding:16px 18px;">
     <div style="font-family:${police};font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:${clair(st.carte) ? st.accent : texte};margin-bottom:8px;">L'essentiel</div>${habiller(corps, st)}</div>`;
   let html;
   if (titre.startsWith("Les marchés") && st.marches !== "liste" || titre.startsWith("Les repères")) {
@@ -123,7 +123,7 @@ function mailApercu(m) {
 <tr><td style="padding:${pad + 4}px ${pad}px ${pad}px;background:${fondTete};${plein ? "" : `border-bottom:1px solid ${melange(texte, .85)};`}${police}">
 <div style="font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:${texteTete};"><span style="color:${plein ? "#ffb547" : st.lien};">◆</span> Le Coffre</div>
 <div style="font-size:14px;color:${texteTete};opacity:.75;margin-top:6px;">${derniere?.jour || "Jeudi 29 octobre 2026"}</div>
-<div style="display:inline-block;margin-top:12px;padding:6px 12px;border-radius:999px;background:${plein && !clair(st.accent) ? "rgba(255,255,255,.12)" : melange(st.lien, .88)};color:${texteTete};font-size:13px;font-weight:600;">Focus du jour : ${echap(derniere?.focus || "la duration d'une obligation")}</div></td></tr>
+<div style="display:inline-block;margin-top:12px;padding:6px 12px;border-radius:999px;background:${plein && !clair(st.accent) ? "rgba(255,255,255,.12)" : !plein && !clair(st.carte) ? "#232328" : melange(st.lien, .88)};color:${texteTete};font-size:13px;font-weight:600;">Focus du jour : ${echap(derniere?.focus || "la duration d'une obligation")}</div></td></tr>
 ${rubriques}${question}${bouton}
 <tr><td style="padding:${marge}px ${pad}px ${pad}px;${police}font-size:12px;line-height:1.6;color:${pied};">Cette newsletter est fournie à titre informatif et pédagogique. Elle ne constitue ni un conseil en investissement, ni un conseil fiscal ou juridique personnalisé.<br>
 <a href="#" style="color:${pied};">Modifier le modèle du mail</a> · <a href="#" style="color:${pied};">Sources et vérifications</a></td></tr></table></td></tr></table></body></html>`;

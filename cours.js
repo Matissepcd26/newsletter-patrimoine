@@ -185,5 +185,5 @@ const Cours = (() => {
   });
   document.addEventListener("visibilitychange", () => { if (minuteur && !document.hidden) actualiser(); });
   addEventListener("resize", () => { const g = $("#graphe"); if (g && g.clientWidth !== largeur) panneau(false); });
-  return {demarrer, API, ligne: v => `${echap(v.nom)} : ${niveau(v)} ; ${variation(v).texte}`};
+  return {demarrer, API, demander, tracer, variation, niveau, heure, ligne: v => `${echap(v.nom)} : ${niveau(v)} ; ${variation(v).texte}`};
 })();

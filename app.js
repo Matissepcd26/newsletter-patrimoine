@@ -28,13 +28,6 @@ const trait = (r1, r2, a, cls) => `<line class="${cls}" x1="${(r1 * Math.sin(a))
 const cadranRail = () => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b0b0d"/><circle cx="32" cy="32" r="20" fill="none" stroke="#f5f5f4" stroke-opacity=".28" stroke-width="2"/>
   <circle cx="32" cy="32" r="12.5" fill="none" stroke="#f5f5f4" stroke-width="3"/><path class="aiguille-rail" d="M32 12v8" stroke="#ffb547" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="32" r="3.5" fill="#ffb547"/></svg>`;
 
-// Le cadran de l'entrée, en grand : il fait un tour complet quand la clé est juste
-function cadranEntree() {
-  const graduations = Array.from({length: 100}, (_, k) => trait(k % 10 ? 166 : 156, 178, k * Math.PI / 50, `graduation${k % 10 ? "" : " majeure"}`)).join("");
-  return `<svg viewBox="-200 -200 400 400"><circle class="anneau" r="190"/>${graduations}<circle class="anneau" r="148" fill="#121215"/><circle class="anneau fort" r="98"/>
-    <g class="aiguille-refus"><g class="aiguille" style="transform: rotate(-36deg)"><line x1="0" y1="-142" x2="0" y2="-104"/></g></g><circle class="moyeu" r="17"/></svg>`;
-}
-
 const MODES = ["auto", "light", "dark"], NOMS_MODES = {auto: "automatique", light: "clair", dark: "sombre"};
 function appliquerTheme(m) {
   m === "auto" ? delete document.documentElement.dataset.theme : document.documentElement.dataset.theme = m;
@@ -48,14 +41,13 @@ async function init() {
   appliquerTheme(m);
   try { if ("serviceWorker" in navigator && !window.DEMO_PUBLIQUE) navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {} // dans un cadre isolé, lire navigator.serviceWorker peut lever
   $("#cadran-rail").innerHTML = cadranRail();
-  $("#cadran-entree").innerHTML = cadranEntree();
   addEventListener("hashchange", route);
   document.addEventListener("click", clic);
   document.addEventListener("input", saisie);
   document.addEventListener("keydown", touche);
-  $("#formulaire").addEventListener("submit", ouvrir);
+  $("#formulaire")?.addEventListener("submit", ouvrir); // absent de /demo
   try { profil = JSON.parse(localStorage.getItem(PROFIL) || sessionStorage.getItem(PROFIL)); } catch { profil = null; }
-  if (!window.DEMO_PUBLIQUE) profil ? afficherProfil() : ($("#entree").hidden = false); // /demo : pas de clé, éditions d'exemple
+  if (!window.DEMO_PUBLIQUE) profil ? afficherProfil() : Entree.montrer(); // /demo : pas de clé, éditions d'exemple
   try { entrees = await (await fetch("archives/index.json", {cache: "no-store"})).json(); } catch { entrees = []; erreur = true; }
   entrees.sort((a, b) => b.date.localeCompare(a.date));
   route();
@@ -107,7 +99,7 @@ function saisie(ev) {
 
 // Raccourcis : / pour chercher, flèches pour changer d'édition, espace, 1 et 2 pour réviser
 function touche(ev) {
-  if (ev.metaKey || ev.ctrlKey || ev.altKey || !$("#entree").hidden) return;
+  if (ev.metaKey || ev.ctrlKey || ev.altKey || $("#entree:not([hidden])")) return;
   const actif = document.activeElement, enSaisie = /^(INPUT|TEXTAREA|SELECT)$/.test(actif?.tagName);
   if (ev.key === "Escape" && actif?.id === "q") return actif.blur();
   if (enSaisie) return;
@@ -136,6 +128,7 @@ async function ouvrir(ev) {
   afficherProfil();
   route();
   const g = $("#entree");
+  $("#acces").close(); g.scrollTop = 0;
   if (!reduit.matches) { g.classList.add("ouverture"); await new Promise(r => setTimeout(r, 720)); }
   g.hidden = true; g.classList.remove("ouverture", "refus");
   $("#contenu").focus({preventScroll: true});

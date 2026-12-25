@@ -6,7 +6,7 @@
 - **Produit** : les archives privées d'une newsletter patrimoniale quotidienne, pour un étudiant en M2 qui lit le matin et révise ensuite.
 - **Caractère** : exact, feutré, studieux.
 - **Monde** : la salle des coffres (cadran, laiton, registres, fiches).
-- **Moments** : le cadran de la semaine sur l'accueil, la carte de révision, le grand cadran de l'entrée qui fait un tour complet à l'ouverture.
+- **Moments** : le cadran de la semaine sur l'accueil, la carte de révision, le grand cadran d'acier de l'entrée, réglé sur le thème du jour, qui tourne à l'ouverture.
 - **Signature** : le trait d'or, une aiguille ou un repère de 3 px qui marque où l'on est (rubrique active, jour choisi, sommaire, progression).
 
 ## Règles
@@ -23,6 +23,7 @@
 - **Téléphone** (moins de 860 px) : barre du haut (logo, À propos, thème) et barre d'onglets en bas, qui respecte la zone de sécurité de l'iPhone.
 - **Vues** : Aujourd'hui (l'édition et sa fraîcheur, la fiche Focus, la révision en cours et son point faible par thème, les cours en direct avec leur courbe et la valeur choisie en grand, les éditions précédentes, le programme de la semaine), Archives (recherche avec `/`, filtres par thème, calendrier), Lecteur (sommaire, fiche Focus avec sa réponse, marchés, vérifications), Réviser, Modèle du mail, À propos.
 - **Personnalisation** : `valeurs.js` choisit et ordonne 4 à 12 valeurs du catalogue `vercel/valeurs.json` (l'accueil les garde dans le navigateur, le mail dans le modèle enregistré). La page Mail a quatre onglets : Contenu, Valeurs, Apparence, Envoi. `volume()` de `modele.js` reprend les règles de `longueurs()` dans `routine/outils.py` : modifier les deux ensemble.
+- **Entrée** (`entree.js`) : page de présentation vue sans clé, toujours sombre. Le cadran est un rendu 3D (`images/cadran.webp`, Blender) ; l'aiguille, les jours et l'or du moyeu sont posés dessus en SVG. Les captures (`images/`) viennent de la vraie application ; la question du jour et les cours sont lus en direct. Le formulaire d'accès est un `<dialog>`.
 - **États** : squelette pendant le chargement, état vide qui dit quoi faire, erreur avec un bouton Réessayer.
 
 ## Fichiers

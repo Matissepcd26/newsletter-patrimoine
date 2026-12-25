@@ -25,17 +25,68 @@
 <a class="evitement" href="#contenu">Aller au contenu</a>
 
 <div class="entree" id="entree" hidden>
-  <section class="entree-art">
+  <header class="e-tete">
     <p class="marque"><svg class="i" aria-hidden="true"><use href="#logo"/></svg>Le Coffre</p>
-    <div class="entree-texte">
-      <h1>Ouvre ton coffre.</h1>
-      <p>Chaque matin, l'essentiel du patrimoine, la fiche Focus du jour et les sources de chaque chiffre, rangés au même endroit.</p>
+    <nav aria-label="Présentation"><button type="button" data-ancre="e-edition">L'édition</button><button type="button" data-ancre="e-question">La révision</button><button type="button" data-ancre="e-cours">Les cours</button><button type="button" data-ancre="e-mail">Le mail</button></nav>
+    <button class="btn" type="button" data-acces>Accès lecteur</button>
+  </header>
+
+  <section class="e-accueil">
+    <div class="e-titre">
+      <h1>Chaque matin, l'essentiel du patrimoine</h1>
+      <p>Une édition vérifiée à lire, une question d'examen à réviser, et les cours en direct.</p>
+      <a class="btn primaire" href="demo/">Voir la démonstration</a>
     </div>
-    <div class="entree-cadran" id="cadran-entree" aria-hidden="true"></div>
+    <div class="e-coffre">
+      <div class="e-cadran"><img src="images/cadran.webp" width="1500" height="1500" alt="" loading="lazy"><div id="cadran-entree"></div></div>
+      <p class="e-theme" id="e-theme" aria-live="polite"></p>
+    </div>
   </section>
-  <section class="entree-form">
+
+  <section class="e-edition" id="e-edition">
+    <h2>L'édition du matin, déjà triée</h2>
+    <p>Trois faits à retenir d'abord, l'analyse ensuite, puis la fiche Focus du jour. Les éditions passées se retrouvent par mot, par thème ou par date.</p>
+    <img src="images/accueil.webp" width="1800" height="1191" loading="lazy" alt="L'accueil du Coffre le 25 décembre 2026 : l'édition du jour, la fiche Focus sur le don familial, la révision et les cours des marchés.">
+  </section>
+
+  <section class="e-question" id="e-question" hidden>
+    <h2>Une question d'examen par jour</h2>
+    <p class="e-fiche" id="e-fiche"></p>
+    <blockquote id="e-enonce"></blockquote>
+    <details><summary class="btn">Voir la réponse</summary><div id="e-reponse"></div></details>
+  </section>
+
+  <section class="e-cours" id="e-cours">
+    <h2>Les marchés pendant que tu lis</h2>
+    <p>Dix valeurs au départ, et 45 au choix : indices, actions, taux, devises, matières premières et cryptos.</p>
+    <div id="e-graphe" aria-live="off"><p class="note">Chargement des cours</p></div>
+  </section>
+
+  <section class="e-preuves">
+    <h2>117 faits vérifiés dans l'édition du 25 décembre</h2>
+    <p>Chaque chiffre publié garde l'extrait et le lien qui le prouvent. En voici trois.</p>
+    <dl>
+      <div><dt>31 865 €</dt><dd>Exonérés pour un don familial de somme d'argent, tous les quinze ans<a class="lien" href="https://bofip.impots.gouv.fr/bofip/3362-PGP.html/identifiant=BOI-ENR-DMTG-20-20-20-20250904" target="_blank" rel="noopener">BOFiP</a></dd></div>
+      <div><dt>2,75 %</dt><dd>Le taux de dépôt de la BCE depuis le 23 décembre 2026<a class="lien" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html" target="_blank" rel="noopener">Banque centrale européenne</a></dd></div>
+      <div><dt>2,50 %</dt><dd>Le taux brut des PEL ouverts à partir du 1er janvier 2027<a class="lien" href="https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour" target="_blank" rel="noopener">MoneyVox</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="e-mail" id="e-mail">
+    <div><h2>Un mail réglé à ta façon</h2>
+      <p>Tu choisis les rubriques, leur longueur, le niveau d'explication, les valeurs suivies et les couleurs. L'aperçu suit chaque réglage.</p></div>
+    <div class="e-mails"><img src="images/mail-foret.webp" width="720" height="1440" loading="lazy" alt="Le mail du 25 décembre dans la palette Forêt"><img src="images/mail-coffre.webp" width="720" height="1440" loading="lazy" alt="Le même mail dans la palette Coffre"><img src="images/mail-nuit.webp" width="720" height="1440" loading="lazy" alt="Le même mail dans la palette Nuit"></div>
+  </section>
+
+  <footer class="e-pied">
+    <p class="marque"><svg class="i" aria-hidden="true"><use href="#logo"/></svg>Le Coffre</p>
+    <p>S'installe comme une application sur ordinateur et sur téléphone.</p>
+    <p class="note">Contenu informatif et pédagogique, sans conseil en investissement ni conseil fiscal personnalisé.</p>
+  </footer>
+
+  <dialog class="e-acces" id="acces" aria-labelledby="titre-acces">
     <form id="formulaire" novalidate>
-      <h2>Accès lecteur</h2>
+      <div class="e-acces-tete"><h2 id="titre-acces">Accès lecteur</h2><button class="btn discret" type="button" data-fermer-acces aria-label="Fermer"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
       <div class="champ"><label for="nom">Prénom</label><input id="nom" autocomplete="given-name" required></div>
       <div class="champ"><label for="email">Adresse email</label><input id="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="cle">Clé d'accès</label><input id="cle" type="password" autocomplete="current-password" required></div>
@@ -43,9 +94,8 @@
       <p class="erreur" id="erreur" role="alert"></p>
       <button class="btn primaire" type="submit">Ouvrir le coffre</button>
       <p class="note">Ton prénom et ton adresse restent dans ce navigateur. Rien n'est envoyé.</p>
-      <a class="lien-demo" href="demo/">Voir une édition de démonstration</a>
     </form>
-  </section>
+  </dialog>
 </div>
 
 <div class="shell">
@@ -69,6 +119,7 @@
 <script src="modele.js"></script>
 <script src="revision.js"></script>
 <script src="cours.js"></script>
+<script src="entree.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
