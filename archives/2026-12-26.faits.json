@@ -1,0 +1,1523 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 24/12",
+  "valeur": "8 382,20",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +3,81 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 variation sept jours",
+  "valeur": "+3,81 %",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +3,81 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 clôture 17/12 (référence)",
+  "valeur": "8074,45",
+  "extrait": "^FCHI 12-17 close 8074.45 (8074,45)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "CAC 40 semaine écourtée AFP",
+  "valeur": "2,79 %",
+  "extrait": "Sur la semaine, écourtée par Noël, il a pris 2,79 %",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 depuis janvier",
+  "valeur": "2,86 %",
+  "extrait": "le CAC 40 n'affiche qu'une hausse de 2,86 % depuis le début de l'année",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC volumes",
+  "valeur": "700 millions",
+  "extrait": "Les volumes d'échanges ont été particulièrement maigres, à moins de 700 millions d'euros",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Renault jeudi Nissan",
+  "valeur": "2,06 %",
+  "extrait": "[Renault] a pris 2,06 % à 29,20 euros, dans le sillage de son allié japonais Nissan",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Stellantis depuis janvier",
+  "valeur": "68,34 %",
+  "extrait": "Stellantis lost 68.34% (68,34 %) year-to-date ; luxury and autos main drags",
+  "media": "Boursorama (AFP)",
+  "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+  "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC sixième séance de hausse",
+  "valeur": "sixième",
+  "extrait": "À Paris, le CAC 40 a fini sur un gain de 0,32% à 8.382,2 points, signant une sixième session consécutive dans le vert.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Allemagne Italie fermées jeudi",
+  "valeur": "fermés",
+  "extrait": "Les marchés financiers en Allemagne, en Suisse et en Italie sont restés fermés",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro plus bas annuel",
+  "valeur": "1,0686",
+  "extrait": "L'euro grappille 0,19%, à 1,0694 dollar, mais reste près de ses plus bas niveaux de l'année à 1,0686 dollar",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 430,93",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +3,26 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "+3,26 %",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +3,26 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 semaine Reuters",
+  "valeur": "1,78 %",
+  "extrait": "For the week, the S&P 500 gained 1.78% (1,78 %), the Nasdaq rose 1.2% (1,2 %), and the Dow climbed 1.95%",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Indice des semi-conducteurs semaine",
+  "valeur": "4,4 %",
+  "extrait": "The Philadelphia Semiconductor Index shed 4.4% (4,4 %) for the week",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Géants du numérique Meta Alphabet",
+  "valeur": "Meta",
+  "extrait": "Communication services rose 1.2%, led by Meta Platforms and Alphabet",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Fed hausse janvier largement anticipée",
+  "valeur": "quarter-point",
+  "extrait": "Markets were largely pricing in a quarter-point rate hike at the Federal Reserve's January meeting",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "25 187,15",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +3,14 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "+3,14 %",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +3,14 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 257,19",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +3,40 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "+3,40 %",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +3,40 % sur la semaine ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0695",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; -0,15 % sur la semaine ; taux du 24/12/2026",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar US",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD variation depuis le 17/12",
+  "valeur": "-0,15 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; -0,15 % sur la semaine ; taux du 24/12/2026 (référence 17/12/2026 : 1,0711)",
+  "media": "BCE",
+  "titre": "Taux de change de référence de l'euro : dollar US",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 24/12",
+  "valeur": "4,69",
+  "extrait": "France 10-Year Bond Yield : Dec 24, 2026 : 4.690 (4,69 %) ; Dec 18, 2026 : 4.524 ; Dec 17, 2026 : 4.538 (4,54 %)",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT variation depuis 17/12",
+  "valeur": "+15 pb",
+  "extrait": "4,690 − 4,538 = +15,2 pb, arrondi à +15 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT 18/12 Teleborsa",
+  "valeur": "4,52",
+  "extrait": "OAT Francia, rendimento delle obbligazioni statali a 10 anni 4,52% alle 18:00",
+  "media": "Teleborsa",
+  "titre": "OAT Francia rendimento a 10 anni 4,52% alle 18:00",
+  "url": "https://www.teleborsa.it/News/2026/12/18/oat-francia-rendimento-delle-obbligazioni-statali-a-10-anni-4-52percent-alle-18-00-165_TLB-1LINER.html",
+  "date": "2026-12-18"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture",
+  "valeur": "3,26",
+  "extrait": "Germany 10-Year Bond Yield : Dec 24, 2026 : 3.2567 (3,26 %) ; Dec 17, 2026 : 3.1827 (3,18 %)",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund Reuters 24/12",
+  "valeur": "3,26%",
+  "extrait": "Celui du Bund allemand de même échéance a fini pratiquement inchangé, à 3,26%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund variation depuis 17/12",
+  "valeur": "+7 pb",
+  "extrait": "3,2567 − 3,1827 = +7,4 pb, arrondi à +7 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 24/12",
+  "valeur": "143 pb",
+  "extrait": "4,69 − 3,26 = 1,43 point, soit 143 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 17/12",
+  "valeur": "136 pb",
+  "extrait": "4,54 − 3,18 = 1,36 point, soit 136 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or règlement",
+  "valeur": "3 646,10",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; -2,31 % sur la semaine ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "-2,31 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; -2,31 % sur la semaine ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or contrat février 2027",
+  "valeur": "2027",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or heure règlement",
+  "valeur": "13 h 30",
+  "extrait": "cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or troisième baisse hebdomadaire",
+  "valeur": "third",
+  "extrait": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+  "media": "Kitco (Reuters)",
+  "titre": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent règlement",
+  "valeur": "90,23",
+  "extrait": "Brent (contrat févr. 2027) ; 90,23 $/baril ; +0,65 % sur la semaine ; cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent variation",
+  "valeur": "+0,65 %",
+  "extrait": "Brent (contrat févr. 2027) ; 90,23 $/baril ; +0,65 % sur la semaine ; cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent heure règlement",
+  "valeur": "14 h 30",
+  "extrait": "cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent hausse annuelle",
+  "valeur": "48 %",
+  "extrait": "For the year, Brent is set to rise 48%, while WTI is on track to gain 40% (40 %)",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trump pas de plan immédiat mardi",
+  "valeur": "immediate plan",
+  "extrait": "Trump said on Tuesday that the U.S. had no \"immediate plan\" for new action on Iran",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Richard Price prime de risque",
+  "valeur": "prime de risque",
+  "extrait": "Richard Price, Energy Aspects: \"Oil prices are unwinding some of the geopolitical risk premium (prime de risque) accrued this week\"",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Linh Tran trop tôt",
+  "valeur": "trop tôt",
+  "extrait": "Linh Tran, XS.com: \"I believe it is still too early (trop tôt) to expect oil prices to enter a deep and prolonged decline\"",
+  "media": "CNBC (Reuters)",
+  "titre": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "49 860,25",
+  "extrait": "Bitcoin ; 49 860,25 $ ; +9,11 % sur la semaine ; clôture du 25/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "+9,11 %",
+  "extrait": "Bitcoin ; 49 860,25 $ ; +9,11 % sur la semaine ; clôture du 25/12/2026 à 24 h UTC (référence 18/12/2026)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Bitcoin près de 50 % sur l'année",
+  "valeur": "50 %",
+  "extrait": "bitcoin is down nearly 50% for the year",
+  "media": "CNBC",
+  "titre": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+  "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Hausse BCE 17 décembre",
+  "valeur": "25 basis points",
+  "extrait": "The Governing Council decided to raise the three key ECB interest rates by 25 basis points. The deposit facility rate rises to 2.75%, effective 23 December 2026",
+  "media": "BCE",
+  "titre": "Monetary policy decisions",
+  "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE",
+  "valeur": "2,75 %",
+  "extrait": "Taux de dépôt de la BCE (%) : 2.75 (2,75 %) au 2026-12-26 ; Deposit facility 2.75 from 23 Dec. 2026",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "date": "2026-12-26"
+ },
+ {
+  "affirmation": "€STR 23 décembre",
+  "valeur": "2,697",
+  "extrait": "€STR, taux au jour le jour (%) : 2.697 (2,697) le 2026-12-23 ; précédent 2.446 (2,446) le 2026-12-22",
+  "media": "BCE",
+  "titre": "Euro short-term rate (€STR)",
+  "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=2&format=csvdata",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "€STR 22 décembre",
+  "valeur": "2,446",
+  "extrait": "€STR, taux au jour le jour (%) : 2.697 (2,697) le 2026-12-23 ; précédent 2.446 (2,446) le 2026-12-22",
+  "media": "BCE",
+  "titre": "Euro short-term rate (€STR)",
+  "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=2&format=csvdata",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre",
+  "valeur": "3,7",
+  "extrait": "Inflation zone euro, sur un an (%) : 3.7 (3,7 %) en 2026-11 ; précédent 4 (4 %) en 2026-10",
+  "media": "BCE",
+  "titre": "HICP - Overall index, annual rate of change",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-26"
+ },
+ {
+  "affirmation": "Inflation zone euro octobre",
+  "valeur": "4 %",
+  "extrait": "Inflation zone euro, sur un an (%) : 3.7 (3,7 %) en 2026-11 ; précédent 4 (4 %) en 2026-10",
+  "media": "BCE",
+  "titre": "HICP - Overall index, annual rate of change",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-26"
+ },
+ {
+  "affirmation": "Schnabel presque 4 %",
+  "valeur": "4 %",
+  "extrait": "Almost 4% (presque 4 %) is almost twice our target",
+  "media": "BCE",
+  "titre": "Interview with Frankfurter Allgemeine Zeitung",
+  "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Schnabel mars services salaires",
+  "valeur": "March",
+  "extrait": "the decision on raising rates in March will depend on the data available then, mainly services price increases at the turn of the year and wage agreements",
+  "media": "BCE",
+  "titre": "Interview with Frankfurter Allgemeine Zeitung",
+  "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Schnabel objectif 2 %",
+  "valeur": "2 %",
+  "extrait": "bring inflation back to its 2% (2 %) target on a sustained basis",
+  "media": "BCE",
+  "titre": "Interview with Frankfurter Allgemeine Zeitung",
+  "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Stournaras pause 3-4 février",
+  "valeur": "3 et 4 février",
+  "extrait": "prochaine réunion, prévue les 3-4 février (3 et 4 février) ; La BCE doit marquer une pause dans ses hausses de taux",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Marché 60 % hausse d'ici mars",
+  "valeur": "60 %",
+  "extrait": "avec une probabilité de 60% (60 %) qu'une décision sur une hausse des taux",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Troisième hausse BCE de l'année",
+  "valeur": "troisième",
+  "extrait": "relevé ce mois-ci ses taux directeurs pour la troisième fois depuis le début année",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PCE novembre",
+  "valeur": "3,8 %",
+  "extrait": "personal consumption expenditures price index increased at a 3.8% (3,8 %) annual rate in November",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "PCE consensus",
+  "valeur": "3,7 %",
+  "extrait": "higher than the 3.7% (3,7 %) that economists polled by Dow Jones had expected",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "PCE sous-jacent",
+  "valeur": "3,4 %",
+  "extrait": "The core PCE, which excludes volatile food and energy, reached a three-year high of 3.4% (3,4 %)",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Taux 10 ans US",
+  "valeur": "5,02 %",
+  "extrait": "the 10-year note rising above 5.02% (5,02 %)",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Fed deux hausses 2027",
+  "valeur": "two",
+  "extrait": "the FOMC signaled at least two more hikes in 2027",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "PIB US T3",
+  "valeur": "4,3 %",
+  "extrait": "The final Q3 estimate showed growth of 4.3% (4,3 %) annualized",
+  "media": "CNBC",
+  "titre": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Fed surcharge capital gelée",
+  "valeur": "December 31, 2027",
+  "extrait": "additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027 ; will prevent unnecessary volatility in capital requirements",
+  "media": "Federal Reserve",
+  "titre": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Livret A novembre retraits",
+  "valeur": "590 millions",
+  "extrait": "Les Français ont retiré 590 millions d'euros de plus qu'ils n'en ont déposé sur les Livrets A le mois dernier.",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Livret A encours fin novembre",
+  "valeur": "439,5 milliards",
+  "extrait": "Les épargnants disposaient de 439,5 milliards d'euros sur les livrets A à fin novembre",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Livret A hausse potentiellement 2,5 %",
+  "valeur": "2,5 %",
+  "extrait": "Son taux, calculé en partie sur l'inflation, est attendu en hausse à partir de février - potentiellement 2,5 % -",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "LDDS novembre",
+  "valeur": "380 millions",
+  "extrait": "son encours a baissé de 380 millions d'euros en novembre",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "LEP novembre",
+  "valeur": "150 millions",
+  "extrait": "Les épargnants y ont déposé 150 millions d'euros de plus qu'ils n'en ont retiré.",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "LEP encours fondu",
+  "valeur": "5 milliards",
+  "extrait": "Mais depuis le début de l'année, l'encours du LEP a fondu de près de 5 milliards d'euros.",
+  "media": "Boursorama (AFP)",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-439db42f3a5e4a28c4e3e2937c58115b",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Livret A cumul record 11 mois",
+  "valeur": "10,13",
+  "extrait": "Over the first eleven months, outflows reached 10.13 (10,13) billion euros, a record: « un record qui dépasse de 540 MEUR le précédent celui de 2015. »",
+  "media": "Zonebourse",
+  "titre": "Epargne réglementée : une décollecte record pour le Livret A depuis janvier",
+  "url": "https://www.boursorama.com/bourse/actualites/epargne-reglementee-une-decollecte-record-pour-le-livret-a-depuis-janvier-970352ffc3c2437196736f3727d7778d",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Record dépasse 2015 de 540 M",
+  "valeur": "540",
+  "extrait": "un record qui dépasse de 540 MEUR le précédent celui de 2015",
+  "media": "Zonebourse",
+  "titre": "Epargne réglementée : une décollecte record pour le Livret A depuis janvier",
+  "url": "https://www.boursorama.com/bourse/actualites/epargne-reglementee-une-decollecte-record-pour-le-livret-a-depuis-janvier-970352ffc3c2437196736f3727d7778d",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Troisième décollecte consécutive",
+  "valeur": "troisième",
+  "extrait": "sa troisième décollecte consécutive et sa neuvième depuis le début de l'année",
+  "media": "Zonebourse",
+  "titre": "Epargne réglementée : une décollecte record pour le Livret A depuis janvier",
+  "url": "https://www.boursorama.com/bourse/actualites/epargne-reglementee-une-decollecte-record-pour-le-livret-a-depuis-janvier-970352ffc3c2437196736f3727d7778d",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Novembre 2025 retraits",
+  "valeur": "730 millions",
+  "extrait": "That is less than November 2025's 730 million (730 millions) outflow",
+  "media": "Zonebourse",
+  "titre": "Epargne réglementée : une décollecte record pour le Livret A depuis janvier",
+  "url": "https://www.boursorama.com/bourse/actualites/epargne-reglementee-une-decollecte-record-pour-le-livret-a-depuis-janvier-970352ffc3c2437196736f3727d7778d",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "LEP 0,8 point au-dessus",
+  "valeur": "0,8 point",
+  "extrait": "The rate is 2.5%, which the article describes as 0.8 points (0,8 point) above the Livret A",
+  "media": "Zonebourse",
+  "titre": "Epargne réglementée : une décollecte record pour le Livret A depuis janvier",
+  "url": "https://www.boursorama.com/bourse/actualites/epargne-reglementee-une-decollecte-record-pour-le-livret-a-depuis-janvier-970352ffc3c2437196736f3727d7778d",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Hausse des taux au 1er février annoncée le 3 novembre",
+  "valeur": "3 novembre",
+  "extrait": "C'est acquis, les taux des livrets d'épargne réglementée vont sensiblement remonter le 1er février prochain ; annonce faite le 3 novembre 2026 par le Premier ministre Sébastien Lecornu",
+  "media": "MoneyVox",
+  "titre": "Livret A, LEP : après février, une deuxième hausse des taux est-elle possible en 2027 ?",
+  "url": "https://www.moneyvox.fr/livret-a/actualites/111752/livret-a-lep-apres-fevrier-une-deuxieme-hausse-des-taux-est-elle-possible-en-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Projection formule Livret A",
+  "valeur": "2,60 %",
+  "extrait": "Livret A et LDDS : de 1,70 % actuellement à 2,60 % net (projection selon la formule)",
+  "media": "MoneyVox",
+  "titre": "Livret A, LEP : après février, une deuxième hausse des taux est-elle possible en 2027 ?",
+  "url": "https://www.moneyvox.fr/livret-a/actualites/111752/livret-a-lep-apres-fevrier-une-deuxieme-hausse-des-taux-est-elle-possible-en-2027",
+  "date": "2026-12-16"
+ },
+ {
+  "affirmation": "Livret A taux",
+  "valeur": "1,7 %",
+  "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Livret A plafond",
+  "valeur": "22 950 €",
+  "extrait": "Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Livret A quinzaines",
+  "valeur": "quinzaines",
+  "extrait": "Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Livret A exonéré IR et PS",
+  "valeur": "exonérés",
+  "extrait": "Les intérêts sont exonérés d'impôt sur le revenu et de prélèvements sociaux.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Intérêts au 31 décembre",
+  "valeur": "31 décembre",
+  "extrait": "Au 31 décembre de chaque année, les intérêts cumulés sur l'année s'ajoutent au capital.",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "LEP taux",
+  "valeur": "2,50 %",
+  "extrait": "Le taux d'intérêt du LEP est de 2,50 %. ; 2,50 % pour la période du 1er février au 31 juillet 2026",
+  "media": "service-public.fr",
+  "titre": "Livret d'épargne populaire (LEP)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "LEP plafond",
+  "valeur": "10 000 €",
+  "extrait": "Le plafond des versements sur le LEP est fixé à 10 000 €.",
+  "media": "service-public.fr",
+  "titre": "Livret d'épargne populaire (LEP)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "LEP RFR 1 part 2026",
+  "valeur": "23 028 €",
+  "extrait": "Plafonds de revenu fiscal de référence 2026, 1 part : 23 028 € en métropole",
+  "media": "service-public.fr",
+  "titre": "Livret d'épargne populaire (LEP)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "PEL versement initial",
+  "valeur": "225 €",
+  "extrait": "Lors de l'ouverture du compte, vous devez faire un versement pour un montant minimum de 225 €.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL versement annuel",
+  "valeur": "540 €",
+  "extrait": "Vous devez verser chaque année sur votre PEL un montant minimum de 540 €.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL plafond",
+  "valeur": "61 200 €",
+  "extrait": "Le montant maximum que vous pouvez verser sur le PEL est 61 200 €.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL durée minimale",
+  "valeur": "4 ans",
+  "extrait": "Le PEL est conclu pour une durée minimale de 4 ans.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL retrait avant 2 ans",
+  "valeur": "2 ans",
+  "extrait": "Retrait avant 2 ans : Après la fermeture, les intérêts seront recalculés au taux du CEL en vigueur à la date de clôture",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL prélèvement 30 %",
+  "valeur": "30 %",
+  "extrait": "est effectué par la banque au taux de 30 % ; au taux forfaitaire de 12,8 % auquel sont ajoutés les prélèvements sociaux pour un taux global de 17,2 %.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL taux forfaitaire 12,8 %",
+  "valeur": "12,8 %",
+  "extrait": "au taux forfaitaire de 12,8 % auquel sont ajoutés les prélèvements sociaux pour un taux global de 17,2 %.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL prélèvements sociaux 17,2 %",
+  "valeur": "17,2 %",
+  "extrait": "au taux forfaitaire de 12,8 % auquel sont ajoutés les prélèvements sociaux pour un taux global de 17,2 %.",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL 2026 2 %",
+  "valeur": "2,00 %",
+  "extrait": "2,00 % pour les PEL ouverts à partir du 1er janvier 2026",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "PEL 2027 2,50 % arrêté 18 décembre JO 24 décembre",
+  "valeur": "2,50 %",
+  "extrait": "L'arrêté du 18 décembre, publié au Journal officiel le 24 décembre, fixe un « taux d'intérêt nominal annuel de rémunération des plans d'épargne-logement » de 2,50 %",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL bloqué jusqu'à 15 ans",
+  "valeur": "15 ans",
+  "extrait": "un taux de rémunération bloqué à 2,50% brut pour une durée pouvant aller jusqu'à 15 ans",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL net 1,75 %",
+  "valeur": "1,75 %",
+  "extrait": "Un nouveau PEL rapporte 1,75 % net après prélèvement forfaitaire unique",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL non imposable barème 2,07 %",
+  "valeur": "2,07 %",
+  "extrait": "Si vous n'êtes pas imposable et optez pour le barème, le net revient à 2,07 %",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Exonération Livret A art 157 7°",
+  "valeur": "7°",
+  "extrait": "les intérêts des sommes inscrites sur les livrets A sont exonérés d'impôt sur le revenu (art. 157, 7° du CGI)",
+  "media": "BOFiP",
+  "titre": "RPPM - Revenus de capitaux mobiliers - Revenus des créances, dépôts, cautionnements et comptes courants exonérés",
+  "url": "https://bofip.impots.gouv.fr/bofip/857-PGP.html/identifiant=BOI-RPPM-RCM-10-10-50-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Exonération LEP 7° ter",
+  "valeur": "7° ter",
+  "extrait": "la rémunération des sommes déposées sur les livrets d'épargne populaire (LEP) est exonérée d'impôt sur le revenu (art. 157, 7° ter du CGI)",
+  "media": "BOFiP",
+  "titre": "RPPM - Revenus de capitaux mobiliers - Revenus des créances, dépôts, cautionnements et comptes courants exonérés",
+  "url": "https://bofip.impots.gouv.fr/bofip/857-PGP.html/identifiant=BOI-RPPM-RCM-10-10-50-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "PEL exonération 9° bis jusqu'au 31/12/2017",
+  "valeur": "31 décembre 2017",
+  "extrait": "Le 9° bis de l'article 157 du CGI exonère d'impôt sur le revenu les intérêts des sommes inscrites sur les PEL ; limite la portée de cette exonération aux seuls plans ouverts jusqu'au 31 décembre 2017",
+  "media": "BOFiP",
+  "titre": "RPPM - Revenus de capitaux mobiliers - Revenus des créances, dépôts, cautionnements et comptes courants exonérés",
+  "url": "https://bofip.impots.gouv.fr/bofip/857-PGP.html/identifiant=BOI-RPPM-RCM-10-10-50-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "PEL imposé dès la première année",
+  "valeur": "première année",
+  "extrait": "impose, dès la première année, les intérêts des sommes inscrites sur les plans d'épargne logement (PEL)",
+  "media": "BOFiP",
+  "titre": "Réforme du régime d'imposition - Mise en place du prélèvement forfaitaire unique sur les revenus du capital",
+  "url": "https://bofip.impots.gouv.fr/bofip/12026-PGP.html/identifiant=ACTU-2019-00223",
+  "date": "2019-06-05"
+ },
+ {
+  "affirmation": "PFO non libératoire imputation restitution",
+  "valeur": "restitué",
+  "extrait": "un prélèvement forfaitaire obligatoire (PFO) non libératoire de l'impôt sur le revenu ; Ce prélèvement s'impute sur le montant de l'impôt sur le revenu dû au titre de l'année ; S'il excède l'impôt dû, l'excédent est restitué.",
+  "media": "BOFiP",
+  "titre": "Réforme du régime d'imposition - Mise en place du prélèvement forfaitaire unique sur les revenus du capital",
+  "url": "https://bofip.impots.gouv.fr/bofip/12026-PGP.html/identifiant=ACTU-2019-00223",
+  "date": "2019-06-05"
+ },
+ {
+  "affirmation": "Option barème 2 de l'article 200 A",
+  "valeur": "200 A",
+  "extrait": "les contribuables peuvent opter, dans les conditions prévues au 2 de l'article 200 A du CGI, pour l'imposition suivant le barème progressif de l'ensemble des revenus",
+  "media": "BOFiP",
+  "titre": "Réforme du régime d'imposition - Mise en place du prélèvement forfaitaire unique sur les revenus du capital",
+  "url": "https://bofip.impots.gouv.fr/bofip/12026-PGP.html/identifiant=ACTU-2019-00223",
+  "date": "2019-06-05"
+ },
+ {
+  "affirmation": "Inflation France novembre",
+  "valeur": "2,8 %",
+  "extrait": "Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre.",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Inflation France octobre",
+  "valeur": "3,4 %",
+  "extrait": "Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre.",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Énergie sur un an",
+  "valeur": "18,6 %",
+  "extrait": "L'inflation énergétique diminue (+18,6 % après +24,1 %)",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Insee résultats définitifs décembre",
+  "valeur": "15 janvier 2027",
+  "extrait": "Prochaine publication des résultats définitifs (sur le mois de décembre) : le 15 janvier 2027, à 8h45.",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Crédit immobilier taux moyen novembre",
+  "valeur": "3,66 %",
+  "extrait": "the average interest rate for real estate loans was 3.66% (3,66 %), up from 3.48% (3,48 %) in October",
+  "media": "Idéal Investisseur (Observatoire Crédit Logement/CSA)",
+  "titre": "Mortgage Rates: Now Exceeding 4% for 25-Year Loans Again",
+  "url": "https://www.ideal-investisseur.fr/en/economy/mortgage-rates-now-exceeding-4-for-25-year-loans-again-34245.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Crédit immobilier octobre",
+  "valeur": "3,48 %",
+  "extrait": "the average interest rate for real estate loans was 3.66% (3,66 %), up from 3.48% (3,48 %) in October",
+  "media": "Idéal Investisseur (Observatoire Crédit Logement/CSA)",
+  "titre": "Mortgage Rates: Now Exceeding 4% for 25-Year Loans Again",
+  "url": "https://www.ideal-investisseur.fr/en/economy/mortgage-rates-now-exceeding-4-for-25-year-loans-again-34245.html",
+  "date": "2026-12-14"
+ },
+ {
+  "affirmation": "Taux d'usure 20 ans et plus",
+  "valeur": "5,40 %",
+  "extrait": "Prêts à taux fixe d'une durée de 20 ans et plus : 5,40 (5,40 %) ; Les taux d'usure sont applicables au 1er octobre",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2026-Q4",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4",
+  "date": "2026-11-09"
+ },
+ {
+  "affirmation": "Indemnités rupture plafond 2027",
+  "valeur": "48 900",
+  "extrait": "Ce plafond atteindrait 48 900 euros en 2027, contre 48 060 euros en 2026. Seule la part au-dessus du plafond serait imposable.",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Indemnités rupture plafond 2026",
+  "valeur": "48 060",
+  "extrait": "Ce plafond atteindrait 48 900 euros en 2027, contre 48 060 euros en 2026.",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Six PASS 288 360",
+  "valeur": "288 360",
+  "extrait": "Les deux dernières sont plafonnées à six fois le plafond annuel de la Sécurité sociale, soit 288 360 euros.",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "5 % des salariés",
+  "valeur": "5%",
+  "extrait": "« Cette évolution ne concernera que 5% des salariés les mieux rémunérés »",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Avosial rétroactivité 2026",
+  "valeur": "2026",
+  "extrait": "Selon le cabinet Avosial, « le nouveau plafond fiscal pourrait s'appliquer à l'imposition des indemnités perçues en 2026 »",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Recours 83 députés lundi",
+  "valeur": "83",
+  "extrait": "Un recours déposé lundi par 83 députés, dont Gabriel Attal, et des élus LR, MoDem et Horizons",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Lecornu saisit le Conseil",
+  "valeur": "Lecornu",
+  "extrait": "Le Premier ministre Sébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil, pour vérifier la « solidité juridique » de certaines dispositions, « notamment quand elles sont rétroactives »",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "LF adoptée définitivement 18 décembre",
+  "valeur": "18 décembre",
+  "extrait": "Le projet de loi de finances pour 2027 a été définitivement adopté le 18 décembre",
+  "media": "Idéal Investisseur",
+  "titre": "Budget 2027 : Bercy reporte les grands engagements de l'État après l'élection présidentielle",
+  "url": "https://www.ideal-investisseur.fr/eco-politique/budget-2027-bercy-reporte-les-grands-engagements-de-letat-apres-lelection-presidentielle-34325.html",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Réduction scolarité collégien",
+  "valeur": "61 euros",
+  "extrait": "les parents de collégiens pouvaient bénéficier d'une réduction d'impôt de 61 euros",
+  "media": "MoneyVox",
+  "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+  "url": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Réduction scolarité lycéen",
+  "valeur": "153 euros",
+  "extrait": "Elle s'élevait à 153 euros pour un lycéen",
+  "media": "MoneyVox",
+  "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+  "url": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Réduction scolarité étudiant",
+  "valeur": "183 euros",
+  "extrait": "à 183 euros pour un étudiant",
+  "media": "MoneyVox",
+  "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+  "url": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Foyers bénéficiaires",
+  "valeur": "2,6 millions",
+  "extrait": "2,6 millions de foyers avaient alors bénéficié d'une réduction d'impôt, pour un montant moyen de 181 € par foyer",
+  "media": "MoneyVox",
+  "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+  "url": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Montant moyen",
+  "valeur": "181 €",
+  "extrait": "pour un montant moyen de 181 € par foyer",
+  "media": "MoneyVox",
+  "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+  "url": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Intérêts date de valeur 31 décembre",
+  "valeur": "31 décembre 2026",
+  "extrait": "Sauf exception, la date de valeur est le 31 décembre 2026, même pour un versement effectué début janvier 2027.",
+  "media": "MoneyVox",
+  "titre": "Crédit Agricole, SG, BoursoBank, Banque Postale... Quand vos intérêts 2026 seront versés sur vos livrets ?",
+  "url": "https://www.moneyvox.fr/livret/actualites/111831/credit-agricole-sg-boursobank-banque-postale-quand-vos-interets-2026-seront-verses-sur-vos-livrets",
+  "date": "2026-12-26"
+ },
+ {
+  "affirmation": "Intérêts LCL 6 janvier",
+  "valeur": "6 janvier",
+  "extrait": "Crédit Agricole : jeudi 31 décembre ; LCL : mercredi 6 janvier",
+  "media": "MoneyVox",
+  "titre": "Crédit Agricole, SG, BoursoBank, Banque Postale... Quand vos intérêts 2026 seront versés sur vos livrets ?",
+  "url": "https://www.moneyvox.fr/livret/actualites/111831/credit-agricole-sg-boursobank-banque-postale-quand-vos-interets-2026-seront-verses-sur-vos-livrets",
+  "date": "2026-12-26"
+ },
+ {
+  "affirmation": "Trump pas de veto",
+  "valeur": "veto",
+  "extrait": "To NBC News: \"I'm not going to do a veto.\" ; \"I think it's a bill that can cause lots of problems but I'm going to sign it.\"",
+  "media": "Yahoo News (AFP)",
+  "titre": "Trump says will not veto US chip export control bill",
+  "url": "https://www.yahoo.com/news/politics/articles/trump-says-not-veto-us-195430946.html",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Guo Jiakun atteinte grave",
+  "valeur": "Guo Jiakun",
+  "extrait": "Foreign ministry spokesman Guo Jiakun said the legislation \"severely undermines bilateral relations.\" China also threatened \"countermeasures.\"",
+  "media": "Yahoo News (AFP)",
+  "titre": "Trump says will not veto US chip export control bill",
+  "url": "https://www.yahoo.com/news/politics/articles/trump-says-not-veto-us-195430946.html",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Loi puces vote Chambre 331-0",
+  "valeur": "331",
+  "extrait": "the House then approved it 331-0 (331 voix contre 0) on Monday",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Date limite 1er janvier",
+  "valeur": "1er janvier",
+  "extrait": "Trump received the bill on December 21, and his deadline to decide whether to approve or veto it is January 1 (1er janvier)",
+  "media": "Yahoo",
+  "titre": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+  "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Trêve six mois 10 juillet",
+  "valeur": "10 juillet",
+  "extrait": "The agreement extends \"by six months (six mois) to July 10 (10 juillet)\" an accord first reached in 2025",
+  "media": "Yahoo News (Reuters)",
+  "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
+  "url": "https://sg.news.yahoo.com/china-says-keep-talking-trade-063546225.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bessent perturbation inutile",
+  "valeur": "perturbation",
+  "extrait": "Bessent said the extension \"avoids unnecessary disruption (perturbation inutile) to the economy\"",
+  "media": "Yahoo News (Reuters)",
+  "titre": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
+  "url": "https://sg.news.yahoo.com/china-says-keep-talking-trade-063546225.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Ormuz 13 navires 14-20 décembre",
+  "valeur": "13",
+  "extrait": "At least 13 vessels, mostly oil tankers, were attacked between 14 and 20 December (14 et 20 décembre) ; the largest number of strikes reported to UKMTO since the war began in February",
+  "media": "Yahoo News (BBC Verify)",
+  "titre": "Hormuz ship attacks reach new weekly record",
+  "url": "https://ca.news.yahoo.com/hormuz-ship-attacks-reach-weekly-140214373.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Kpler 11,7 millions de barils",
+  "valeur": "11,7",
+  "extrait": "Flows has remained at around 11.7 (11,7) million barrels per day over the latest month ; About 68% (68 %) of the pre-war average",
+  "media": "Yahoo News (BBC Verify)",
+  "titre": "Hormuz ship attacks reach new weekly record",
+  "url": "https://ca.news.yahoo.com/hormuz-ship-attacks-reach-weekly-140214373.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Kpler 68 %",
+  "valeur": "68 %",
+  "extrait": "About 68% (68 %) of the pre-war average",
+  "media": "Yahoo News (BBC Verify)",
+  "titre": "Hormuz ship attacks reach new weekly record",
+  "url": "https://ca.news.yahoo.com/hormuz-ship-attacks-reach-weekly-140214373.html",
+  "date": "2026-12-21"
+ },
+ {
+  "affirmation": "Iran quatre pétroliers mines",
+  "valeur": "quatre",
+  "extrait": "Four (quatre) more oil tankers caught fire after \"collisions with sea mines\" between Wednesday evening and Thursday morning ; route through a \"prohibited zone\" ; Euronews could not independently verify",
+  "media": "Yahoo News (Euronews)",
+  "titre": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+  "url": "https://www.yahoo.com/news/world/articles/iran-says-four-oil-tankers-092807984.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Iran 11 navires en deux jours",
+  "valeur": "11",
+  "extrait": "Iran counts 11 tankers and other craft that hit mines and caught fire over the past two days",
+  "media": "Yahoo News (Euronews)",
+  "titre": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+  "url": "https://www.yahoo.com/news/world/articles/iran-says-four-oil-tankers-092807984.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "T2 fermé 25-27 décembre",
+  "valeur": "27 décembre",
+  "extrait": "le système européen de règlement interbancaire T2 sera également fermé du 25 au 27 décembre inclus",
+  "media": "MoneyVox",
+  "titre": "Pas de virement instantané, ni de Wero pendant les fêtes : la liste des banques concernées",
+  "url": "https://www.moneyvox.fr/banque/actualites/111869/pas-de-virement-instantane-ni-de-wero-pendant-les-fetes-la-liste-des-banques-concernees",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Virements instantanés coupure 28 décembre 9 h",
+  "valeur": "28 décembre à 9h",
+  "extrait": "les virements instantanés, y compris via Wero, seront indisponibles du 24 décembre à 22h au 28 décembre à 9h",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Seconde coupure",
+  "valeur": "4 janvier à 9h",
+  "extrait": "Une seconde coupure est prévue du 31 décembre à 18h au 4 janvier à 9h",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Banques concernées",
+  "valeur": "CIC",
+  "extrait": "client du CIC, de plusieurs fédérations du Crédit Mutuel ou encore de Fortuneo",
+  "media": "MoneyVox",
+  "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bourse reprend lundi 28",
+  "valeur": "28 décembre",
+  "extrait": "Demain, vendredi 25 décembre, les Bourses de Paris et de Wall Street resteront fermées pour Noël ; la cote reprend le lundi 28 décembre",
+  "media": "MoneyVox",
+  "titre": "Rallye de Noël pour le CAC 40 : le Journal de la bourse du jeudi 24 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111897/rallye-de-noel-pour-le-cac-40-le-journal-de-la-bourse-du-jeudi-24-decembre-2026",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Prochaine réunion BCE",
+  "valeur": "3 et 4 février",
+  "extrait": "La prochaine réunion de la BCE est prévue les 3 et 4 février",
+  "media": "Boursorama (Reuters)",
+  "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-doit-marquer-une-pause-dans-ses-hausses-de-taux-stournaras-a7777564b55748a075055a0646fed096",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Calcul PEL brut",
+  "valeur": "250 €",
+  "extrait": "10 000 × 2,5 % = 250 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul PEL prélèvement",
+  "valeur": "75 €",
+  "extrait": "250 × 30 % = 75 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul PEL net",
+  "valeur": "175 €",
+  "extrait": "250 − 75 = 175 € ; 175 / 10 000 = 1,75 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul Livret A 1 an",
+  "valeur": "170 €",
+  "extrait": "10 000 × 1,7 % = 170 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul LEP 1 an",
+  "valeur": "250 €",
+  "extrait": "10 000 × 2,5 % = 250 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul Livret A janvier 2 quinzaines",
+  "valeur": "14,17 €",
+  "extrait": "10 000 × 1,7 % × 2/24 = 14,17 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul Livret A 22 quinzaines",
+  "valeur": "229,17 €",
+  "extrait": "10 000 × 2,5 % × 22/24 = 229,17 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul Livret A variante total",
+  "valeur": "243,33 €",
+  "extrait": "14,17 + 229,17 = 243,33 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul écart Livret A PEL",
+  "valeur": "68,33 €",
+  "extrait": "243,33 − 175 = 68,33 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul quinzaines par an",
+  "valeur": "24",
+  "extrait": "2 quinzaines par mois × 12 = 24 quinzaines ; 24 − 2 = 22",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul taux réel PEL",
+  "valeur": "1,05 point",
+  "extrait": "1,75 − 2,8 = −1,05 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul taux réel Livret A",
+  "valeur": "1,1 point",
+  "extrait": "1,7 − 2,8 = −1,1 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul taux réel LEP",
+  "valeur": "0,3 point",
+  "extrait": "2,5 − 2,8 = −0,3 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul barème non imposable",
+  "valeur": "2,07 %",
+  "extrait": "2,5 × (1 − 0,172) = 2,07 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul question brut",
+  "valeur": "200 €",
+  "extrait": "8 000 × 2,5 % = 200 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul question PS",
+  "valeur": "34,40 €",
+  "extrait": "200 × 17,2 % = 34,40 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul question acompte IR",
+  "valeur": "25,60 €",
+  "extrait": "200 × 12,8 % = 25,60 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul question prélèvement total",
+  "valeur": "60 €",
+  "extrait": "200 × 30 % = 60 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul question net",
+  "valeur": "165,60 €",
+  "extrait": "200 − 34,40 = 165,60 € ; 165,60 / 8 000 = 2,07 %",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul OAT pb exemple",
+  "valeur": "15 pb",
+  "extrait": "4,69 − 4,54 = 0,15 point = 15 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "PEL ouverts à compter du 1er janvier 2018 imposables",
+  "valeur": "2018",
+  "extrait": "Les intérêts des plans ouverts à compter du 1er janvier 2018 sont donc imposables ; limite la portée de cette exonération aux seuls plans ouverts jusqu'au 31 décembre 2017",
+  "media": "BOFiP",
+  "titre": "RPPM - Revenus de capitaux mobiliers - Revenus des créances, dépôts, cautionnements et comptes courants exonérés",
+  "url": "https://bofip.impots.gouv.fr/bofip/857-PGP.html/identifiant=BOI-RPPM-RCM-10-10-50-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Article 157, 9° bis",
+  "valeur": "157, 9° bis",
+  "extrait": "Le 9° bis de l'article 157 du CGI (article 157, 9° bis) exonère d'impôt sur le revenu les intérêts des sommes inscrites sur les PEL",
+  "media": "BOFiP",
+  "titre": "RPPM - Revenus de capitaux mobiliers - Revenus des créances, dépôts, cautionnements et comptes courants exonérés",
+  "url": "https://bofip.impots.gouv.fr/bofip/857-PGP.html/identifiant=BOI-RPPM-RCM-10-10-50-20191220",
+  "date": "2019-12-20"
+ },
+ {
+  "affirmation": "Trois limites d'exonération indemnités",
+  "valeur": "trois limites",
+  "extrait": "L'exonération s'applique à la plus avantageuse de trois limites : l'indemnité légale ou conventionnelle, le double de la rémunération brute de l'année précédente, ou la moitié de l'indemnité",
+  "media": "MoneyVox",
+  "titre": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Hausse BCE 25 pb communiqué FR",
+  "valeur": "25 points de base",
+  "extrait": "Le Conseil des gouverneurs a décidé, ce jour, d'augmenter les trois taux d'intérêt directeurs de la BCE de 25 points de base.",
+  "media": "BCE (Banque de France)",
+  "titre": "Décisions de politique monétaire",
+  "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Arrêté PEL publié jeudi 24 au JO",
+  "valeur": "24 décembre",
+  "extrait": "L'arrêté du 18 décembre, publié au Journal officiel le 24 décembre",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ }
+]
