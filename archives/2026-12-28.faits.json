@@ -1,0 +1,1316 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 24/12",
+  "valeur": "8 382,20",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +0,32 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "+0,32 %",
+  "extrait": "CAC 40 ; 8 382,20 pts ; +0,32 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "CAC 40 sixième séance de hausse",
+  "valeur": "sixième",
+  "extrait": "le CAC 40 a fini sur un gain de 0,32% à 8.382,2 points, signant une sixième session consécutive dans le vert",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 clôture 24/12",
+  "valeur": "7 430,93",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +0,71 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "+0,71 %",
+  "extrait": "S&P 500 ; 7 430,93 pts ; +0,71 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Wall Street raison 24/12 trêve commerciale et géants",
+  "valeur": "six months",
+  "extrait": "a boost from megacap stocks and an extension of the US-China trade truce ; extend their trade truce by six months",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Meta Alphabet communication 1,2 %",
+  "valeur": "1.2%",
+  "extrait": "Communication services rose 1.2% (1,2 %), leading among 11 subindexes, with Meta Platforms and Alphabet gaining",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq clôture 24/12",
+  "valeur": "25 187,15",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +0,63 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "+0,63 %",
+  "extrait": "Nasdaq Composite ; 25 187,15 pts ; +0,63 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Nvidia +0,7 % Marvell -2,4 %",
+  "valeur": "0.7%",
+  "extrait": "Nvidia up 0.7% (0,7 %), while Marvell Technology fell 2.4% (2,4 %)",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Marvell -2,4 %",
+  "valeur": "2,4 %",
+  "extrait": "Nvidia up 0.7% (0,7 %), while Marvell Technology fell 2.4% (2,4 %)",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 257,19",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +0,25 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "+0,25 %",
+  "extrait": "Euro Stoxx 50 ; 6 257,19 pts ; +0,25 % sur la séance ; clôture du 24/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD référence BCE 24/12",
+  "valeur": "1,0695",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; +0,16 % sur la séance ; taux du 24/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro, dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "+0,16 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0695 ; +0,16 % sur la séance ; taux du 24/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro, dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Euro pire année depuis 2015",
+  "valeur": "8.9%",
+  "extrait": "the euro on track for an 8.9% (8,9 %) annual loss against the dollar, its worst year since 2015",
+  "media": "Investing.com (Reuters)",
+  "titre": "Euro set for worst year since 2015; yen on intervention watch",
+  "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Yen 161,955 près de 162",
+  "valeur": "161.955",
+  "extrait": "Yen strengthened 0.1% to 161.955 (161,955) per dollar ; stayed close to the 162 level that triggered official intervention earlier this year",
+  "media": "Investing.com (Reuters)",
+  "titre": "Euro set for worst year since 2015; yen on intervention watch",
+  "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Yen seuil 162",
+  "valeur": "162",
+  "extrait": "stayed close to the 162 level that triggered official intervention earlier this year",
+  "media": "Investing.com (Reuters)",
+  "titre": "Euro set for worst year since 2015; yen on intervention watch",
+  "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "FedWatch 85 % janvier",
+  "valeur": "85%",
+  "extrait": "Traders now price in 85% (85 %) odds that the Fed will raise rates by a quarter point at the next meeting in January",
+  "media": "Investing.com (Reuters)",
+  "titre": "Euro set for worst year since 2015; yen on intervention watch",
+  "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 24/12",
+  "valeur": "4,69",
+  "extrait": "France 10-Year Bond Yield : Dec 24, 2026 : 4.690 (4,69 %) ; Dec 23, 2026 : 4.699 (4,70 %)",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "OAT variation 24/12",
+  "valeur": "-1 pb",
+  "extrait": "4,690 − 4,699 = −0,9 pb, arrondi à -1 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture 24/12",
+  "valeur": "3,26",
+  "extrait": "Germany 10-Year Bond Yield : Dec 24, 2026 : 3.2567 (3,26 %) ; Dec 23, 2026 : 3.2568",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund Reuters inchangé",
+  "valeur": "3,26%",
+  "extrait": "Celui du Bund allemand de même échéance a fini pratiquement inchangé, à 3,26%",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bund variation",
+  "valeur": "0 pb",
+  "extrait": "3,2567 − 3,2568 = −0,01 pb, arrondi à 0 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 24/12",
+  "valeur": "143 pb",
+  "extrait": "4,69 − 3,26 = 1,43 point, soit 143 pb",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Or contrat février règlement 24/12",
+  "valeur": "3 646,10",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; +0,78 % sur la séance ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "+0,78 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 646,10 $/once ; +0,78 % sur la séance ; cours du 24/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or dollar plus faible 0,2 %",
+  "valeur": "0.2%",
+  "extrait": "The dollar weakened 0.2% (0,2 %) against its peers, which made dollar-priced bullion more affordable",
+  "media": "Kitco (Reuters)",
+  "titre": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Or recul depuis record 35 %",
+  "valeur": "35%",
+  "extrait": "Gold has fallen nearly 35% (35 %) from its late-January record of $5,594.82",
+  "media": "Kitco (Reuters)",
+  "titre": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent règlement ICE 24/12",
+  "valeur": "90,80",
+  "extrait": "Brent futures settled up 15 cents, or 0.17% (0,17 %), to $90.80 (90,80) a barrel",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent variation règlement",
+  "valeur": "+0,17 %",
+  "extrait": "Brent futures settled up 15 cents, or 0.17% (+0,17 %), to $90.80 a barrel",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent raison Trump exclut action militaire",
+  "valeur": "immediate military action",
+  "extrait": "Trump ruled out immediate military action against Iran",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent hausse annuelle 48 %",
+  "valeur": "48%",
+  "extrait": "For the year, Brent is set to rise 48% (48 %), while WTI is on track to gain 40%",
+  "media": "Investing.com (Reuters)",
+  "titre": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+  "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Brent script Yahoo NYMEX",
+  "valeur": "90,23",
+  "extrait": "Brent (contrat févr. 2027) ; 90,23 $/baril ; -0,44 % sur la séance ; cours du 24/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Bitcoin clôture 27/12",
+  "valeur": "49 249,08",
+  "extrait": "Bitcoin ; 49 249,08 $ ; -0,11 % sur la séance ; clôture du 27/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-0,11 %",
+  "extrait": "Bitcoin ; 49 249,08 $ ; -0,11 % sur la séance ; clôture du 27/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Bitcoin 17 % décembre 44 % année",
+  "valeur": "17%",
+  "extrait": "The cryptocurrency was set for a 17% (17 %) monthly loss for December, and was down 44% (44 %) for the year.",
+  "media": "Yahoo Finance (Investing.com)",
+  "titre": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Bitcoin 44 % année",
+  "valeur": "44 %",
+  "extrait": "The cryptocurrency was set for a 17% monthly loss for December, and was down 44% (44 %) for the year.",
+  "media": "Yahoo Finance (Investing.com)",
+  "titre": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Bitcoin indice peur 15",
+  "valeur": "15",
+  "extrait": "The Crypto Fear and Greed Index stood at 15 on Saturday, indicating extreme fear",
+  "media": "Yahoo Finance (Investing.com)",
+  "titre": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Nikkei lundi -0,4 %",
+  "valeur": "60 031,43",
+  "extrait": "In Tokyo, the Nikkei 225 slipped 0.4% (0,4 %) to 60,031.43 (60 031,43)",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Nikkei -0,4 %",
+  "valeur": "0,4 %",
+  "extrait": "In Tokyo, the Nikkei 225 slipped 0.4% (0,4 %) to 60,031.43",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Kospi -1,6 %",
+  "valeur": "1,6 %",
+  "extrait": "the Kospi in South Korea lost 1.6% (1,6 %) to 5,160.35",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Hang Seng -1 %",
+  "valeur": "1 %",
+  "extrait": "Hong Kong's Hang Seng gave up 1% (1 %) to 22,462.31",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Futures S&P 500 -0,3 %",
+  "valeur": "0,3 %",
+  "extrait": "The S&P 500 futures fell 0.3% (0,3 %) while the Dow futures lost 0.2%",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "SK hynix Samsung en tête des baisses",
+  "valeur": "SK hynix",
+  "extrait": "Asian chip firms sank in holiday-thinned trade Monday, with South Korea's SK hynix and Samsung leading losses",
+  "media": "Yahoo Finance (AFP)",
+  "titre": "Asian stocks sink as Trump to allow US chip bill to become law",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Trump laissera la loi entrer en vigueur sans signature dimanche Truth Social",
+  "valeur": "sans la signer",
+  "extrait": "Donald Trump a annoncé dimanche, sur Truth Social, qu'il laisserait la loi entrer en vigueur sans la signer ; « je laisserai cette législation malavisée suivre son cours, mais je ne la signerai pas »",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Délai 10 jours dimanches exclus",
+  "valeur": "10 jours",
+  "extrait": "si le président ne la signe pas et n'y oppose pas son veto dans un délai de 10 jours, dimanches exclus",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Loi : traçage des puces, Pays-Bas et Japon",
+  "valeur": "Pays-Bas",
+  "extrait": "oblige les entreprises à tracer les puces d'IA ; renforce les restrictions sur les exportations d'équipements de fabrication de puces vers la Chine par les alliés des États-Unis, notamment les Pays-Bas et le Japon",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Pékin contre-mesures fermes terres rares",
+  "valeur": "contre-mesures fermes",
+  "extrait": "Le gouvernement chinois a promis des « contre-mesures fermes » ; il envisagerait de nouvelles restrictions sur les exportations de terres rares",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Trump 24/12 avait dit qu'il signerait",
+  "valeur": "trois jours",
+  "extrait": "revenant sur sa position de trois jours plus tôt",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Vance a proposé à l'Iran des pourparlers directs",
+  "valeur": "trois semaines",
+  "extrait": "Le vice-président américain J.D. Vance a proposé à l'Iran d'engager des pourparlers directs, selon un haut responsable iranien ; l'invitation a été envoyée il y a trois semaines ; « Le régime iranien n'a pas encore livré sa réponse. »",
+  "media": "Boursorama (Reuters)",
+  "titre": "Washington a demandé à Téhéran d'entamer des pourparlers directs, selon un haut responsable iranien",
+  "url": "https://www.boursorama.com/bourse/actualites/washington-a-demande-a-teheran-d-entamer-des-pourparlers-directs-selon-un-haut-responsable-iranien-19b3cbc604eb8b9581881eb78764870e",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Bessent cosigne selon Axios",
+  "valeur": "Scott Bessent",
+  "extrait": "Le message était aussi signé par le secrétaire américain au Trésor Scott Bessent, d'après Axios",
+  "media": "Boursorama (Reuters)",
+  "titre": "Washington a demandé à Téhéran d'entamer des pourparlers directs, selon un haut responsable iranien",
+  "url": "https://www.boursorama.com/bourse/actualites/washington-a-demande-a-teheran-d-entamer-des-pourparlers-directs-selon-un-haut-responsable-iranien-19b3cbc604eb8b9581881eb78764870e",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Ukraine frappe Briansk Elektrodetal",
+  "valeur": "Elektrodetal",
+  "extrait": "« Pour la première fois, les militaires ukrainiens ont réussi à frapper une cible en territoire russe » ; « L'attaque a pris pour cible l'usine Elektrodetal qui produit du matériel électronique » ; « Des immeubles résidentiels et des infrastructures civiles ont été touchés » (Egor Kovalchuk)",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Ukraine frappe une usine russe avec ses propres missiles, dit Zelensky",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-ukraine-frappe-une-usine-russe-avec-ses-propres-missiles-dit-zelensky-525ebc8f04c4c97196e13f92a491b803",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Kyiv drones un mort six blessés",
+  "valeur": "six blessés",
+  "extrait": "des frappes de drones russes sur Kyiv, qui ont fait un mort et six blessés",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Ukraine frappe une usine russe avec ses propres missiles, dit Zelensky",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/l-ukraine-frappe-une-usine-russe-avec-ses-propres-missiles-dit-zelensky-525ebc8f04c4c97196e13f92a491b803",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "GNL russe contrats longs 1er janvier 2027",
+  "valeur": "1er janvier 2027",
+  "extrait": "Les contrats de court terme sont visés dès le 25 avril 2026, et les contrats de long terme à partir du 1er janvier 2027 ; L'Union européenne s'apprête à mettre totalement fin à ses achats de gaz naturel liquéfié russe à compter du 1er janvier",
+  "media": "Boursorama",
+  "titre": "Les États-Unis prévoient de vendre pour 45 milliards de dollars de GNL à l'Europe au cours des 13 prochaines années, selon le Financial Times",
+  "url": "https://www.boursorama.com/bourse/actualites/les-etats-unis-prevoient-de-vendre-pour-45-milliards-de-dollars-de-gnl-a-l-europe-au-cours-des-13-prochaines-annees-selon-le-financial-times-03fc827dc0e5750fd4960b2c333ea640",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "BoJ résumé des opinions yen",
+  "valeur": "31-year high",
+  "extrait": "BOJ raised interest rates to a 31-year high ; \"holding off on a rate hike at this meeting entails considerable risk\" ; \"they are one of the most important factors that affect domestic prices and should be closely monitored\"",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+  "url": "https://finance.yahoo.com/economy/policy/articles/boj-debated-inflationary-impact-weak-001749369.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "BoJ plus haut depuis 31 ans",
+  "valeur": "31 ans",
+  "extrait": "BOJ raised interest rates to a 31-year high (31 ans) at the meeting that ended December 18",
+  "media": "Yahoo Finance (Reuters)",
+  "titre": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+  "url": "https://finance.yahoo.com/economy/policy/articles/boj-debated-inflationary-impact-weak-001749369.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Compte rendu Fed mercredi 2 pm ET",
+  "valeur": "Fed minutes",
+  "extrait": "Fed minutes (December 8-9 meeting) ; Wednesday, 2 p.m. (14 h 00 à New York = 20 h 00 à Paris) ; \"Nearly all officials saw more hikes\"",
+  "media": "Yahoo Finance (BeInCrypto)",
+  "titre": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Marchés fermés vendredi réouverture 4 janvier",
+  "valeur": "January 4",
+  "extrait": "U.S. stock and bond markets are closed Friday for New Year's Day and reopen Monday, January 4",
+  "media": "Yahoo Finance (BeInCrypto)",
+  "titre": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Inscriptions chômage jeudi 8 h 30 ET",
+  "valeur": "190,000",
+  "extrait": "Weekly jobless claims ; Thursday, 8:30 a.m. (8 h 30 à New York = 14 h 30 à Paris) ; 181,000 ; forecast 190,000 (190 000)",
+  "media": "Yahoo Finance (BeInCrypto)",
+  "titre": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Week ahead Fed deux hausses 2027",
+  "valeur": "deux",
+  "extrait": "Après deux hausses de taux d'un quart de point de pourcentage en 2026 ; les marchés anticipent actuellement au moins deux autres hausses de ce type en 2027",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Week ahead S&P près de 8 % en 2026",
+  "valeur": "8%",
+  "extrait": "le S&P 500 était en passe d'afficher une hausse de près de 8% pour 2026",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Week ahead inflation sous-jacente 3,4 % objectif 2 %",
+  "valeur": "3,4%",
+  "extrait": "une hausse annuelle de 3,4% sur une base sous-jacente ; son objectif annuel de 2%",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Week ahead Kevin Warsh président Fed",
+  "valeur": "Kevin Warsh",
+  "extrait": "« Il semble bien que la nouvelle préférence du président de la Fed, Kevin Warsh, soit que le FOMC mène le débat » (Matthew Miskin, Manulife John Hancock Investments)",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Fed réunion 26-27 janvier",
+  "valeur": "26-27",
+  "extrait": "January 2027 meeting : 26-27",
+  "media": "Federal Reserve",
+  "titre": "Meeting calendars and information",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Stournaras BCE pause février (pour rappel)",
+  "valeur": "February",
+  "extrait": "ECB policymaker Yannis Stournaras told Reuters that \"the central bank is very likely to leave rates steady at its next meeting in February.\"",
+  "media": "Investing.com (Reuters)",
+  "titre": "Euro set for worst year since 2015; yen on intervention watch",
+  "url": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE",
+  "valeur": "2,75 %",
+  "extrait": "Taux de dépôt de la BCE (%) : 2.75 (2,75 %) au 2026-12-28 ; Deposit facility 2.75 from 23 Dec. 2026",
+  "media": "BCE",
+  "titre": "Key ECB interest rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre",
+  "valeur": "3,7",
+  "extrait": "Inflation zone euro, sur un an (%) : 3.7 (3,7 %) en 2026-11 ; précédent 4 (4 %) en 2026-10",
+  "media": "BCE",
+  "titre": "HICP - Overall index, annual rate of change",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Inflation zone euro octobre",
+  "valeur": "4 %",
+  "extrait": "Inflation zone euro, sur un an (%) : 3.7 (3,7 %) en 2026-11 ; précédent 4 (4 %) en 2026-10",
+  "media": "BCE",
+  "titre": "HICP - Overall index, annual rate of change",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "PER décret dimanche",
+  "valeur": "décret",
+  "extrait": "Le gouvernement a entériné dimanche dans un décret l'autorisation pour les parents d'un enfant handicapé ; indique le Journal Officiel, avec une entrée en vigueur du décret lundi",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER motif affection grave handicap accident",
+  "valeur": "affection grave",
+  "extrait": "Ce décret opérationnalise le nouveau motif de déblocage anticipé du PER pour « affection grave, handicap ou accident »",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER huit motifs loi 12 juin 2026",
+  "valeur": "huit",
+  "extrait": "Cette mesure, issue de la loi du 12 juin 2026, porte à huit les motifs de déblocage anticipé",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER 13,7 millions titulaires",
+  "valeur": "13,7",
+  "extrait": "Fin juin, le PER comptait 13,7 millions de titulaires et 165 milliards d'euros d'encours, en hausse annuelle de 20 %.",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER 165 milliards",
+  "valeur": "165",
+  "extrait": "Fin juin, le PER comptait 13,7 millions de titulaires et 165 milliards d'euros d'encours, en hausse annuelle de 20 %.",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER hausse 20 %",
+  "valeur": "20 %",
+  "extrait": "Fin juin, le PER comptait 13,7 millions de titulaires et 165 milliards d'euros d'encours, en hausse annuelle de 20 %.",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "LEP 2,50 % depuis février",
+  "valeur": "2,50%",
+  "extrait": "Rémunéré à 2,50% depuis le 1er février 2026, le livret réglementé, réservé aux ménages aux revenus modestes",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "LEP projection 3,10 %",
+  "valeur": "3,10%",
+  "extrait": "À l'occasion de la prochaine échéance de révision, le 1er février prochain, le taux du LEP pourrait remonter à 3,10%.",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "LEP règle demi-point Livret A 2,60 %",
+  "valeur": "2,60%",
+  "extrait": "Soit, comme le veut la règle de calcul, un demi-point de plus que celui du Livret A, attendu à 2,60%",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "LEP écart conservé 3,40 %",
+  "valeur": "3,40%",
+  "extrait": "Si cet écart était conservé, le taux du LEP pourrait atteindre 3,40% en février prochain.",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "LEP décollecte 4,8 milliards",
+  "valeur": "4,8",
+  "extrait": "sur les onze premiers mois de l'année 2026, les retraits ont dépassé les versements de près de 4,8 milliards d'euros.",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Livret A 1,70 % vers 2,60 %",
+  "valeur": "1,70%",
+  "extrait": "dont la rémunération devrait passer de 1,70% à 2,60% le 1er février prochain.",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Inflation hors tabac 2,80 %",
+  "valeur": "2,80%",
+  "extrait": "davantage que l'inflation moyenne hors tabac de la période de référence, qui devrait avoisiner les 2,80%.",
+  "media": "MoneyVox",
+  "titre": "Taux du LEP : voici ce qui vous attend en 2027",
+  "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Crédit Logement 3,19 % janvier 3,66 % novembre",
+  "valeur": "3,19%",
+  "extrait": "Le taux moyen selon l'observatoire Crédit Logement CSA est passé de 3,19% en janvier à 3,66% à la fin novembre.",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Crédit Logement 3,66 %",
+  "valeur": "3,66%",
+  "extrait": "Le taux moyen selon l'observatoire Crédit Logement CSA est passé de 3,19% en janvier à 3,66% à la fin novembre.",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Vousfinancer 20 ans 3,90 %",
+  "valeur": "3,90%",
+  "extrait": "Aujourd'hui, les taux moyens se situent à 3,70% sur 15 ans, 3,90% sur 20 ans et 4,10% sur 25 ans",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Vousfinancer 25 ans 4,10 %",
+  "valeur": "4,10%",
+  "extrait": "Aujourd'hui, les taux moyens se situent à 3,70% sur 15 ans, 3,90% sur 20 ans et 4,10% sur 25 ans",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Vousfinancer 15 ans 3,70 %",
+  "valeur": "3,70%",
+  "extrait": "Aujourd'hui, les taux moyens se situent à 3,70% sur 15 ans, 3,90% sur 20 ans et 4,10% sur 25 ans",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "BPCE 4,25 % T3 2027",
+  "valeur": "4,25%",
+  "extrait": "BPCE prévoit un taux moyen de 4,25% au troisième trimestre 2027, rendant les offres sous 4% plus rares.",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Pic 4,07 % T1 2024",
+  "valeur": "4,07%",
+  "extrait": "Ce taux dépasserait le précédent pic observé au 1er trimestre 2024 à 4,07%",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Usure T1 publiée fin décembre",
+  "valeur": "usure",
+  "extrait": "sauf si les taux d'usure du premier trimestre, publiés fin décembre, n'augmentent pas suffisamment",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Allonier pas d'inversion",
+  "valeur": "inversion",
+  "extrait": "« nous ne voyons pas d'inversion de tendance » ; anticipe Sandrine Allonier, la porte-parole de Vousfinancer",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "DPE coefficient 1,9 à 1,7 au 1er janvier 2027",
+  "valeur": "1,7",
+  "extrait": "le facteur de conversion de l'énergie finale en énergie primaire de l'électricité passera de 1,9 actuellement à 1,7",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "DPE 1,9 actuel",
+  "valeur": "1,9",
+  "extrait": "le facteur de conversion de l'énergie finale en énergie primaire de l'électricité passera de 1,9 actuellement à 1,7",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "DPE 300 000 logements",
+  "valeur": "300 000",
+  "extrait": "la sortie d'environ 300 000 logements (sur la base des chiffres au 1er janvier 2025)",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "DPE 3,2 millions passoires",
+  "valeur": "3,2",
+  "extrait": "parmi les 3,2 millions de passoires que comptait le parc de résidences principales",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "DPE arrêté fin août",
+  "valeur": "arrêté",
+  "extrait": "a été officialisée par un arrêté publié fin août",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Livret A taux",
+  "valeur": "1,7 %",
+  "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027",
+  "media": "service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "LEP taux service-public",
+  "valeur": "2,50 %",
+  "extrait": "Le taux d'intérêt du LEP est de 2,50 %.",
+  "media": "service-public.fr",
+  "titre": "Livret d'épargne populaire (LEP)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "PEL 2027 2,50 %",
+  "valeur": "2,50 %",
+  "extrait": "L'arrêté du 18 décembre, publié au Journal officiel le 24 décembre, fixe un « taux d'intérêt nominal annuel de rémunération des plans d'épargne-logement » de 2,50 % ; 2,00 % pour les PEL ouverts à partir du 1er janvier 2026",
+  "media": "MoneyVox",
+  "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-ce-qui-change-avec-le-nouveau-taux-officiel-a-2-50-a-partir-de-janvier-2027",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "PEL 2026 2,00 %",
+  "valeur": "2,00 %",
+  "extrait": "2,00 % pour les PEL ouverts à partir du 1er janvier 2026",
+  "media": "service-public.fr",
+  "titre": "Plan épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2026-10-09"
+ },
+ {
+  "affirmation": "Taux d'usure 20 ans et plus",
+  "valeur": "5,40 %",
+  "extrait": "Prêts à taux fixe d'une durée de 20 ans et plus : 5,40 (5,40 %) ; Les taux d'usure sont applicables au 1er octobre",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2026-Q4",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4",
+  "date": "2026-11-09"
+ },
+ {
+  "affirmation": "Inflation France novembre",
+  "valeur": "2,8 %",
+  "extrait": "Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre.",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Inflation France octobre",
+  "valeur": "3,4 %",
+  "extrait": "Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre.",
+  "media": "Insee",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "IRL T3 2026",
+  "valeur": "148,06",
+  "extrait": "Indice de référence des loyers (IRL) : 148.06 (148,06) au 2026-Q3 ; précédent 148.37 (148,37) au 2026-Q2",
+  "media": "INSEE",
+  "titre": "Indice de référence des loyers (IRL) - série 001515333",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001515333",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "IRL T2 2026",
+  "valeur": "148,37",
+  "extrait": "Indice de référence des loyers (IRL) : 148.06 (148,06) au 2026-Q3 ; précédent 148.37 (148,37) au 2026-Q2",
+  "media": "INSEE",
+  "titre": "Indice de référence des loyers (IRL) - série 001515333",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001515333",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Chômage T3 8,2 %",
+  "valeur": "8,2",
+  "extrait": "Taux de chômage, France (%) : 8.2 (8,2 %) au 2026-Q3 ; précédent 8.3 (8,3 %) au 2026-Q2",
+  "media": "INSEE",
+  "titre": "Taux de chômage au sens du BIT - série 001688527",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Chômage T2 8,3 %",
+  "valeur": "8,3",
+  "extrait": "Taux de chômage, France (%) : 8.2 (8,2 %) au 2026-Q3 ; précédent 8.3 (8,3 %) au 2026-Q2",
+  "media": "INSEE",
+  "titre": "Taux de chômage au sens du BIT - série 001688527",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Art. 200 CGI 66 % limite 20 %",
+  "valeur": "66 %",
+  "extrait": "une réduction d'impôt sur le revenu égale à 66 % de leur montant, retenu dans la limite de 20 % du revenu imposable.",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Art. 200 limite 20 %",
+  "valeur": "20 %",
+  "extrait": "une réduction d'impôt sur le revenu égale à 66 % de leur montant, retenu dans la limite de 20 % du revenu imposable.",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Report excédent cinq ans",
+  "valeur": "cinquième",
+  "extrait": "l'excédent est reportable successivement au titre de l'année suivante … jusqu'à la cinquième.",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Report 5 années suivantes service-public",
+  "valeur": "5",
+  "extrait": "l'excédent est reporté sur les 5 années suivantes et ouvre droit à la réduction d'impôt dans les mêmes conditions.",
+  "media": "service-public.fr",
+  "titre": "Impôt sur le revenu - Dons aux associations et organismes d'intérêt général",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F426",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Reports les plus anciens en priorité",
+  "valeur": "plus anciens",
+  "extrait": "les reports les plus anciens étant retenus en priorité.",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Fraction 75 % hors limite 20 %",
+  "valeur": "75 %",
+  "extrait": "La fraction des dons qui bénéficie de la réduction d'impôt au taux de 75 % n'est pas prise en compte ; [l'excédent] bénéficie de la réduction d'impôt au taux de 66 % dans la limite de 20 % du revenu imposable",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Revenu imposable exclut prélèvement libératoire et taux forfaitaire",
+  "valeur": "taux forfaitaire",
+  "extrait": "le revenu imposable s'entend de la somme des revenus catégoriels nets imposables ; hors « les revenus faisant l'objet d'un prélèvement libératoire » et « les revenus et les plus-values imposés à un taux forfaitaire »",
+  "media": "BOFiP",
+  "titre": "IR - Réduction d'impôt au titre des dons faits par les particuliers - Modalités d'application de la réduction d'impôt",
+  "url": "https://bofip.impots.gouv.fr/bofip/5873-PGP.html/identifiant=BOI-IR-RICI-250-30-20250715",
+  "date": "2025-07-15"
+ },
+ {
+  "affirmation": "Plafond 75 % relevé 1 000 à 2 000 €",
+  "valeur": "2 000 €",
+  "extrait": "relève de 1 000 € à 2 000 € le plafond des versements retenus ; Cette disposition s'applique aux dons et versements effectués à compter du 14 octobre 2025. ; article 28 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+  "media": "BOFiP",
+  "titre": "IR - Relèvement du plafond applicable aux dons retenus pour la détermination de la réduction d'impôt au taux de 75 % (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 28)",
+  "url": "https://bofip.impots.gouv.fr/bofip/14951-PGP.html/ACTU-2026-00019",
+  "date": "2026-07-06"
+ },
+ {
+  "affirmation": "Ancien plafond 1 000 €",
+  "valeur": "1 000 €",
+  "extrait": "relève de 1 000 € à 2 000 € le plafond des versements retenus",
+  "media": "BOFiP",
+  "titre": "IR - Relèvement du plafond applicable aux dons retenus pour la détermination de la réduction d'impôt au taux de 75 % (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 28)",
+  "url": "https://bofip.impots.gouv.fr/bofip/14951-PGP.html/ACTU-2026-00019",
+  "date": "2026-07-06"
+ },
+ {
+  "affirmation": "Date 14 octobre 2025",
+  "valeur": "14 octobre 2025",
+  "extrait": "Cette disposition s'applique aux dons et versements effectués à compter du 14 octobre 2025.",
+  "media": "BOFiP",
+  "titre": "IR - Relèvement du plafond applicable aux dons retenus pour la détermination de la réduction d'impôt au taux de 75 % (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 28)",
+  "url": "https://bofip.impots.gouv.fr/bofip/14951-PGP.html/ACTU-2026-00019",
+  "date": "2026-07-06"
+ },
+ {
+  "affirmation": "Loi 2026-103 article 28",
+  "valeur": "2026-103",
+  "extrait": "article 28 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+  "media": "BOFiP",
+  "titre": "IR - Relèvement du plafond applicable aux dons retenus pour la détermination de la réduction d'impôt au taux de 75 % (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 28)",
+  "url": "https://bofip.impots.gouv.fr/bofip/14951-PGP.html/ACTU-2026-00019",
+  "date": "2026-07-06"
+ },
+ {
+  "affirmation": "75 % jusqu'à 2 000 € service-public 2026",
+  "valeur": "2 000 €",
+  "extrait": "Pour les dons effectués jusqu'à 2 000 €, la réduction d'impôt est de 75 % du montant donné. ; La limite de 2 000 € s'applique au montant total des dons effectués dans l'année.",
+  "media": "service-public.fr",
+  "titre": "Impôt sur le revenu - Dons aux associations et organismes d'intérêt général",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F426",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Organismes aide personnes en difficulté repas soins logement",
+  "valeur": "repas, soins, logement",
+  "extrait": "Organisme d'aide aux personnes en difficulté (repas, soins, logement)",
+  "media": "service-public.fr",
+  "titre": "Impôt sur le revenu - Dons aux associations et organismes d'intérêt général",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F426",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Dons 2026 déclarés en 2027",
+  "valeur": "2027",
+  "extrait": "Les dons effectués en 2026 seront à déclarer en 2027.",
+  "media": "service-public.fr",
+  "titre": "Impôt sur le revenu - Dons aux associations et organismes d'intérêt général",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F426",
+  "date": "2026-04-15"
+ },
+ {
+  "affirmation": "Exemple : limite 20 % de 50 000 €",
+  "valeur": "10 000",
+  "extrait": "50 000 × 20 % = 10 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : part à 75 %",
+  "valeur": "1 500",
+  "extrait": "min(2 500 ; 2 000) = 2 000 € ; 2 000 × 75 % = 1 500 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : excédent basculé à 66 %",
+  "valeur": "500",
+  "extrait": "2 500 − 2 000 = 500 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : base à 66 %",
+  "valeur": "11 000",
+  "extrait": "500 + 10 500 = 11 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : réduction à 66 %",
+  "valeur": "6 600",
+  "extrait": "10 000 × 66 % = 6 600 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : report",
+  "valeur": "1 000",
+  "extrait": "11 000 − 10 000 = 1 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : total",
+  "valeur": "8 100",
+  "extrait": "1 500 + 6 600 = 8 100 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : coût net",
+  "valeur": "4 900",
+  "extrait": "2 500 + 10 500 − 8 100 = 4 900 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Exemple : total dons",
+  "valeur": "13 000",
+  "extrait": "2 500 + 10 500 = 13 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : limite 20 % de 30 000 €",
+  "valeur": "6 000",
+  "extrait": "30 000 × 20 % = 6 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : réduction 75 %",
+  "valeur": "1 125",
+  "extrait": "1 500 × 75 % = 1 125 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : réduction 66 %",
+  "valeur": "3 960",
+  "extrait": "6 000 × 66 % = 3 960 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : total",
+  "valeur": "5 085",
+  "extrait": "1 125 + 3 960 = 5 085 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : report",
+  "valeur": "1 000",
+  "extrait": "7 000 − 6 000 = 1 000 €",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "LEP rendement réel",
+  "valeur": "0,3",
+  "extrait": "2,8 − 2,5 = 0,3 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Livret A rendement réel",
+  "valeur": "1,1",
+  "extrait": "2,8 − 1,7 = 1,1 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Écart LEP-Livret A projeté",
+  "valeur": "0,5",
+  "extrait": "3,10 − 2,60 = 0,5 point",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Stoxx 600 +0,19 % 24/12",
+  "valeur": "0,19%",
+  "extrait": "L'indice EuroStoxx 50 a pris 0,25%, le FTSEurofirst 300 0,20% et le Stoxx 600 0,19%.",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe enchaîne une sixième séance dans le vert avant Nöel",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+  "date": "2026-12-24"
+ },
+ {
+  "affirmation": "Taux Fed deux hausses en 2026 (quart de point)",
+  "valeur": "quart de point",
+  "extrait": "Après deux hausses de taux d'un quart de point de pourcentage en 2026",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Réunion Fed 8 et 9 décembre",
+  "valeur": "8 et 9 décembre",
+  "extrait": "la réunion de la Fed des 8 et 9 décembre",
+  "media": "Boursorama (Reuters)",
+  "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-investisseurs-attendent-le-compte-rendu-de-la-fed-pour-cloturer-une-annee-marquee-par-la-volatilite-des-actions-americaines-ab04443957b4afc7c11093cdc782568f",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Inscriptions chômage précédentes 181 000",
+  "valeur": "181,000",
+  "extrait": "Weekly jobless claims ; Thursday, 8:30 a.m. ; last reading 181,000 (181 000)",
+  "media": "Yahoo Finance (BeInCrypto)",
+  "titre": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "PER accident d'une particulière gravité",
+  "valeur": "particulière gravité",
+  "extrait": "affection grave, handicap ou accident d'une particulière gravité affectant l'enfant à charge du titulaire",
+  "media": "MoneyVox",
+  "titre": "Retraite : un nouveau cas de déblocage anticipé pour l'épargne placée dans un PER",
+  "url": "https://www.moneyvox.fr/placement/actualites/111898/retraite-un-nouveau-cas-de-deblocage-anticipe-pour-epargne-placee-dans-un-per",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "DPE attestation Ademe sans nouvelle visite",
+  "valeur": "Observatoire DPE-Audit",
+  "extrait": "mise à jour gratuite et immédiate disponible sur le site de l'Observatoire DPE-Audit de l'Ademe ; sans nécessiter de nouvelle visite d'un diagnostiqueur ou d'un auditeur",
+  "media": "MoneyVox",
+  "titre": "DPE : ce qui change pour le calcul du diagnostic de performance énergétique à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "Veto condition Congrès",
+  "valeur": "recevoir un veto",
+  "extrait": "à condition que le Congrès puisse recevoir un veto",
+  "media": "Boursorama (Reuters)",
+  "titre": "Trump ne signera pas le projet de loi sur les puces d'IA chinoises, mais le laissera entrer en vigueur",
+  "url": "https://www.boursorama.com/bourse/actualites/trump-ne-signera-pas-le-projet-de-loi-sur-les-puces-d-ia-chinoises-mais-le-laissera-entrer-en-vigueur-0b41261147ead65448e43cbf80dd14fc",
+  "date": "2026-12-27"
+ },
+ {
+  "affirmation": "AP heure de publication 05:13 UTC",
+  "valeur": "6 h",
+  "extrait": "Published Sunday, December 27, 2026, 11:13 PM CST (05:13 UTC, 6 h heure de Paris)",
+  "media": "Yahoo Finance (AP)",
+  "titre": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+  "date": "2026-12-28"
+ }
+]
