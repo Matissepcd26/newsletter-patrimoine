@@ -173,7 +173,7 @@ function aujourdhui() {
     <p class="intro">${erreur ? "Les archives n'ont pas pu être chargées. Vérifie la connexion, puis réessaie." : "La première édition arrivera demain matin et apparaîtra ici, avec sa fiche Focus."}</p></div>
     ${erreur ? `<button class="btn" type="button" id="reessayer">Réessayer</button>` : ""}`;
   const e = entrees[0], ecart = Math.round((new Date(isoLocal() + "T12:00:00") - new Date(e.date + "T12:00:00")) / 864e5);
-  const fraicheur = window.DEMO_PUBLIQUE ? "" : ecart <= 0 ? ", édition du jour" : ecart === 1 ? ", édition d'hier" : `, il y a ${ecart} jours`;
+  const fraicheur = window.DEMO_PUBLIQUE ? ", édition d'exemple" : ecart <= 0 ? ", édition du jour" : ecart === 1 ? ", édition d'hier" : `, il y a ${ecart} jours`;
   const b = Revision.bilan(entrees), total = b.revoir + b.sues + b.nouvelles || 1;
   const compteurs = [["revoir", "À revoir", b.revoir], ["su", "Je savais", b.sues], ["nouvelles", "Nouvelles", b.nouvelles]];
   return `<div class="jour">
@@ -345,7 +345,7 @@ function lecteur(date) {
         <button class="btn discret" type="button" id="imprimer" aria-label="Imprimer la fiche Focus">${icone("printer")}<span>Imprimer la fiche</span></button>
         <button class="btn discret" type="button" id="signaler" aria-label="Signaler une erreur">${icone("flag")}<span>Signaler une erreur</span></button>
       </div></nav>
-    <header class="lecteur-tete"><p class="date">${jourLong(e)}, ${echap(e.theme)}</p><h1>${titreEdito(e)}</h1>
+    <header class="lecteur-tete"><p class="date">${jourLong(e)}, ${echap(e.theme)}${window.DEMO_PUBLIQUE ? ", édition d'exemple" : ""}</p><h1>${titreEdito(e)}</h1>
       <p class="focus-lien">Focus : <a href="#/n/${e.date}/focus" data-ancre="focus">${echap(e.focus)}</a></p>
       ${perimee(e) ? `<p class="avertissement">Fiche de ${e.date.slice(0, 4)} : une loi de finances est passée depuis. Les seuils, taux et barèmes ont pu changer, revérifie-les avant un examen.</p>` : ""}</header>
     <div class="rectifs" id="rectifs"></div>
@@ -489,7 +489,8 @@ function aPropos() {
     <p>Chaque édition s'appuie sur des recherches faites le matin même et sur des sources primaires (BCE, INSEE, Légifrance, BOFiP). Les chiffres sont recoupés avant l'envoi, et le détail de chaque vérification reste consultable sous l'édition.</p>
     <h2>Raccourcis clavier</h2>
     <p><kbd>/</kbd> chercher dans les archives, <kbd>←</kbd> <kbd>→</kbd> changer d'édition, <kbd>Espace</kbd> voir la réponse, <kbd>1</kbd> à revoir, <kbd>2</kbd> je savais.</p>
-    <p class="note">Contenu informatif et pédagogique. Il ne constitue ni un conseil en investissement, ni un conseil fiscal ou juridique personnalisé.</p></div>`;
+    <p class="note">Contenu informatif et pédagogique. Il ne constitue ni un conseil en investissement, ni un conseil fiscal ou juridique personnalisé.</p>
+    <p class="note">Conçu et développé par <a class="lien" href="https://portfolio.epure.me" target="_blank" rel="noopener">Matisse Paccard</a></p></div>`;
 }
 
 init();
