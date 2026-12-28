@@ -17,7 +17,7 @@
   --r-champ: 10px; --r-carte: 14px; --r-panneau: 18px;
   color-scheme: light;
 }
-:root[data-theme="dark"] {
+:root[data-theme="dark"], .entree { /* la présentation est toujours sombre */
   --bg: #0b0b0d; --surface: #131316; --surface-2: #1b1b1f; --surface-3: #24242a;
   --text: #f3f3f1; --text-2: #b9b9c1; --muted: #8d8d96;
   --line: rgb(255 255 255 / .08); --line-2: rgb(255 255 255 / .15);
