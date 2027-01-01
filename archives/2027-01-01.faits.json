@@ -1,0 +1,1172 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 31/12",
+  "valeur": "8 377,92",
+  "extrait": "CAC 40 ; 8 377,92 pts ; -0,32 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 variation",
+  "valeur": "-0,32 %",
+  "extrait": "CAC 40 ; 8 377,92 pts ; -0,32 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 clôture (Reuters)",
+  "valeur": "8.377,92",
+  "extrait": "À Paris, le CAC 40 a perdu 0,32% à 8.377,92 points",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-rouge-le-petrole-pese-sur-la-derniere-seance-de-2026-d77c32c7d24d83dc90b3be30b3fd72d3",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Europe pénalisée par le pétrole ; Euro Stoxx 50",
+  "valeur": "0,17%",
+  "extrait": "L'indice EuroStoxx 50 a terminé sur un recul de 0,17% ; affectées par une remontée des prix du pétrole",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-rouge-le-petrole-pese-sur-la-derniere-seance-de-2026-d77c32c7d24d83dc90b3be30b3fd72d3",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Stoxx 600 quatrième année de gains",
+  "valeur": "quatrième",
+  "extrait": "le Stoxx 600 reste sur une quatrième année consécutive de gains",
+  "media": "Boursorama (Reuters)",
+  "titre": "L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026",
+  "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-rouge-le-petrole-pese-sur-la-derniere-seance-de-2026-d77c32c7d24d83dc90b3be30b3fd72d3",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 sur 2026",
+  "valeur": "2,80",
+  "extrait": "hausse modeste en 2026 : +2,80 % sur l'année, avec une clôture à 8 377,92 points, après +10,42 % en 2025",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 en 2025",
+  "valeur": "10,42",
+  "extrait": "après +10,42 % en 2025",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "STMicroelectronics meilleure du CAC en 2026",
+  "valeur": "86",
+  "extrait": "STMicroelectronics : plus de +86 %, la plus solide performance sur l'indice vedette parisien",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Stellantis pire du CAC en 2026",
+  "valeur": "70",
+  "extrait": "Stellantis : près de -70 %, la plus forte baisse annuelle sur le CAC 40",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "DAX 2026",
+  "valeur": "8",
+  "extrait": "DAX (Francfort) : plus de +8 % ; Milan : environ +15 %",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Milan 2026",
+  "valeur": "15",
+  "extrait": "DAX (Francfort) : plus de +8 % ; Milan : environ +15 %",
+  "media": "MoneyVox",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 265,61",
+  "extrait": "S&P 500 ; 7 265,61 pts ; -0,90 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 variation",
+  "valeur": "-0,90 %",
+  "extrait": "S&P 500 ; 7 265,61 pts ; -0,90 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 sur 2026",
+  "valeur": "6,1",
+  "extrait": "Performances annuelles 2026 : S&P 500 +6,1 %, Nasdaq +5,3 %, Dow Jones +3 %. Le pétrole a progressé d'environ 6 % après des informations selon lesquelles l'administration américaine envisagerait de nouvelles frappes contre l'Iran",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq sur 2026",
+  "valeur": "5,3",
+  "extrait": "Performances annuelles 2026 : S&P 500 +6,1 %, Nasdaq +5,3 %, Dow Jones +3 %",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 493,17",
+  "extrait": "Nasdaq Composite ; 24 493,17 pts ; -0,96 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq variation",
+  "valeur": "-0,96 %",
+  "extrait": "Nasdaq Composite ; 24 493,17 pts ; -0,96 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Tech pèse : craintes sur financement de l'IA",
+  "valeur": "IA",
+  "extrait": "une vague de ventes dans la tech, liée aux craintes sur le financement de l'intelligence artificielle (IA), a pesé sur le quatrième trimestre",
+  "media": "Yahoo Finance",
+  "titre": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 300,81",
+  "extrait": "Euro Stoxx 50 ; 6 300,81 pts ; -0,17 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 variation",
+  "valeur": "-0,17 %",
+  "extrait": "Euro Stoxx 50 ; 6 300,81 pts ; -0,17 % sur la séance ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0585",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0585 ; -0,11 % sur la séance ; taux du 31/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "EUR/USD variation",
+  "valeur": "-0,11 %",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0585 ; -0,11 % sur la séance ; taux du 31/12/2026",
+  "media": "BCE",
+  "titre": "Taux de référence de l'euro : dollar américain",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 31/12",
+  "valeur": "4.727",
+  "extrait": "Dec 31, 2026 ; 4.727 ; +0.01% ; Dec 30, 2026 ; 4.726",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "OAT arrondie",
+  "valeur": "4,73",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "OAT variation pb",
+  "valeur": "+0,1 pb",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture 31/12",
+  "valeur": "3.2873",
+  "extrait": "Dec 31, 2026 ; 3.2873 ; -0.16% ; Dec 30, 2026 ; 3.2925",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,29",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Bund variation pb",
+  "valeur": "-0,5 pb",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "144",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Spread OAT-Bund 30/12",
+  "valeur": "145,1",
+  "extrait": "Spread : 145,1 points de base, +1,4 point de base (143,7 pb le 29 décembre) ; sources Banque de France et Bundesbank",
+  "media": "Idéal Investisseur",
+  "titre": "OAT / Bund spread today",
+  "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Or règlement 31/12",
+  "valeur": "3 595,30",
+  "extrait": "Or (contrat févr. 2027) ; 3 595,30 $/once ; +1,73 % sur la séance ; cours du 31/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Or variation",
+  "valeur": "+1,73 %",
+  "extrait": "Or (contrat févr. 2027) ; 3 595,30 $/once ; +1,73 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Brent février règlement 30/12",
+  "valeur": "86,98",
+  "extrait": "Brent (contrat févr. 2027) ; 86,98 $/baril ; -2,65 % sur la séance ; cours du 30/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Brent février variation",
+  "valeur": "-2,65 %",
+  "extrait": "Brent (contrat févr. 2027) ; 86,98 $/baril ; -2,65 % sur la séance",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Brent contrat proche 31/12",
+  "valeur": "90,33",
+  "extrait": "Brent added 7% to close at $90.33 a barrel ; WTI gained 5.9% to settle at $80.87 a barrel ; Brent gained 48% in 2026",
+  "media": "CNBC",
+  "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Brent hausse 31/12",
+  "valeur": "7",
+  "extrait": "Brent added 7% to close at $90.33 a barrel",
+  "media": "CNBC",
+  "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Brent sur 2026",
+  "valeur": "48",
+  "extrait": "Brent gained 48% in 2026",
+  "media": "CNBC",
+  "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "WTI 31/12",
+  "valeur": "80,87",
+  "extrait": "WTI gained 5.9% to settle at $80.87 a barrel",
+  "media": "CNBC",
+  "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Trump n'a pas pris de décision finale (NYT)",
+  "valeur": "decision",
+  "extrait": "Trump has yet to make a final decision",
+  "media": "CNBC",
+  "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "49 315,76",
+  "extrait": "Bitcoin ; 49 315,76 $ ; -1,27 % sur la séance ; clôture du 31/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Bitcoin variation",
+  "valeur": "-1,27 %",
+  "extrait": "Bitcoin ; 49 315,76 $ ; -1,27 % sur la séance ; clôture du 31/12/2026 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Taux 10 ans US fin 2026",
+  "valeur": "5,20",
+  "extrait": "10 ans : 5,20 %, en hausse de plus de 14 points de base ; première clôture annuelle au-dessus de 5,1 % depuis 2000 ; 2 ans : 4,983 %",
+  "media": "CNBC",
+  "titre": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+  "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Hausse 10 ans US pb",
+  "valeur": "14",
+  "extrait": "10 ans : 5,20 %, en hausse de plus de 14 points de base",
+  "media": "CNBC",
+  "titre": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+  "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Seuil 5,1 % depuis 2000",
+  "valeur": "5,1",
+  "extrait": "première clôture annuelle au-dessus de 5,1 % depuis 2000",
+  "media": "CNBC",
+  "titre": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+  "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Taux 2 ans US",
+  "valeur": "4,983",
+  "extrait": "2 ans : 4,983 %, en hausse de plus de 14 points de base",
+  "media": "CNBC",
+  "titre": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+  "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Taux 2 ans arrondi",
+  "valeur": "4,98",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Taux de dépôt BCE depuis le 23/12",
+  "valeur": "2.75",
+  "extrait": "2026-12-22 2.5 ; 2026-12-23 2.75 ; 2027-01-01 2.75",
+  "media": "BCE",
+  "titre": "Série FM.D.U2.EUR.4F.KR.DFR.LEV (taux de la facilité de dépôt)",
+  "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2026-12-18&format=csvdata",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Taux de dépôt précédent",
+  "valeur": "2.5",
+  "extrait": "2026-12-22 2.5 ; 2026-12-23 2.75",
+  "media": "BCE",
+  "titre": "Série FM.D.U2.EUR.4F.KR.DFR.LEV (taux de la facilité de dépôt)",
+  "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2026-12-18&format=csvdata",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Inflation zone euro novembre",
+  "valeur": "3.7",
+  "extrait": "Inflation zone euro, sur un an (%) : 3.7 (2026-11) ; précédent 4 (2026-10)",
+  "media": "BCE",
+  "titre": "Série HICP.M.U2.N.000000.4D0.ANR",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "€STR",
+  "valeur": "2.699",
+  "extrait": "€STR, taux au jour le jour (%) : 2.699 (2026-12-30)",
+  "media": "BCE",
+  "titre": "Série EST.B.EU000A2X2A25.WT",
+  "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=2&format=csvdata",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "€STR arrondi",
+  "valeur": "2,70",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Fed : Bowman, priorité inflation (pour rappel, discours du 16 décembre publié par la BRI le 31/12)",
+  "valeur": "4 %",
+  "extrait": "La Fed a relevé sa fourchette cible de 0,25 point, à 4 %–4,25 % ; Bringing inflation down remains my priority ; inflation PCE sous-jacente 3,4 %",
+  "media": "BRI",
+  "titre": "Cross currents in the US economy and outlook for monetary policy",
+  "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Fed fourchette haute",
+  "valeur": "4,25",
+  "extrait": "fourchette cible de 0,25 point, à 4 %–4,25 %",
+  "media": "BRI",
+  "titre": "Cross currents in the US economy and outlook for monetary policy",
+  "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "PCE sous-jacente novembre",
+  "valeur": "3,4",
+  "extrait": "En novembre, l'inflation PCE sous-jacente atteignait 3,4 % sur douze mois et l'inflation globale 3,7 %",
+  "media": "BRI",
+  "titre": "Cross currents in the US economy and outlook for monetary policy",
+  "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Livret A prévision 1er février",
+  "valeur": "2,6",
+  "extrait": "le taux technique du Livret A (et du LDDS) ressortirait à 2,6% à partir du 1er février, selon les calculs prévisionnels de MoneyVox ; LEP pourrait passer de 2,50 % à 3,10 %",
+  "media": "MoneyVox",
+  "titre": "PEL, PER, dons d'argent, Livret A... Tout ce qui change pour votre épargne en 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "LEP prévision",
+  "valeur": "3,10",
+  "extrait": "LEP pourrait passer de 2,50 % à 3,10 %",
+  "media": "MoneyVox",
+  "titre": "PEL, PER, dons d'argent, Livret A... Tout ce qui change pour votre épargne en 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Dons d'argent 70 000 € selon MoneyVox",
+  "valeur": "70 000",
+  "extrait": "étend exceptionnellement à 70 000 euros le plafond des dons familiaux exonérés d'impôt ; un taux unique de 6% dans la limite de 100 000 euros par donateur et donataire",
+  "media": "MoneyVox",
+  "titre": "PEL, PER, dons d'argent, Livret A... Tout ce qui change pour votre épargne en 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Taux unique 6 % selon MoneyVox",
+  "valeur": "6%",
+  "extrait": "un taux unique de 6% dans la limite de 100 000 euros par donateur et donataire",
+  "media": "MoneyVox",
+  "titre": "PEL, PER, dons d'argent, Livret A... Tout ce qui change pour votre épargne en 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Loi de finances publiée au JO",
+  "valeur": "2026-1330",
+  "extrait": "LOI n° 2026-1330 du 30 décembre 2026 de finances pour 2027 (1)",
+  "media": "Légifrance",
+  "titre": "LOI n° 2026-1330 du 30 décembre 2026 de finances pour 2027 (1)",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Abattement 10 % retraites plafonné",
+  "valeur": "1 000",
+  "extrait": "l'abattement de 10% dont bénéficient les pensions de retraite pour le calcul de l'impôt sur le revenu sera plafonné à 1 000 euros par foyer, contre 4 439 euros jusqu'ici",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Ancien plafond retraites",
+  "valeur": "4 439",
+  "extrait": "plafonné à 1 000 euros par foyer, contre 4 439 euros jusqu'ici",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Abattement pensions 10 %",
+  "valeur": "10%",
+  "extrait": "l'abattement de 10% dont bénéficient les pensions de retraite",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Indemnités de rupture : report du surplus, 40 000 contribuables",
+  "valeur": "40 000",
+  "extrait": "Le Premier ministre demande à l'administration fiscale de faire preuve de bienveillance pour les quelque 40 000 contribuables concernés ; un étalement sur une période plus longue pourra être accordé",
+  "media": "MoneyVox",
+  "titre": "Indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111949/indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Site impots fermé jusqu'au 4 janvier",
+  "valeur": "4 janvier",
+  "extrait": "la DGFiP a suspendu par précaution l'accès à ses applications exposées sur Internet jusqu'au matin du 4 janvier ; Sébastien Lecornu : une vague de cyberattaques d'une ampleur et d'une intensité sans précédent",
+  "media": "MoneyVox",
+  "titre": "Impôts, immobilier : le site du fisc débranché préventivement jusqu'au 4 janvier",
+  "url": "https://www.moneyvox.fr/impot/actualites/111945/impots-immobilier-le-site-du-fisc-debranche-preventivement-jusquau-4-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure 20 ans et plus",
+  "valeur": "5,53 %",
+  "extrait": "Prêts à taux fixe d'une durée de 20 ans et plus : 5,53 % ; entre 10 ans et moins de 20 ans : 4,73 % ; inférieure à 10 ans : 4,13 % ; taux variable 5,76 % ; prêts relais 6,64 %",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure 10-20 ans",
+  "valeur": "4,73 %",
+  "extrait": "entre 10 ans et moins de 20 ans : 4,73 %",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure précédente 20 ans",
+  "valeur": "5,40%",
+  "extrait": "Pour les emprunts à taux fixe de 20 ans et plus, le plafond atteint 5,53%, contre 5,40% jusqu'ici",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : voici les nouveaux taux d'usure à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111942/credit-immobilier-voici-les-nouveaux-taux-usure-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais bancaires succession",
+  "valeur": "872",
+  "extrait": "le plafond des frais bancaires de clôture des comptes et produits d'un défunt passera de 857 à 872 euros ; Ce nouveau plafond entre en vigueur le 1er janvier 2027 ; le montant le plus faible entre 1 % des avoirs concernés et le plafond",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais succession ancien plafond",
+  "valeur": "857",
+  "extrait": "passera de 857 à 872 euros",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais succession 1 %",
+  "valeur": "1 %",
+  "extrait": "le montant le plus faible entre 1 % des avoirs concernés et 857 euros",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "PEL 2027",
+  "valeur": "2,50 %",
+  "extrait": "2,50 % pour les PEL ouverts à partir du 1er janvier 2027 ; 2 % pour les PEL ouverts entre le 1er janvier 2026 et le 31 décembre 2026",
+  "media": "Service-public.fr",
+  "titre": "Plan d'épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "PEL 2026",
+  "valeur": "2 %",
+  "extrait": "2 % pour les PEL ouverts entre le 1er janvier 2026 et le 31 décembre 2026",
+  "media": "Service-public.fr",
+  "titre": "Plan d'épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "PEL net flat tax",
+  "valeur": "1,75%",
+  "extrait": "Cela donne une rémunération nette de 1,75% après flat tax",
+  "media": "MoneyVox",
+  "titre": "PEL, PER, dons d'argent, Livret A... Tout ce qui change pour votre épargne en 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "PEL 15 ans",
+  "valeur": "15 ans",
+  "extrait": "Au bout de 15 ans d'existence, votre PEL est automatiquement transformé en livret d'épargne ordinaire",
+  "media": "Service-public.fr",
+  "titre": "Plan d'épargne logement (PEL)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Livret A",
+  "valeur": "1,7 %",
+  "extrait": "À compter du 1er août 2026, le taux d'intérêt annuel du livret A est fixé à 1,7 % (contre 1,5 % entre le 1er février et le 31 juillet 2026)",
+  "media": "Service-public.fr",
+  "titre": "Livret A et LEP : quelle évolution des taux de rémunération à compter du 1er août 2026 ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+  "date": "2026-07-31"
+ },
+ {
+  "affirmation": "Livret A avant",
+  "valeur": "1,5 %",
+  "extrait": "contre 1,5 % entre le 1er février et le 31 juillet 2026",
+  "media": "Service-public.fr",
+  "titre": "Livret A et LEP : quelle évolution des taux de rémunération à compter du 1er août 2026 ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+  "date": "2026-07-31"
+ },
+ {
+  "affirmation": "LEP",
+  "valeur": "2,5 %",
+  "extrait": "Il reste fixé à 2,5 %, comme entre le 1er février et le 31 juillet 2026",
+  "media": "Service-public.fr",
+  "titre": "Livret A et LEP : quelle évolution des taux de rémunération à compter du 1er août 2026 ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+  "date": "2026-07-31"
+ },
+ {
+  "affirmation": "Période taux livrets",
+  "valeur": "31 janvier 2027",
+  "extrait": "Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027",
+  "media": "Service-public.fr",
+  "titre": "Livret A",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "date": "2026-08-01"
+ },
+ {
+  "affirmation": "Crédit immobilier Crédit Logement",
+  "valeur": "3,66%",
+  "extrait": "Le taux moyen selon l'observatoire Crédit Logement CSA est passé de 3,19% en janvier à 3,66% à la fin novembre ; BPCE : le taux des crédits atteindrait 4,25% au troisième trimestre 2027",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Crédit immo janvier",
+  "valeur": "3,19%",
+  "extrait": "passé de 3,19% en janvier à 3,66% à la fin novembre",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Prévision BPCE",
+  "valeur": "4,25%",
+  "extrait": "le taux des crédits atteindrait 4,25% au troisième trimestre 2027",
+  "media": "MoneyVox",
+  "titre": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "Inflation France novembre",
+  "valeur": "2,8 %",
+  "extrait": "Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Inflation France octobre",
+  "valeur": "3,4 %",
+  "extrait": "après +3,4 % en octobre",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+  "url": "https://www.insee.fr/fr/statistiques/9189458",
+  "date": "2026-12-11"
+ },
+ {
+  "affirmation": "Chômage France",
+  "valeur": "8.2",
+  "extrait": "Taux de chômage, France (%) : 8.2 (2026-Q3) ; précédent 8.3 (2026-Q2)",
+  "media": "INSEE",
+  "titre": "Taux de chômage au sens du BIT",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
+  "date": "2026-11-13"
+ },
+ {
+  "affirmation": "Chômage précédent",
+  "valeur": "8.3",
+  "extrait": "précédent 8.3 (2026-Q2)",
+  "media": "INSEE",
+  "titre": "Taux de chômage au sens du BIT",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
+  "date": "2026-11-13"
+ },
+ {
+  "affirmation": "Rendement réel Livret A",
+  "valeur": "-1,1",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Écart rendement réel",
+  "valeur": "1,1",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Cuivre : droits de 15 % au 1er janvier, 30 % en 2028",
+  "valeur": "15%",
+  "extrait": "will install a 15% tariff on refined copper imports ... rising to 30% starting Jan. 1, 2028 ; section 232",
+  "media": "Yahoo Finance (Supply Chain Dive)",
+  "titre": "US to install 15% tariff on refined copper starting Jan. 1",
+  "url": "https://finance.yahoo.com/economy/policy/articles/us-install-15-tariff-refined-004300937.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Cuivre 30 %",
+  "valeur": "30%",
+  "extrait": "rising to 30% starting Jan. 1, 2028",
+  "media": "Yahoo Finance (Supply Chain Dive)",
+  "titre": "US to install 15% tariff on refined copper starting Jan. 1",
+  "url": "https://finance.yahoo.com/economy/policy/articles/us-install-15-tariff-refined-004300937.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Canada : voitures de 25 % à 35 %",
+  "valeur": "35%",
+  "extrait": "Trump raises tariffs on Canadian cars and auto parts to 35% ; The current auto tariff rate is 25% ; within one week of the Commerce Department's Federal Register notice ; Carney : completely unjustified",
+  "media": "Yahoo News Canada (ABC News)",
+  "titre": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+  "url": "https://ca.news.yahoo.com/trump-raises-tariffs-canadian-cars-224441915.html",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Canada taux actuel",
+  "valeur": "25%",
+  "extrait": "The current auto tariff rate is 25%",
+  "media": "Yahoo News Canada (ABC News)",
+  "titre": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+  "url": "https://ca.news.yahoo.com/trump-raises-tariffs-canadian-cars-224441915.html",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Trêve Ukraine 31 déc - 2 janv, 700 prisonniers",
+  "valeur": "700",
+  "extrait": "The ceasefire runs from December 31 to January 2 to mark the New Year ; 700 POWs are exchanged ; mediated by the United States and the United Arab Emirates ; 420 times ; 3,940 infringements of the ceasefire by Russian forces",
+  "media": "Yahoo News (Reuters)",
+  "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "url": "https://www.yahoo.com/news/articles/russia-accuses-ukraine-violating-truce-103438210.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Accusations russes",
+  "valeur": "420",
+  "extrait": "accuse l'Ukraine de 420 violations ; 420 times",
+  "media": "Yahoo News (Reuters)",
+  "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "url": "https://www.yahoo.com/news/articles/russia-accuses-ukraine-violating-truce-103438210.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Accusations ukrainiennes",
+  "valeur": "3,940",
+  "extrait": "3,940 infringements of the ceasefire by Russian forces ; trois personnes tuées depuis le début de la trêve",
+  "media": "Yahoo News (Reuters)",
+  "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "url": "https://www.yahoo.com/news/articles/russia-accuses-ukraine-violating-truce-103438210.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Trêve orthodoxe 6-8 janvier",
+  "valeur": "6 au 8 janvier",
+  "extrait": "Une autre trêve est prévue du 6 au 8 janvier, pour Noël orthodoxe",
+  "media": "Yahoo News (Reuters)",
+  "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "url": "https://www.yahoo.com/news/articles/russia-accuses-ukraine-violating-truce-103438210.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Euronext fermé le 1er janvier 2027",
+  "valeur": "1 January 2027",
+  "extrait": "Friday 1 January 2027 (New Year's Day) : Closed on all Euronext markets",
+  "media": "Euronext",
+  "titre": "Trading hours & holidays",
+  "url": "https://www.euronext.com/en/trading/trading-hours-holidays",
+  "date": "2026-12-08"
+ },
+ {
+  "affirmation": "Abattement 100 000 € parent-enfant",
+  "valeur": "100 000 €",
+  "extrait": "Vous devez déduire de la somme un abattement de 100 000 €.",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Abattement pour chacun des 2 parents",
+  "valeur": "2 parents",
+  "extrait": "Chaque enfant peut bénéficier d'un abattement pour les donations qu'il reçoit de chacun de ses 2 parents.",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Période de 15 ans",
+  "valeur": "15 ans",
+  "extrait": "L'abattement concerne les donations consenties par un même donateur à un même donataire sur une période de 15 ans.",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Tranches basses : délai de 15 ans",
+  "valeur": "15 ans",
+  "extrait": "Si vous avez bénéficié des tranches les plus basses, vous devez respecter un délai de 15 ans avant de pouvoir à nouveau en bénéficier.",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Règle aussi en succession",
+  "valeur": "succession",
+  "extrait": "Cette règle s’applique aussi en cas de succession.",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Références légales 779 à 787 C et 777",
+  "valeur": "779 à 787 C",
+  "extrait": "Code général des impôts : articles 779 à 787 C (abattements, donation antérieure) ; articles 777 à 778 bis (tarifs des droits de donation)",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Barème tranche 1",
+  "valeur": "8 072 €",
+  "extrait": "Jusqu'à 8 072 € : 5 %",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Barème tranche 2",
+  "valeur": "12 109 €",
+  "extrait": "De 8 073 € à 12 109 € : 10 %",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Barème tranche 3",
+  "valeur": "15 932 €",
+  "extrait": "De 12 110 € à 15 932 € : 15 %",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Barème tranche 4",
+  "valeur": "552 324 €",
+  "extrait": "De 15 933 € à 552 324 € : 20 %",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Barème tranches hautes",
+  "valeur": "45 %",
+  "extrait": "De 552 325 € à 902 838 € : 30 % ; De 902 839 € à 1 805 677 € : 40 % ; Plus de 1 805 677 € : 45 %",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Délai de rappel porté de 10 à 15 ans en 2012 (LFR du 16 août 2012)",
+  "valeur": "quinze ans",
+  "extrait": "la loi de finances rectificative du 16 août 2012 a porté de dix à quinze ans le délai au-delà duquel les donations antérieures sont dispensées de rapport fiscal",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-50-50",
+  "url": "https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTG-10-50-50",
+  "date": "2017-02-13"
+ },
+ {
+  "affirmation": "Calcul D1 part taxable",
+  "valeur": "50 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 5 %",
+  "valeur": "403,60",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 10 % base",
+  "valeur": "4 037",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 10 %",
+  "valeur": "403,70",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 15 % base",
+  "valeur": "3 823",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 15 %",
+  "valeur": "573,45",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 20 % base",
+  "valeur": "34 068",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul tranche 20 %",
+  "valeur": "6 813,60",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul total D1",
+  "valeur": "8 194,35",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul D1 montant",
+  "valeur": "150 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul D2 montant",
+  "valeur": "80 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul D2 fin de tranche",
+  "valeur": "130 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul D2 droits",
+  "valeur": "16 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Calcul D2 sans rappel",
+  "valeur": "20 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : donation antérieure",
+  "valeur": "60 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : abattement restant",
+  "valeur": "40 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Question : donation nouvelle",
+  "valeur": "90 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "calcul",
+  "url": "calcul",
+  "date": "calcul"
+ },
+ {
+  "affirmation": "Article 784 du CGI : déclaration et rappel des donations antérieures",
+  "valeur": "784",
+  "extrait": "Aux termes du premier alinéa de l'article 784 du CGI, les parties doivent indiquer, dans tout acte de transmission entre vifs à titre gratuit et dans toute déclaration de succession, s'il existe des donations antérieures",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-10-50-50",
+  "url": "https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTG-10-50-50",
+  "date": "2017-02-13"
+ },
+ {
+  "affirmation": "Article 779 : abattement de 100 000 € (779 I)",
+  "valeur": "779",
+  "extrait": "BOFiP doctrine describes the 100,000 euro allowance under 779 I as applying to successions opened from 17 August 2012 ; 100 000 €",
+  "media": "BOFiP",
+  "titre": "BOI-ENR-DMTG-20-30-20-20",
+  "url": "https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTG-10-50-20",
+  "date": "2017-02-13"
+ },
+ {
+  "affirmation": "Article 777 : barème",
+  "valeur": "777",
+  "extrait": "Code général des impôts : articles 777 à 778 bis (tarifs des droits de donation)",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Accusations ukrainiennes (traduction)",
+  "valeur": "3 940",
+  "extrait": "l'état-major ukrainien fait état de 3 940 violations (3,940 infringements) de la trêve par les forces russes",
+  "media": "Yahoo News (Reuters)",
+  "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "url": "https://www.yahoo.com/news/articles/russia-accuses-ukraine-violating-truce-103438210.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Article 790 G : dons d'argent à un descendant",
+  "valeur": "790",
+  "extrait": "Code général des impôts : articles 790 à 791 ter (abattements entre époux, petits-enfants, plafond d'exonération des dons à un descendant)",
+  "media": "Service-public.fr",
+  "titre": "Quels sont les droits à payer sur une donation selon le lien avec le donateur ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
+  "date": "2027-01-01"
+ }
+]
