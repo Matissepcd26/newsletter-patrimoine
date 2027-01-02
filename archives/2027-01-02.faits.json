@@ -1,0 +1,1271 @@
+[
+ {
+  "affirmation": "CAC 40 clôture 31/12",
+  "valeur": "8 377,92",
+  "extrait": "CAC 40 ; 8 377,92 pts ; -0,05 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 variation semaine",
+  "valeur": "-0,05",
+  "extrait": "CAC 40 ; 8 377,92 pts ; -0,05 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EFCHI/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 clôture",
+  "valeur": "7 265,61",
+  "extrait": "S&P 500 ; 7 265,61 pts ; -2,22 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 semaine",
+  "valeur": "-2,22",
+  "extrait": "S&P 500 ; 7 265,61 pts ; -2,22 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq clôture",
+  "valeur": "24 493,17",
+  "extrait": "Nasdaq Composite ; 24 493,17 pts ; -2,76 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq semaine",
+  "valeur": "-2,76",
+  "extrait": "Nasdaq Composite ; 24 493,17 pts ; -2,76 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5EIXIC/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 clôture",
+  "valeur": "6 300,81",
+  "extrait": "Euro Stoxx 50 ; 6 300,81 pts ; +0,95 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Euro Stoxx 50 semaine",
+  "valeur": "0,95",
+  "extrait": "Euro Stoxx 50 ; 6 300,81 pts ; +0,95 % sur la semaine ; clôture du 31/12/2026",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "EUR/USD BCE",
+  "valeur": "1,0585",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0585 ; -0,87 % sur la semaine ; taux du 31/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "EUR/USD semaine",
+  "valeur": "-0,87",
+  "extrait": "EUR/USD (taux de référence BCE) ; 1,0585 ; -0,87 % sur la semaine ; taux du 31/12/2026",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 31/12",
+  "valeur": "4,727",
+  "extrait": "31 déc. 2026 ; 4,727 ; +0,01",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "OAT 10 ans clôture 25/12",
+  "valeur": "4,708",
+  "extrait": "25 déc. 2026 ; 4,708 ; +0,39",
+  "media": "Investing.com",
+  "titre": "France 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture 31/12",
+  "valeur": "3,2873",
+  "extrait": "31 déc. 2026 ; 3,2873 ; -0,16 %",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Bund 10 ans clôture 25/12",
+  "valeur": "3,2623",
+  "extrait": "25 déc. 2026 ; 3,2623 ; +0,17 %",
+  "media": "Investing.com",
+  "titre": "Germany 10-Year Bond Yield Historical Data",
+  "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data",
+  "date": "2026-12-25"
+ },
+ {
+  "affirmation": "OAT arrondie",
+  "valeur": "4,73",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 4,727",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Bund arrondi",
+  "valeur": "3,29",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "arrondi de 3,2873",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "OAT variation semaine pb",
+  "valeur": "2",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,727 - 4,708 = 0,019 point soit +2 pb",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Bund variation semaine pb",
+  "valeur": "2,5",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,2873 - 3,2623 = 0,025 point soit +2,5 pb",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Spread OAT-Bund",
+  "valeur": "144",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,727 - 3,2873 = 1,4397 point soit 144 pb",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Or règlement 31/12",
+  "valeur": "3 595,30",
+  "extrait": "Or (contrat févr. 2027) ; 3 595,30 $/once ; -1,39 % sur la semaine ; cours du 31/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Or semaine",
+  "valeur": "-1,39",
+  "extrait": "Or (contrat févr. 2027) ; 3 595,30 $/once ; -1,39 % sur la semaine ; cours du 31/12/2026 à 13 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/GCG27.CMX/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Brent règlement 30/12",
+  "valeur": "86,98",
+  "extrait": "Brent (contrat févr. 2027) ; 86,98 $/baril ; -4,03 % sur la semaine ; cours du 30/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Brent semaine",
+  "valeur": "-4,03",
+  "extrait": "Brent (contrat févr. 2027) ; 86,98 $/baril ; -4,03 % sur la semaine ; cours du 30/12/2026 à 14 h 30 heure de New York (règlement)",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BZG27.NYM/history",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Bitcoin clôture",
+  "valeur": "47 322,06",
+  "extrait": "Bitcoin ; 47 322,06 $ ; -5,09 % sur la semaine ; clôture du 01/01/2027 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "Bitcoin semaine",
+  "valeur": "-5,09",
+  "extrait": "Bitcoin ; 47 322,06 $ ; -5,09 % sur la semaine ; clôture du 01/01/2027 à 24 h UTC",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours",
+  "url": "https://finance.yahoo.com/quote/BTC-USD/history",
+  "date": "2027-01-01"
+ },
+ {
+  "affirmation": "CAC 40 séance du 31/12",
+  "valeur": "0,32",
+  "extrait": "Le CAC 40 clôture en baisse de 0,32% à 8 378 points, dans des volumes d'échanges toujours limités.",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC 40 sur 2026",
+  "valeur": "2,80",
+  "extrait": "L'indice phare de la Bourse de Paris a gagné 2,80% sur l'année, terminant à 8 377,92 points",
+  "media": "MoneyVox (AFP)",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "CAC dividendes réinvestis",
+  "valeur": "6,15",
+  "extrait": "+2,80% hors dividendes et +6,15% dividendes réinvestis",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Milan sur 2026",
+  "valeur": "15",
+  "extrait": "la Bourse de Milan (+15%)",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "DAX sur 2026",
+  "valeur": "8",
+  "extrait": "DAX (Francfort) : il a pris plus de 8 %",
+  "media": "MoneyVox (AFP)",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "STMicro meilleure du CAC",
+  "valeur": "86",
+  "extrait": "STMicroelectronics : plus de +86 %, la plus forte hausse du CAC 40",
+  "media": "MoneyVox (AFP)",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Stellantis pire du CAC",
+  "valeur": "70",
+  "extrait": "Stellantis : près de -70 %, la plus forte baisse annuelle du CAC 40",
+  "media": "MoneyVox (AFP)",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Stephen Innes risque souverain",
+  "valeur": "risque souverain",
+  "extrait": "une combinaison de risque souverain, d'incertitude politique et d'exposition sectorielle défavorable",
+  "media": "MoneyVox (AFP)",
+  "titre": "CAC 40 : hausse modeste en 2026 pour la Bourse de Paris, loin derrière ses voisins en Europe",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111947/cac-40-hausse-modeste-en-2026-pour-la-bourse-de-paris-loin-derriere-ses-voisins-en-europe",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 séance 31/12",
+  "valeur": "0,90",
+  "extrait": "S&P 500 : 7 265,61 points, soit -0,90 %",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "S&P 500 sur 2026",
+  "valeur": "6,1",
+  "extrait": "S&P 500 : +6,1 %",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Nasdaq sur 2026",
+  "valeur": "5,4",
+  "extrait": "Nasdaq : +5,4 %",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "4 séances de baisse",
+  "valeur": "4",
+  "extrait": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "NYT frappes Iran, Brent +7 %",
+  "valeur": "7",
+  "extrait": "Le pétrole Brent a grimpé d'environ 7 % et le WTI d'près de 6 % (New York Times : la Maison Blanche envisageait de nouvelles frappes majeures sur l'Iran)",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Taux 10 ans US +14 pb",
+  "valeur": "14",
+  "extrait": "Le rendement du Trésor américain à 10 ans a bondi de plus de 14 points de base",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "FedWatch janvier",
+  "valeur": "85",
+  "extrait": "Le FedWatch de CME donne plus de 85 % de chances d'une hausse de 25 points de base des taux lors de la réunion de janvier",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "FedWatch mars",
+  "valeur": "66",
+  "extrait": "puis 66 % pour une nouvelle hausse en mars",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Hausse 25 pb",
+  "valeur": "25",
+  "extrait": "hausse de 25 points de base des taux lors de la réunion de janvier",
+  "media": "CNBC",
+  "titre": "Stock market news for Dec. 31, 2026",
+  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Fed décision décembre fourchette",
+  "valeur": "4 to 4-1/4",
+  "extrait": "raise the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Fed fourchette 4,25",
+  "valeur": "4,25",
+  "extrait": "la Fed a renoué avec les hausses de taux, portant la fourchette de ses taux directeurs à 4% - 4,25% en décembre",
+  "media": "ABC Bourse",
+  "titre": "Le statut de \"valeur refuge\" de l'or a pris du plomb dans l'aile en 2026",
+  "url": "https://www.abcbourse.com/marches/le-statut-de-valeur-refuge-de-l-or-a-pris-du-plomb-dans-l-aile-en-2026_708080",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Fed vote 12",
+  "valeur": "12",
+  "extrait": "Votes : 12 pour, 0 contre",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Fed presque tous hausses",
+  "valeur": "almost all participants",
+  "extrait": "almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "PCE octobre",
+  "valeur": "3.8",
+  "extrait": "moved up to 3.8 percent in October",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "PCE sous-jacent octobre",
+  "valeur": "3.3",
+  "extrait": "stepped up to 3.3 percent in October",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Minutes publiées 30/12 14h NY",
+  "valeur": "30 décembre",
+  "extrait": "Minutes of the Federal Open Market Committee, December 8-9, 2026 — communiqué du 30 décembre 2026",
+  "media": "Réserve fédérale",
+  "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Or -17 % depuis janvier",
+  "valeur": "17",
+  "extrait": "à moins de 3.600 dollars l'once, soit une chute de 17 % depuis le 1er janvier 2026",
+  "media": "ABC Bourse",
+  "titre": "Le statut de \"valeur refuge\" de l'or a pris du plomb dans l'aile en 2026",
+  "url": "https://www.abcbourse.com/marches/le-statut-de-valeur-refuge-de-l-or-a-pris-du-plomb-dans-l-aile-en-2026_708080",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Dollar DXY +8 %",
+  "valeur": "8",
+  "extrait": "l'indice DXY a progressé de 8 % depuis le début de l'année",
+  "media": "ABC Bourse",
+  "titre": "Le statut de \"valeur refuge\" de l'or a pris du plomb dans l'aile en 2026",
+  "url": "https://www.abcbourse.com/marches/le-statut-de-valeur-refuge-de-l-or-a-pris-du-plomb-dans-l-aile-en-2026_708080",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Obligation US 5 %",
+  "valeur": "5",
+  "extrait": "une obligation d'État américaine offre environ 5 %",
+  "media": "ABC Bourse",
+  "titre": "Le statut de \"valeur refuge\" de l'or a pris du plomb dans l'aile en 2026",
+  "url": "https://www.abcbourse.com/marches/le-statut-de-valeur-refuge-de-l-or-a-pris-du-plomb-dans-l-aile-en-2026_708080",
+  "date": "2026-12-23"
+ },
+ {
+  "affirmation": "Dépôt BCE",
+  "valeur": "2,75",
+  "extrait": "Taux de dépôt de la BCE (%) ; 2.75 (2027-01-02) ; précédent 2.75 (2027-01-01)",
+  "media": "BCE",
+  "titre": "Taux de la facilité de dépôt (Data Portal)",
+  "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=csvdata",
+  "date": "2027-01-02"
+ },
+ {
+  "affirmation": "Inflation zone euro nov",
+  "valeur": "3,7",
+  "extrait": "Inflation zone euro, sur un an (%) ; 3.7 (2026-11) ; précédent 4 (2026-10)",
+  "media": "BCE",
+  "titre": "HICP – Overall index, annual rate of change (Data Portal)",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Inflation zone euro oct",
+  "valeur": "4",
+  "extrait": "précédent 4 (2026-10)",
+  "media": "BCE",
+  "titre": "HICP – Overall index, annual rate of change (Data Portal)",
+  "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?lastNObservations=2&format=csvdata",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "Inflation France nov provisoire",
+  "valeur": "2,9",
+  "extrait": "les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Inflation France oct",
+  "valeur": "3,4",
+  "extrait": "après +3,4 % en octobre",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "IPC décembre 5 janvier 8h45",
+  "valeur": "5 janvier",
+  "extrait": "Prochaine parution (résultats provisoires – décembre 2026) : le 5 janvier 2027, à 8h45",
+  "media": "INSEE",
+  "titre": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+  "url": "https://insee.fr/fr/statistiques/9161375",
+  "date": "2026-11-27"
+ },
+ {
+  "affirmation": "Chômage France T3",
+  "valeur": "8,2",
+  "extrait": "Taux de chômage, France (%) ; 8.2 (2026-Q3) ; précédent 8.3 (2026-Q2)",
+  "media": "INSEE",
+  "titre": "Taux de chômage au sens du BIT – Ensemble – France",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001688527",
+  "date": "2026-11-13"
+ },
+ {
+  "affirmation": "IRL T3",
+  "valeur": "148,06",
+  "extrait": "Indice de référence des loyers (IRL) ; 148.06 (2026-Q3) ; précédent 148.37 (2026-Q2)",
+  "media": "INSEE",
+  "titre": "Indice de référence des loyers (IRL)",
+  "url": "https://www.insee.fr/fr/statistiques/serie/001515333",
+  "date": "2026-10-15"
+ },
+ {
+  "affirmation": "Livret A 1,70",
+  "valeur": "1,70",
+  "extrait": "le taux du Livret A est remonté à 1,70% en août dernier",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "LEP 2,50",
+  "valeur": "2,50",
+  "extrait": "fixé à 2,50%",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "PEL 2027 2,50",
+  "valeur": "2,50",
+  "extrait": "les PEL ouverts à compter du 1er janvier 2027 rapporteront 2,50% brut",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "PEL 2026 2 %",
+  "valeur": "2",
+  "extrait": "PEL (nouveaux plans, ouverts en 2026) : 2 %",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Livret A attendu 2,60",
+  "valeur": "2,60",
+  "extrait": "devrait grimper à 2,60% au 1er février 2027",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "LEP attendu 3,10",
+  "valeur": "3,10",
+  "extrait": "LEP : environ 3,10 % si la formule réglementaire est appliquée strictement",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Taux officiels autour du 15 janvier",
+  "valeur": "15 janvier",
+  "extrait": "les taux officiels seront annoncés autour du 15 janvier",
+  "media": "MoneyVox",
+  "titre": "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027",
+  "url": "https://www.moneyvox.fr/placement/actualites/111910/lep-livret-a-ldds-pel-la-liste-des-nouveaux-taux-attendus-au-1er-fevrier-2027",
+  "date": "2026-12-30"
+ },
+ {
+  "affirmation": "Usure 20 ans et plus",
+  "valeur": "5,53",
+  "extrait": "« Prêts à taux fixe d'une durée de 20 ans et plus » 5,53 4,15",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "TEM 20 ans et plus",
+  "valeur": "4,15",
+  "extrait": "« Prêts à taux fixe d'une durée de 20 ans et plus » 5,53 4,15",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure moins de 10 ans",
+  "valeur": "4,13",
+  "extrait": "« Prêts à taux fixe d'une durée inférieure à 10 ans » 4,13 3,10",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "TEM moins de 10 ans",
+  "valeur": "3,10",
+  "extrait": "« Prêts à taux fixe d'une durée inférieure à 10 ans » 4,13 3,10",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure 10-20 ans",
+  "valeur": "4,73",
+  "extrait": "« Prêts à taux fixe d'une durée comprise entre 10 ans et moins de 20 ans » 4,73 3,55",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "TEM 10-20 ans",
+  "valeur": "3,55",
+  "extrait": "« Prêts à taux fixe d'une durée comprise entre 10 ans et moins de 20 ans » 4,73 3,55",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure taux variable",
+  "valeur": "5,76",
+  "extrait": "« Prêts à taux variable » 5,76 4,32",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure prêt relais",
+  "valeur": "6,64",
+  "extrait": "« Prêts relais » 6,64 4,98",
+  "media": "Banque de France",
+  "titre": "Taux d'usure - 2027-Q1",
+  "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure 20 ans précédente",
+  "valeur": "5,40",
+  "extrait": "Prêt immobilier à taux fixe, 20 ans et plus ; 5,53 % ; 5,40 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : voici les nouveaux taux d'usure à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111942/credit-immobilier-voici-les-nouveaux-taux-usure-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure moins de 10 ans précédente",
+  "valeur": "4,09",
+  "extrait": "Prêt immobilier à taux fixe, moins de 10 ans ; 4,13 % ; 4,09 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : voici les nouveaux taux d'usure à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111942/credit-immobilier-voici-les-nouveaux-taux-usure-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure 10-20 précédente",
+  "valeur": "4,68",
+  "extrait": "Prêt immobilier à taux fixe, 10 ans à moins de 20 ans ; 4,73 % ; 4,68 %",
+  "media": "MoneyVox",
+  "titre": "Crédit immobilier : voici les nouveaux taux d'usure à partir du 1er janvier 2027",
+  "url": "https://www.moneyvox.fr/credit/actualites/111942/credit-immobilier-voici-les-nouveaux-taux-usure-a-partir-du-1er-janvier-2027",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Usure : moyenne trimestre précédent + un tiers",
+  "valeur": "un tiers",
+  "extrait": "La loi fixe le taux de l'usure à la moyenne des taux pratiqués pendant le trimestre précédent, à laquelle on ajoute un tiers",
+  "media": "Banque de France",
+  "titre": "Taux de l'usure",
+  "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+  "date": "2026-09-15"
+ },
+ {
+  "affirmation": "Usure : charges incluses TAEG",
+  "valeur": "frais de dossier",
+  "extrait": "les frais de dossier ; les frais versés à des intermédiaires, par exemple un courtier ; les coûts d'assurance et de garanties obligatoires",
+  "media": "Banque de France",
+  "titre": "Taux de l'usure",
+  "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+  "date": "2026-09-15"
+ },
+ {
+  "affirmation": "Usure : prêt usuraire interdit",
+  "valeur": "usuraire",
+  "extrait": "Le prêt est dit usuraire, et il est interdit de l'accorder",
+  "media": "Banque de France",
+  "titre": "Taux de l'usure",
+  "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+  "date": "2026-09-15"
+ },
+ {
+  "affirmation": "Usure : entreprises seuls découverts",
+  "valeur": "découverts",
+  "extrait": "Pour les entreprises et les entrepreneurs individuels agissant à des fins professionnelles, seuls les découverts en compte sont plafonnés",
+  "media": "Banque de France",
+  "titre": "Taux de l'usure",
+  "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+  "date": "2026-09-15"
+ },
+ {
+  "affirmation": "Usure : révision trimestrielle",
+  "valeur": "trimestre",
+  "extrait": "Le taux est révisé chaque trimestre",
+  "media": "Banque de France",
+  "titre": "Taux de l'usure",
+  "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+  "date": "2026-09-15"
+ },
+ {
+  "affirmation": "Base légale L314-6",
+  "valeur": "L. 314-6",
+  "extrait": "l'application des articles L. 314-6 du code de la consommation ainsi que l'article L. 313-5-1 du code monétaire et financier",
+  "media": "Service-public.fr",
+  "titre": "Crédit immobilier : quels sont les plafonds du taux d'usure à compter du 1er octobre ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17054",
+  "date": "2026-09-30"
+ },
+ {
+  "affirmation": "L313-5-1 CMF",
+  "valeur": "L. 313-5-1",
+  "extrait": "l'article L. 313-5-1 du code monétaire et financier",
+  "media": "Service-public.fr",
+  "titre": "Crédit immobilier : quels sont les plafonds du taux d'usure à compter du 1er octobre ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17054",
+  "date": "2026-09-30"
+ },
+ {
+  "affirmation": "TAEG contenu",
+  "valeur": "TAEG",
+  "extrait": "Le TAEG ne peut pas dépasser le taux d'usure. Il comprend le taux d'intérêt nominal, ainsi que les frais de dossier, les frais versés à des intermédiaires comme un courtier, et les coûts d'assurance et de garanties obligatoires",
+  "media": "Service-public.fr",
+  "titre": "Crédit immobilier : quels sont les plafonds du taux d'usure à compter du 1er octobre ?",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17054",
+  "date": "2026-09-30"
+ },
+ {
+  "affirmation": "Calcul usure 20 ans",
+  "valeur": "5,5333",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,15 x 4/3 = 5,5333 arrondi 5,53",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Calcul usure <10 ans",
+  "valeur": "4,1333",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,10 x 4/3 = 4,1333",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Calcul usure 10-20",
+  "valeur": "4,7333",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,55 x 4/3 = 4,7333",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus mensualité hors assurance",
+  "valeur": "1 418,11",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "250 000 € à 4,70 % sur 300 mois",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus assurance mensuelle",
+  "valeur": "72,92",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "250 000 x 0,35 % / 12",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus mensualité totale",
+  "valeur": "1 491,03",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 418,11 + 72,92",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus frais",
+  "valeur": "3 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 000 + 2 500",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus capital net",
+  "valeur": "246 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "250 000 - 3 500",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus TAEG",
+  "valeur": "5,48",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "taux actuariel annuel",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus écart usure",
+  "valeur": "0,05",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "5,53 - 5,48",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus écart ancienne usure",
+  "valeur": "0,08",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "5,48 - 5,40",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus coût total",
+  "valeur": "200 808,95",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 491,03 x 300 + 3 500 - 250 000",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses",
+  "valeur": "250 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "capital 250 000, 300 mois, nominal 4,70, assurance 0,35, dossier 1 000, garantie 2 500",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses 2",
+  "valeur": "4,70",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,70 ; 0,35 ; 1 000 ; 2 500 ; 300 mois ; 25 ans",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses 3",
+  "valeur": "0,35",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "0,35",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses 4",
+  "valeur": "1 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 000",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses 5",
+  "valeur": "2 500",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "2 500",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hypothèses 6",
+  "valeur": "300",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "300",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus hausse usure 20 ans",
+  "valeur": "0,13",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "5,53 - 5,40 = 0,13 point",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Focus marge usure-TEM",
+  "valeur": "1,38",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "5,53 - 4,15 = 1,38 point",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Budget déficit 5 %",
+  "valeur": "5",
+  "extrait": "ramener le déficit public à 5% du PIB en 2027, après 5,4% attendus en 2026, au prix d'un effort de 47 milliards d'euros",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Budget déficit 2026",
+  "valeur": "5,4",
+  "extrait": "après 5,4% attendus en 2026",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Budget effort 47 Md",
+  "valeur": "47",
+  "extrait": "au prix d'un effort de 47 milliards d'euros",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Abattement retraites 1 000",
+  "valeur": "1 000",
+  "extrait": "sera plafonné à 1 000 euros par foyer, contre 4 439 euros jusqu'ici",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Abattement retraites 4 439",
+  "valeur": "4 439",
+  "extrait": "contre 4 439 euros jusqu'ici",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Abattement 10 %",
+  "valeur": "10",
+  "extrait": "l'abattement de 10 % plafonné à 1 000 euros par foyer",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "49.3 sept fois",
+  "valeur": "Sept",
+  "extrait": "Sept recours à l'article 49.3 ont été utilisés par le gouvernement",
+  "media": "MoneyVox",
+  "titre": "Budget 2027 : toutes les mesures officialisées au Journal Officiel",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Indemnités rupture 48 060",
+  "valeur": "48 060",
+  "extrait": "Le gouvernement a plafonné à 48 060 euros, pour 2026, le montant de ces indemnités exonéré d'impôt sur le revenu",
+  "media": "MoneyVox (AFP)",
+  "titre": "Indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111949/indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Indemnités 40 000 contribuables",
+  "valeur": "40 000",
+  "extrait": "Elle concerne quelque 40 000 contribuables",
+  "media": "MoneyVox (AFP)",
+  "titre": "Indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111949/indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Lecornu bienveillance",
+  "valeur": "bienveillance",
+  "extrait": "Le Premier ministre a demandé à l'administration fiscale de faire « preuve de bienveillance » ; un étalement des sommes sur une période plus longue pourra être accordé",
+  "media": "MoneyVox (AFP)",
+  "titre": "Indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111949/indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "DGFiP fermeture jusqu'au 4 janvier",
+  "valeur": "4 janvier",
+  "extrait": "le site du fisc débranché préventivement jusqu'au 4 janvier ; jusqu'au matin du 4 janvier ; contexte de recrudescence des cyberattaques visant les sites publics comme privés ces derniers jours",
+  "media": "MoneyVox",
+  "titre": "Impôts, immobilier : le site du fisc débranché préventivement jusqu'au 4 janvier",
+  "url": "https://www.moneyvox.fr/impot/actualites/111945/impots-immobilier-le-site-du-fisc-debranche-preventivement-jusquau-4-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais succession 872",
+  "valeur": "872",
+  "extrait": "le décret relève à 872 euros (contre 857 euros auparavant) le plafond",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais succession 857",
+  "valeur": "857",
+  "extrait": "le décret relève à 872 euros (contre 857 euros auparavant) le plafond",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Frais succession 1 %",
+  "valeur": "1",
+  "extrait": "ne peuvent excéder 1 % du montant total des soldes des comptes",
+  "media": "MoneyVox",
+  "titre": "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier",
+  "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111940/frais-bancaires-le-plafond-des-frais-lors-du-traitement-une-succession-passe-de-857-euros-a-872-euros-le-1er-janvier",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Gratuité censurée 2026-1207 QPC (pour rappel)",
+  "valeur": "2026-1207",
+  "extrait": "Décision n° 2026-1207 QPC du 19 juin 2026",
+  "media": "Service-public.fr",
+  "titre": "Frais bancaires lors d'une succession : suppression des cas de gratuité",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18973",
+  "date": "2026-06-22"
+ },
+ {
+  "affirmation": "Fed emploi 8 janvier 8h30",
+  "valeur": "8 janvier",
+  "extrait": "Le rapport Employment Situation pour décembre 2026 sera publié le 8 janvier 2027 à 08h30",
+  "media": "BLS",
+  "titre": "Schedule for Employment Situation",
+  "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "FOMC 26-27 janvier",
+  "valeur": "26 et 27 janvier",
+  "extrait": "La réunion du FOMC de janvier 2027 est prévue les 26 et 27 janvier 2027",
+  "media": "Réserve fédérale",
+  "titre": "Meeting calendars and information",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "HEURES_NY 8h30 = 14h30",
+  "valeur": "14 h 30",
+  "extrait": "8 h 30 à New York = 14 h 30 à Paris",
+  "media": "routine",
+  "titre": "variables",
+  "url": "calcul",
+  "date": "2027-01-02"
+ },
+ {
+  "affirmation": "Ukraine trêve 48 h",
+  "valeur": "48 heures",
+  "extrait": "quelques heures seulement avant l'entrée en vigueur de ce cessez-le-feu de 48 heures",
+  "media": "Sénat",
+  "titre": "Les membres de la délégation parlementaire française auprès de l'OSCE appellent au respect absolu de la trêve en Ukraine et à sa prolongation, en condamnant les attaques russes d'hier",
+  "url": "https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/31-12-2026/la-delegation-parlementaire-francaise-aupres-de-losce-appellent-au-respect-absolu-de-la-treve-en-ukraine-et-a-sa-prolongation-en-condamnant-les-attaques-russes-dhier.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Ukraine 400 000 foyers",
+  "valeur": "400 000",
+  "extrait": "privé plus de 400 000 foyers d'électricité",
+  "media": "Sénat",
+  "titre": "Les membres de la délégation parlementaire française auprès de l'OSCE appellent au respect absolu de la trêve en Ukraine et à sa prolongation, en condamnant les attaques russes d'hier",
+  "url": "https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/31-12-2026/la-delegation-parlementaire-francaise-aupres-de-losce-appellent-au-respect-absolu-de-la-treve-en-ukraine-et-a-sa-prolongation-en-condamnant-les-attaques-russes-dhier.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Ukraine prolongation 8 janvier",
+  "valeur": "8 janvier",
+  "extrait": "prolongé « jusqu'au 8 janvier »",
+  "media": "Sénat",
+  "titre": "Les membres de la délégation parlementaire française auprès de l'OSCE appellent au respect absolu de la trêve en Ukraine et à sa prolongation, en condamnant les attaques russes d'hier",
+  "url": "https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/31-12-2026/la-delegation-parlementaire-francaise-aupres-de-losce-appellent-au-respect-absolu-de-la-treve-en-ukraine-et-a-sa-prolongation-en-condamnant-les-attaques-russes-dhier.html",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Cuba offensive 28/12",
+  "valeur": "Conway-Mouret",
+  "extrait": "Hélène Conway-Mouret : « cette action unilatérale qui constitue une nouvelle violation du droit international par les États-Unis »",
+  "media": "Sénat",
+  "titre": "Le groupe interparlementaire d'amitié France-Caraïbes du Sénat condamne sans réserve l'intervention militaire américaine à Cuba",
+  "url": "https://www.senat.fr/salle-de-presse/communiques-de-presse/presse/28-12-2026/le-gia-france-caraibes-condamne-sans-reserve-lintervention-militaire-americaine-a-cuba.html",
+  "date": "2026-12-28"
+ },
+ {
+  "affirmation": "GNL russe début 2027 (pour rappel décision)",
+  "valeur": "beginning of 2027",
+  "extrait": "A full ban will take effect for LNG imports from the beginning of 2027 and for pipeline gas imports from autumn 2027",
+  "media": "SEAE (UE)",
+  "titre": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+  "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+  "date": "2026-01-26"
+ },
+ {
+  "affirmation": "Trump frappes Iran envisagées",
+  "valeur": "Iran",
+  "extrait": "Donald Trump envisage de nouvelles frappes contre l'Iran",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Stocks US brut +8,5 Mb",
+  "valeur": "8,5",
+  "extrait": "le gonflement des stocks américains de brut (+8,5 millions de barils en une semaine)",
+  "media": "MoneyVox",
+  "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026",
+  "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Spread en points",
+  "valeur": "1,44",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "4,727 - 3,2873 = 1,4397 arrondi 1,44",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Bund hausse en points",
+  "valeur": "0,025",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "3,2873 - 3,2623 = 0,025",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Inflation France nov définitive",
+  "valeur": "2,8",
+  "extrait": "Prix à la consommation ; Novembre 2026 ; + 2,8 % ; Glissement annuel M/(M-12) ; 11/12/2026",
+  "media": "INSEE",
+  "titre": "Tableau de bord de la conjoncture",
+  "url": "https://www.insee.fr/fr/statistiques/2107840",
+  "date": "2026-12-17"
+ },
+ {
+  "affirmation": "EUR/USD 24/12 BCE",
+  "valeur": "1.0695",
+  "extrait": "2026-12-24,1.0695",
+  "media": "BCE",
+  "titre": "Euro foreign exchange reference rates (Data Portal EXR)",
+  "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-20&format=csvdata",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "EUR/USD variation semaine vs 24/12",
+  "valeur": "-1,03",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1,0585 / 1,0695 - 1 = -1,03 %",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Brent mars clôture 31/12",
+  "valeur": "90,33",
+  "extrait": "BZ=F 2026-12-31 90.33000183105469 ; 2026-12-24 90.80000305175781 ; 2026-12-30 87.02999877929688",
+  "media": "Yahoo Finance",
+  "titre": "Historique des cours (Brent, contrat de mars)",
+  "url": "https://finance.yahoo.com/quote/BZ%3DF/history",
+  "date": "2026-12-31"
+ },
+ {
+  "affirmation": "Brent mars semaine",
+  "valeur": "-0,52",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "90,33 / 90,80 - 1 = -0,52 %",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Brent mars séance 31/12",
+  "valeur": "3,8",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "90,33 / 87,03 - 1 = +3,79 % soit environ 3,8 %",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Seuil abattement 10 %",
+  "valeur": "10 000",
+  "extrait": "calcul",
+  "media": "calcul",
+  "titre": "1 000 / 10 % = 10 000 € de pensions",
+  "url": "",
+  "date": ""
+ },
+ {
+  "affirmation": "Indemnités étalement conditions",
+  "valeur": "difficultés de trésorerie",
+  "extrait": "Des « difficultés de trésorerie » ou une « perte de niveau de vie » en cas de chômage prolongé pourraient justifier un paiement différé, « sans aucun frais supplémentaire »",
+  "media": "MoneyVox (AFP)",
+  "titre": "Indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
+  "url": "https://www.moneyvox.fr/votre-argent/actualites/111949/indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps",
+  "date": "2026-12-31"
+ }
+]
